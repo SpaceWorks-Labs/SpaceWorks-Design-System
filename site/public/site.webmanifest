@@ -1,0 +1,29 @@
+{
+ "id": ".",
+ "name": "Space Works Design System",
+ "short_name": "Space Works DS",
+ "description": "The Space Works Design System: logo, colour, type, voice, motion, tokens, components and product rules for every Space Works app.",
+ "lang": "en-GB",
+ "start_url": ".",
+ "scope": ".",
+ "display": "browser",
+ "background_color": "#FFF4E8",
+ "theme_color": "#FFF4E8",
+ "icons": [
+  {
+   "src": "kit/icons/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  },
+  {
+   "src": "kit/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "kit/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
