@@ -141,7 +141,8 @@ function assemble() {
 }
 
 // ---------- render with headless Edge over the DevTools protocol ----------
-const EDGE = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
+// Any Chromium browser speaks the same protocol: set EDGE_PATH to its executable to build elsewhere (macOS, Linux).
+const EDGE = process.env.EDGE_PATH || "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function render(pages) {

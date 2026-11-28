@@ -1,5 +1,6 @@
 // Cloudflare Workers Static Assets: the site is fully prerendered, so the Worker only serves site/dist.
-// Build with `npm run build:cf` (the site at the root, not under /SpaceWorks-Design-System) before deploying.
+// This is the only host: https://system.spaceworkslabs.tech. `npm run build`, then `npm run preview` or `npm run deploy`.
+// The workers.dev and preview URLs stay on for checks; public/_headers marks them noindex.
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "spaceworks-design-system",

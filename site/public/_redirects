@@ -1,3 +1,6 @@
-# Cloudflare Workers Static Assets redirects (GitHub Pages falls back to Astro's HTML redirect).
+# Cloudflare Workers Static Assets redirects.
+# Astro's sitemap-index.xml and sitemap-0.xml were replaced by one /sitemap.xml (scripts/write-sitemap.mjs).
+/sitemap-index.xml /sitemap.xml 301
+/sitemap-0.xml /sitemap.xml 301
 /whats-new /whats-new-v2/ 301
 /whats-new/ /whats-new-v2/ 301

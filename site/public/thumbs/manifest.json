@@ -2030,19 +2030,19 @@
     "brand/guidelines-v2/12.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 132236,
+      "bytes": 138248,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/12-320.webp",
           "width": 320,
-          "bytes": 7102
+          "bytes": 7104
         },
         {
           "path": "thumbs/brand/guidelines-v2/12-640.webp",
           "width": 640,
-          "bytes": 20802
+          "bytes": 20088
         }
       ]
     },
@@ -2315,19 +2315,19 @@
     "brand/guidelines-v2/27.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 138141,
+      "bytes": 164063,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/27-320.webp",
           "width": 320,
-          "bytes": 6974
+          "bytes": 7478
         },
         {
           "path": "thumbs/brand/guidelines-v2/27-640.webp",
           "width": 640,
-          "bytes": 23854
+          "bytes": 24442
         }
       ]
     },
@@ -2467,19 +2467,19 @@
     "brand/guidelines-v2/35.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 125489,
+      "bytes": 140337,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/35-320.webp",
           "width": 320,
-          "bytes": 6472
+          "bytes": 6450
         },
         {
           "path": "thumbs/brand/guidelines-v2/35-640.webp",
           "width": 640,
-          "bytes": 20078
+          "bytes": 20032
         }
       ]
     },
@@ -2600,19 +2600,19 @@
     "brand/guidelines-v2/42.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 135602,
+      "bytes": 156431,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/42-320.webp",
           "width": 320,
-          "bytes": 6992
+          "bytes": 7242
         },
         {
           "path": "thumbs/brand/guidelines-v2/42-640.webp",
           "width": 640,
-          "bytes": 24860
+          "bytes": 25074
         }
       ]
     },
@@ -2733,19 +2733,19 @@
     "brand/guidelines-v2/49.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 138201,
+      "bytes": 158414,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/49-320.webp",
           "width": 320,
-          "bytes": 8378
+          "bytes": 8536
         },
         {
           "path": "thumbs/brand/guidelines-v2/49-640.webp",
           "width": 640,
-          "bytes": 26730
+          "bytes": 26430
         }
       ]
     },
@@ -4335,7 +4335,7 @@
       "title": "The box opens.",
       "chapter": "03 / Logo in motion",
       "summary": "One piece of artwork, generated from the logo masters, plays three jobs. Nothing else in the brand moves like this.",
-      "transcript": "The box opens. One piece of artwork, generated from the logo masters, plays three jobs. Nothing else in the brand moves like this. Splash · once per cold load 1600 ms On a cold page load the box opens, then flies into the header logo. The first screen is never blank. Loader · loops while loading 4400 ms Open, hold, fold shut, repeat. The only loading indicator in the product, from a page down to a button. Hover and focus · once 600 + 1600 ms Point at the mark, or tab to it, and it folds shut and opens back. Every Space Works logo, never a tenant's. See all three play: spaceworks-labs.github.io/SpaceWorks-Design-System/motion/box-open/ Frames on the following pages are frozen from the shipped CSS, motion/box-open/box-open.css , not redrawn.",
+      "transcript": "The box opens. One piece of artwork, generated from the logo masters, plays three jobs. Nothing else in the brand moves like this. Splash · once per cold load 1600 ms On a cold page load the box opens, then flies into the header logo. The first screen is never blank. Loader · loops while loading 4400 ms Open, hold, fold shut, repeat. The only loading indicator in the product, from a page down to a button. Hover and focus · once 600 + 1600 ms Point at the mark, or tab to it, and it folds shut and opens back. Every Space Works logo, never a tenant's. See all three play: system.spaceworkslabs.tech/motion/box-open/ Frames on the following pages are frozen from the shipped CSS, motion/box-open/box-open.css , not redrawn.",
       "source": "brand/guidelines-v2/src/pages/03-motion-logo.html"
     },
     "brand/guidelines-v2/13.png": {
@@ -4496,7 +4496,7 @@
       "title": "Still is a design too.",
       "chapter": "07 / Motion",
       "summary": "Reduced motion, touch screens and shared displays each get their own, equally finished version.",
-      "transcript": "Still is a design too. Reduced motion, touch screens and shared displays each get their own, equally finished version. Reduced motion Loader, splash and mark show the still, open logo. Durations drop to 0, distances to 0; only fades remain. Scroll is instant; View Transitions are skipped. The scroll story becomes a plain page, top to bottom. Patch shows frame one; the 404 “z” stops. @media (prefers-reduced-motion: reduce) Touch A tap never starts the mark's hover opening. Hover effects stick on touch, so gate them on (hover: hover) . Pointer-enter from pointerType \"touch\" is ignored. Keyboard :focus-visible still plays it. Phone sheets rise from the edge they dock to. Applies to the web app on tablets and to the native apps. Kiosk and TV 400 ms fade Shared screens never slide, scale or loop. .sw-kiosk and .sw-tv zero every distance token. Display slides cross-fade once, so a Raspberry Pi stays idle between slides. No confetti, no delight touches in kiosk flows. No mascot loops on shared screens. Distances: 0 px, scale 1, slide 0 %. Every animation in the product (where, why, tokens, trigger, reduced motion, dark): spaceworks-labs.github.io/SpaceWorks-Design-System/motion/principles/ and docs/motion.md .",
+      "transcript": "Still is a design too. Reduced motion, touch screens and shared displays each get their own, equally finished version. Reduced motion Loader, splash and mark show the still, open logo. Durations drop to 0, distances to 0; only fades remain. Scroll is instant; View Transitions are skipped. The scroll story becomes a plain page, top to bottom. Patch shows frame one; the 404 “z” stops. @media (prefers-reduced-motion: reduce) Touch A tap never starts the mark's hover opening. Hover effects stick on touch, so gate them on (hover: hover) . Pointer-enter from pointerType \"touch\" is ignored. Keyboard :focus-visible still plays it. Phone sheets rise from the edge they dock to. Applies to the web app on tablets and to the native apps. Kiosk and TV 400 ms fade Shared screens never slide, scale or loop. .sw-kiosk and .sw-tv zero every distance token. Display slides cross-fade once, so a Raspberry Pi stays idle between slides. No confetti, no delight touches in kiosk flows. No mascot loops on shared screens. Distances: 0 px, scale 1, slide 0 %. Every animation in the product (where, why, tokens, trigger, reduced motion, dark): system.spaceworkslabs.tech/motion/principles/ and docs/motion.md .",
       "source": "brand/guidelines-v2/src/pages/07-motion.html"
     },
     "brand/guidelines-v2/36.png": {
@@ -4545,7 +4545,7 @@
       "title": "Patterns that carry over.",
       "chapter": "10 / Product",
       "summary": "What SpaceWorks 0.12.0 settled. Every Space Works app copies these rather than reinventing them.",
-      "transcript": "Patterns that carry over. What SpaceWorks 0.12.0 settled. Every Space Works app copies these rather than reinventing them. Ask areas, not modules Setup asks which areas a space runs. What is off is hidden everywhere. Never show internal words. Settings by intent Seven groups (Space, People, Areas, Money, Communication, Integrations, Administration), search over all, one line of help per row. Views per role Each area manager sees their whole area; the Space Manager sees it all, grouped by area with totals. Five states, not one Design loading, empty, no results, offline and error-with-retry for every list, in both themes. Shared pager and confirm Every list uses the one pager; every destructive action a real confirm dialog with a close button. Dialogs that stay put Close on the backdrop only if press and release both land there, so a text selection dragged out never closes it. Scroll that remembers Back restores the position; a new page starts at the top. Focus moves only on a real page change. Bulk actions A sticky bar appears with the count and a “Clear selection” action. Search knows synonyms The palette matches both names of a page: Home and dashboard, Notifications and Inbox. Colours that fix themselves A space picks two colours; the product shows where they apply, checks both themes and offers a one-click fix instead of refusing. Simple and advanced Card Studio offers Quick and Advanced modes on the same document, and shows the photo consent notice where the photo is taken. Motion with a fallback A scroll story always has a static version for reduced motion and phones. Layouts, navigation and screen specs, with screenshots in light, dark and phone: spaceworks-labs.github.io/SpaceWorks-Design-System/ux/patterns/",
+      "transcript": "Patterns that carry over. What SpaceWorks 0.12.0 settled. Every Space Works app copies these rather than reinventing them. Ask areas, not modules Setup asks which areas a space runs. What is off is hidden everywhere. Never show internal words. Settings by intent Seven groups (Space, People, Areas, Money, Communication, Integrations, Administration), search over all, one line of help per row. Views per role Each area manager sees their whole area; the Space Manager sees it all, grouped by area with totals. Five states, not one Design loading, empty, no results, offline and error-with-retry for every list, in both themes. Shared pager and confirm Every list uses the one pager; every destructive action a real confirm dialog with a close button. Dialogs that stay put Close on the backdrop only if press and release both land there, so a text selection dragged out never closes it. Scroll that remembers Back restores the position; a new page starts at the top. Focus moves only on a real page change. Bulk actions A sticky bar appears with the count and a “Clear selection” action. Search knows synonyms The palette matches both names of a page: Home and dashboard, Notifications and Inbox. Colours that fix themselves A space picks two colours; the product shows where they apply, checks both themes and offers a one-click fix instead of refusing. Simple and advanced Card Studio offers Quick and Advanced modes on the same document, and shows the photo consent notice where the photo is taken. Motion with a fallback A scroll story always has a static version for reduced motion and phones. Layouts, navigation and screen specs, with screenshots in light, dark and phone: system.spaceworkslabs.tech/ux/patterns/",
       "source": "brand/guidelines-v2/src/pages/10-product.html"
     },
     "brand/guidelines-v2/43.png": {
@@ -4594,7 +4594,7 @@
       "title": "Everything, in one place.",
       "chapter": "12 / Resources",
       "summary": "The design system site and repository hold every file in this book, and the live versions of every animation.",
-      "transcript": "Everything, in one place. The design system site and repository hold every file in this book, and the live versions of every animation. Hosted site spaceworks-labs.github.io/ SpaceWorks-Design-System/ Repository github.com/SpaceWorks-Labs/ SpaceWorks-Design-System Path What it holds brand/ This PDF, brand guidelines v1, page renders, logo reference sheets, README banners logo/ Ten masters (SVG and 4× PNG): symbol, stacked, horizontal × full colour, reversed, one colour; app icon tokens/tokens.json · tokens.css Every colour for light and dark, chart, loader, card and motion tokens; @font-face fonts/ Gilroy Light and ExtraBold (free), Outfit and Unbounded (OFL), with licences motion/box-open/ Loader CSS, SVG markup, demo page, React LogoLoader, BoxSpinner, AnimatedLogoMark mascot/ · mascot/dark/ Patch: hero, sneeze loop, walk cycles; full, original and compressed; dark sticker set icons/ favicon.svg, app icons 16 to 512, social card 1200 × 630 docs/ui-brand-spec.md Token derivations, contrast matrices, states, status pills, type scale, logo use docs/theming.md · motion.md How to build the light/dark switch; every animation and the which-where table docs/lessons-learned.md 38 lessons from light and dark, with the pairing table for mobile apps docs/whats-new-v2.0.md What's new in v2.0 and what each app must change docs/product-rules.md · ux-spec.md Product and engineering rules; UX patterns, layouts and screens Add the repository to a project as a git submodule so every surface draws from one source. Tokens are the single source: generate from them, never retype a hex.",
+      "transcript": "Everything, in one place. The design system site and repository hold every file in this book, and the live versions of every animation. Hosted site system.spaceworkslabs.tech Repository github.com/SpaceWorks-Labs/ SpaceWorks-Design-System Path What it holds brand/ This PDF, brand guidelines v1, page renders, logo reference sheets, README banners logo/ Ten masters (SVG and 4× PNG): symbol, stacked, horizontal × full colour, reversed, one colour; app icon tokens/tokens.json · tokens.css Every colour for light and dark, chart, loader, card and motion tokens; @font-face fonts/ Gilroy Light and ExtraBold (free), Outfit and Unbounded (OFL), with licences motion/box-open/ Loader CSS, SVG markup, demo page, React LogoLoader, BoxSpinner, AnimatedLogoMark mascot/ · mascot/dark/ Patch: hero, sneeze loop, walk cycles; full, original and compressed; dark sticker set icons/ favicon.svg, app icons 16 to 512, social card 1200 × 630 docs/ui-brand-spec.md Token derivations, contrast matrices, states, status pills, type scale, logo use docs/theming.md · motion.md How to build the light/dark switch; every animation and the which-where table docs/lessons-learned.md 38 lessons from light and dark, with the pairing table for mobile apps docs/whats-new-v2.0.md What's new in v2.0 and what each app must change docs/product-rules.md · ux-spec.md Product and engineering rules; UX patterns, layouts and screens Add the repository to a project as a git submodule so every surface draws from one source. Tokens are the single source: generate from them, never retype a hex.",
       "source": "brand/guidelines-v2/src/pages/12-resources.html"
     },
     "brand/guidelines-v2/50.png": {

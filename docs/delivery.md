@@ -30,6 +30,8 @@ commit; **semver** is the three-number version `MAJOR.MINOR.PATCH`.
 | **Maintainer merges** | `CODEOWNERS` asks the maintainer to review every path, and branch protection (applied to admins too) lets only the maintainer merge or push to `main`. Agents prepare the merge and stop. |
 | **Pages deploys** | Static sites build on every PR (to catch broken pages) and publish to GitHub Pages only from `main`. |
 
+> **Current rule (v2.6.1, 2026-11-28):** The design system and the Space Works website publish to Cloudflare Workers Static Assets from `main`, not to GitHub Pages; every pull request still builds the site first. The design system's only address is `https://system.spaceworkslabs.tech` (DS-11). — supersedes the line above; see [docs/current-rules.md#cr-hosting-01](current-rules.md#cr-hosting-01).
+
 ### The flow, end to end
 
 ```mermaid
@@ -177,6 +179,8 @@ Every static site (a landing page, this design system) builds on every pull requ
 `main`. Its public URL and base path are configuration, never hard-coded; the design system is served at
 `system.<domain>`. Product docs are not a static site of their own: every product serves its docs on its own
 domain at the `/docs` route (`<domain>/docs`); there is no `docs.<domain>` and no separate docs repository.
+
+> **Current rule (v2.6.1, 2026-11-28):** The Design System row is replaced by `deploy-cloudflare.yml`: on pull requests it runs `scripts/check-previews.mjs`, then `npm ci` and `npm run build` in `site/` (kit sync, token check, Astro link validation, `/sitemap.xml`, the publication, integration and SEO checks); on `main` it also runs `wrangler deploy` to `https://system.spaceworkslabs.tech` and submits the sitemap to IndexNow. `deploy-site.yml` and the GitHub Pages environment are removed (DS-11). — supersedes the line above; see [docs/current-rules.md#cr-hosting-01](current-rules.md#cr-hosting-01).
 
 Design System version: the kit is **Design System v2.0** (named in `README.md` and in the motion-kit note);
 there is **no `VERSION` file, no git tag and no GitHub Release yet**. The product release it tracks is the

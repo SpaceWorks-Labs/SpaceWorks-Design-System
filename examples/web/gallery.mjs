@@ -47,7 +47,7 @@ function variant(section, name) {
   if (slug === 'button') {
     button.className = name === 'Primary' ? 'primary' : name === 'Final danger' ? 'danger-filled' : name === 'Danger outline' ? 'danger-outline' : name === 'Ghost' ? 'ghost' : '';
   } else if (slug === 'link' && name === 'External') {
-    const link = preview.querySelector('a'); link.href = 'https://spaceworks-labs.github.io/SpaceWorks-Design-System/'; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Design system ↗ (new tab)';
+    const link = preview.querySelector('a'); link.href = 'https://system.spaceworkslabs.tech/'; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = 'Design system ↗ (new tab)';
   } else if (slug === 'icon-button' && name === 'Toggle') { button.setAttribute('aria-pressed', 'false'); button.setAttribute('aria-label', 'Pin item'); button.textContent = '☆';
   } else if (slug === 'text-field') { input.type = name === 'Text' ? 'text' : 'search'; input.readOnly = name === 'Read-only'; if (input.readOnly) input.value = 'Drill press';
   } else if (slug === 'checkbox') { input.checked = name === 'Checked'; input.indeterminate = name === 'Mixed';

@@ -1,19 +1,18 @@
 {
   "name": "spaceworks-design-site",
   "type": "module",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "private": true,
   "description": "The Space Works design system site: brand, logo, colour, type, tokens and UI specs.",
   "license": "AGPL-3.0-or-later",
   "scripts": {
     "sync": "node ../scripts/make-thumbs.mjs && node scripts/sync-kit.mjs",
     "dev": "npm run sync && astro dev",
-    "build": "npm run sync && node scripts/check-tokens.mjs && astro build && npm run check:integration",
+    "build": "npm run sync && node scripts/check-tokens.mjs && astro build && node scripts/write-sitemap.mjs && npm run check:integration",
     "check:integration": "node scripts/check-publication.mjs && node scripts/check-integration.mjs && node scripts/check-seo.mjs && node ../scripts/check-encoding.mjs",
-    "preview": "astro preview",
-    "build:cf": "DESIGN_SITE_BASE=/ npm run build",
-    "preview:cf": "npm run build:cf && wrangler dev",
-    "deploy:cf": "test -n \"$DESIGN_SITE_URL\" || { echo \"Set DESIGN_SITE_URL to the production origin\"; exit 1; }; npm run build:cf && wrangler deploy",
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "indexnow": "node scripts/indexnow.mjs",
     "astro": "astro"
   },
   "dependencies": {

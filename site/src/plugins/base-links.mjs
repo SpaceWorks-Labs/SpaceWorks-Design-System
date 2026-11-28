@@ -1,6 +1,6 @@
-// Pages write root-relative links (`/guides/loans/`), but GitHub Pages serves the site under a
-// sub-path. This Sätteri hast plugin prefixes those links with the base, in Markdown links and in
-// MDX component `href` props (e.g. <LinkCard href="/...">), so the content never has to know it.
+// Pages write root-relative links (`/guides/loans/`). The site is served at the root, so this is a no-op unless
+// DESIGN_SITE_BASE serves it under a sub-path; then this Sätteri hast plugin prefixes those links with the base, in
+// Markdown links and in MDX component `href` props (e.g. <LinkCard href="/...">), so the content never has to know it.
 export function baseLinksPlugin(base) {
   const prefix = base.replace(/\/$/, '');
   const fix = (url) =>

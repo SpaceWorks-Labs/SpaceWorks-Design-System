@@ -4,6 +4,9 @@ Design System **v2.6.0**, 19 November 2026 (decision DS-10). This release adds r
 methods, one contract for outside services and the full analytics list, the same for every product in the
 organisation, web and native. No token, component, motion or asset changes.
 
+**Patch: [v2.6.1](whats-new-v2.6.1.md)** (28 November 2026) serves the site only on Cloudflare at
+`https://system.spaceworkslabs.tech`, with one dated sitemap and a last-updated date on every page.
+
 ## Added
 
 - **Rule 15: sign-in and identity.** Every product with accounts supports password, Google, Apple, GitHub, any OIDC

@@ -1,6 +1,6 @@
 ---
 title: Radio
-description: Choose exactly one value from a visible set.
+description: Choose exactly one value from a visible set, where seeing the alternatives matters.
 ---
 
 # Radio

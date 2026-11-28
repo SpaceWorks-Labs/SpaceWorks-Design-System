@@ -8,14 +8,13 @@ import { readFileSync } from 'node:fs';
 import { baseLinksPlugin } from './src/plugins/base-links.mjs';
 import { splitItems } from './scripts/split-docs.mjs';
 import { publicationItems } from './scripts/publication-map.mjs';
-import { base, astroBase } from './scripts/site-base.mjs';
+import { base, astroBase, origin } from './scripts/site-base.mjs';
 import { siteName, siteDescription, repo, structuredData } from './scripts/seo.mjs';
 
-// The intended host is system.<domain> (decision 552), served at the root. Until that DNS exists the GitHub Pages
-// deploy keeps working at https://spaceworks-labs.github.io/SpaceWorks-Design-System/. Nothing is hard-coded:
-//   DESIGN_SITE_URL   the origin, for the sitemap and canonical links (e.g. https://system.example.org)
-//   DESIGN_SITE_BASE  the path the site is served under ("/" at system.<domain>); default /SpaceWorks-Design-System
-const site = process.env.DESIGN_SITE_URL || 'https://spaceworks-labs.github.io';
+// Served by Cloudflare Workers at the root of https://system.spaceworkslabs.tech; scripts/site-base.mjs decides the
+// address. Astro's own sitemap is written as sitemap-index.xml and sitemap-0.xml; scripts/write-sitemap.mjs replaces
+// them with one /sitemap.xml that carries each page's last-updated date.
+const site = origin;
 const tokens = JSON.parse(readFileSync(new URL('../tokens/tokens.json', import.meta.url), 'utf8'));
 const ogImage = `${site}${base}/kit/icons/og-1200x630.png`;
 
@@ -37,6 +36,7 @@ export default defineConfig({
       },
       favicon: '/kit/icons/favicon.svg',
       head: [
+        { tag: 'link', attrs: { rel: 'sitemap', href: `${base}/sitemap.xml` } },
         { tag: 'meta', attrs: { property: 'og:image', content: ogImage } },
         { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
         { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },

@@ -4,7 +4,7 @@ description: Exact page routes, sidebar hierarchy and asset handoff for publicat
 ---
 # Batch 1C sidebar placement
 
-This is the **exact integration request** for all 35 new documentation pages, in sidebar order. These are requested routes, **not routes already wired by this batch**. Prefix each route with the existing site base `/SpaceWorks-Design-System/`. Source frontmatter supplies title/description; the publication owner must resolve Markdown source links to site routes without changing any old source/route/anchor.
+This is the **exact integration request** for all 35 new documentation pages, in sidebar order. These are requested routes, **not routes already wired by this batch**. The site is served at the root of `https://system.spaceworkslabs.tech/`, so each route below is used as it is. Source frontmatter supplies title/description; the publication owner must resolve Markdown source links to site routes without changing any old source/route/anchor.
 
 | New source page | New route below base | Sidebar path |
 | --- | --- | --- |

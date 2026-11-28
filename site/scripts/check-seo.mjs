@@ -2,18 +2,21 @@
 // regressions that cost indexing or AI citations, and warns on content issues that come from the source docs.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { base } from './site-base.mjs';
+import { base, origin } from './site-base.mjs';
 
 const dist = new URL('../dist/', import.meta.url).pathname;
-const origin = process.env.DESIGN_SITE_URL || 'https://spaceworks-labs.github.io';
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
 const read = (p) => readFileSync(join(dist, p), 'utf8');
 const failures = [];
 const warnings = [];
 const titles = new Map();
 
-const sitemap = existsSync(join(dist, 'sitemap-0.xml')) ? read('sitemap-0.xml') : '';
+const sitemap = existsSync(join(dist, 'sitemap.xml')) ? read('sitemap.xml') : '';
 const listed = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]));
+const lastmods = [...sitemap.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]);
+if (lastmods.length !== listed.size) failures.push(`sitemap.xml: ${listed.size - lastmods.length} URLs without <lastmod>`);
+for (const d of lastmods) if (Number.isNaN(Date.parse(d))) failures.push(`sitemap.xml: invalid <lastmod> ${d}`);
+for (const url of listed) if (!url.startsWith(`${origin}${base}/`)) failures.push(`sitemap.xml: ${url} is not on ${origin}`);
 const pages = walk(dist).filter((f) => f.endsWith('.html')).map((f) => relative(dist, f).replaceAll('\\', '/'))
   .filter((p) => !/^(kit|examples|pagefind)\//.test(p) && p !== '404.html');
 
@@ -45,15 +48,15 @@ for (const page of pages) {
   }
   if (title) titles.set(title, [...(titles.get(title) || []), page]);
   if (description && (description.length < 50 || description.length > 170)) warnings.push(`${page}: description is ${description.length} characters (aim for 50-170)`);
-  const h1 = (html.match(/<h1[\s>]/g) || []).length;
+  const h1 = (html.replace(/\sdata-code="[^"]*"/g, '').match(/<h1[\s>]/g) || []).length; // code-copy buttons hold sample HTML
   if (h1 !== 1) warnings.push(`${page}: ${h1} <h1> elements`);
 }
 for (const [title, list] of titles) if (list.length > 1) warnings.push(`duplicate title "${title}": ${list.join(', ')}`);
 
 const robots = existsSync(join(dist, 'robots.txt')) ? read('robots.txt') : '';
-if (!robots.includes(`Sitemap: ${origin}${base}/sitemap-index.xml`)) failures.push('robots.txt does not point at the sitemap');
+if (!robots.includes(`Sitemap: ${origin}${base}/sitemap.xml`)) failures.push('robots.txt does not point at the sitemap');
 if (/^Disallow:\s*\/\s*$/m.test(robots)) failures.push('robots.txt blocks the whole site');
-for (const file of ['llms.txt', 'llms-full.txt', 'llms-small.txt', 'sitemap-index.xml']) if (!existsSync(join(dist, file))) failures.push(`missing ${file}`);
+for (const file of ['llms.txt', 'llms-full.txt', 'llms-small.txt', 'sitemap.xml']) if (!existsSync(join(dist, file))) failures.push(`missing ${file}`);
 
 for (const w of warnings) console.warn(`check-seo warning: ${w}`);
 console.log(JSON.stringify({ seoPages: pages.length, sitemapUrls: listed.size, warnings: warnings.length, failures: failures.length }));
