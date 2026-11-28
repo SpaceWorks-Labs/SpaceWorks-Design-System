@@ -81,7 +81,7 @@ How to read it:
 | SW-22 | Event accent: brand-palette presets only | current |
 | SW-12 | Adopt Yuyu's fun elements, redone in our brand | current |
 | DS-2 | AGPL-3.0-or-later licence | current |
-| DS-3 | Starlight design site on GitHub Pages | current |
+| DS-3 | Starlight design site on GitHub Pages | superseded by DS-11 |
 | DS-4 | Mobile UX spec and mobile motion stay in the app repos | current |
 | DS-5 | Space Works UX is our own spec, inspired by Yuyu | current |
 | DS-6 | Patch, the painted wolf mascot | current |
@@ -89,13 +89,33 @@ How to read it:
 | DS-8 | Dark token retune, then "teal-lit" dark | superseded by SW-225 then SW-316 |
 | DS-9 | Links and Pages move to the SpaceWorks-Labs organisation | current |
 | DS-10 | One sign-in list, one outside-services contract and the full analytics list for every product | current |
+| DS-11 | The design system is hosted only on Cloudflare | current |
 
-Count: 68 entries, 58 from the ledger (SW-) and 10 design-only (DS-). Ledger decisions 219, 220, 222 and the
+Count: 69 entries, 58 from the ledger (SW-) and 11 design-only (DS-). Ledger decisions 219, 220, 222 and the
 other fonts and dark-mode steps are listed separately because each one changed the rules at a different date.
 
 ---
 
 ## Decisions, newest first
+
+### DS-11 — The design system is hosted only on Cloudflare
+- **Date:** 28 November
+- **Decision:** The site is served only by Cloudflare Workers Static Assets at the root of
+  `https://system.spaceworkslabs.tech`, built on every pull request and deployed from `main` by
+  `.github/workflows/deploy-cloudflare.yml`. The GitHub Pages deploy (`deploy-site.yml`) is removed and Pages is
+  switched off, so `spaceworks-labs.github.io/SpaceWorks-Design-System/` no longer serves a copy. The root and that
+  origin are the defaults (`site/scripts/site-base.mjs`); `DESIGN_SITE_BASE` and `DESIGN_SITE_URL` still override
+  them. The sitemap is one `/sitemap.xml` with a `<lastmod>` for every page, taken from the last commit of the page's
+  source. The Worker's `workers.dev` and preview addresses stay on for checks and answer with
+  `X-Robots-Tag: noindex`.
+- **Why:** The owner: "host sw design completely in cloudflare not pages". Google Search Console and Bing Webmaster
+  Tools were not discovering the pages in the system.spaceworkslabs.tech sitemap, while the Space Works website (one
+  host, one flat sitemap with dates) had its pages discovered. Two full copies of this site, each naming itself
+  canonical, competed for the same pages.
+- **Status:** current. Supersedes DS-3 and the GitHub Pages clause of decision 552.
+- **Implemented in:** `site/scripts/site-base.mjs`, `site/scripts/write-sitemap.mjs`, `site/src/routeData.ts`,
+  `site/public/_headers`, `site/public/_redirects`, `site/package.json`, `.github/workflows/deploy-cloudflare.yml`;
+  `.github/workflows/deploy-site.yml` deleted. See [current rules CR-HOSTING-01](current-rules.md#cr-hosting-01).
 
 ### SW-385 — Design site v2.0: grouped sections, long pages split, wide layout
 - **Date:** 13 November
@@ -806,8 +826,8 @@ other fonts and dark-mode steps are listed separately because each one changed t
 - **Why:** Reason not recorded beyond the commit. In practice it makes the logo masters, colours, type, voice,
   tokens and specs viewable without cloning, and later (SW-363) keeps the displayed palette in step with the
   tokens.
-- **Status:** current.
-- **Implemented in:** `site/`, `.github/workflows/deploy-site.yml`, `site/scripts/sync-kit.mjs`. Commit `fd28f82`.
+- **Status:** superseded by DS-11 (28 November): the site is hosted only on Cloudflare and the Pages deploy is removed.
+- **Implemented in:** `site/`, `.github/workflows/deploy-site.yml` (removed by DS-11), `site/scripts/sync-kit.mjs`. Commit `fd28f82`.
 
 ### DS-2 — AGPL-3.0-or-later licence
 - **Date:** 16 October
@@ -832,6 +852,10 @@ other fonts and dark-mode steps are listed separately because each one changed t
 ## Superseded decisions
 
 These are kept so the history and the reasons for each change stay visible. Each links to what replaced it.
+
+- **DS-3 — Starlight design site on GitHub Pages** (16 October). *Why it changed:* once the site moved to
+  system.spaceworkslabs.tech, the Pages copy stayed live with its own canonical links and competed with it in search.
+  *Status:* superseded by [DS-11](#ds-11--the-design-system-is-hosted-only-on-cloudflare) (28 November).
 
 ### The dark theme chain: grey-green, teal-lit, true black, solid black
 

@@ -1,4 +1,10 @@
-# Cloudflare Workers Static Assets response headers (ignored by GitHub Pages).
+# Cloudflare Workers Static Assets response headers.
+# The Worker's own *.workers.dev address (and its preview URLs) stays reachable for checks, but only
+# https://system.spaceworkslabs.tech is indexed: canonical links already point there, and this keeps the copies out of
+# search and AI answers.
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
+
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

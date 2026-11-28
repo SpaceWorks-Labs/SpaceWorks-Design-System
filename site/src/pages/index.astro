@@ -1,8 +1,9 @@
 ---
-// The design system's own landing page, served at the root of system.<domain>. Its LOOK follows the SpaceWorks product
-// landing page (the hero, the section rhythm, the quiet symbol pattern, the Deep Ink island, the reveal on scroll, the
-// box-open logo on hover); its CONTENT is only the design system: what it is, foundations, components, brand, the
-// uniform rules, how to use it, downloads and releases. Every colour is a token; every link stays inside the docs.
+// The design system's own landing page, served at the root of system.spaceworkslabs.tech. Its LOOK follows the
+// SpaceWorks product landing page (the hero, the section rhythm, the quiet symbol pattern, the Deep Ink island, the
+// reveal on scroll, the box-open logo on hover); its CONTENT is only the design system: what it is, foundations,
+// components, brand, the uniform rules, how to use it, downloads and releases. Every colour is a token; every link
+// stays inside the docs.
 import '../styles/fonts.css';
 import '../styles/generated/tokens.css';
 import '../styles/generated/box-open.css';
@@ -87,7 +88,7 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={home} />
-    <link rel="sitemap" href={u('/sitemap-index.xml')} />
+    <link rel="sitemap" href={u('/sitemap.xml')} />
     <link rel="icon" href={kitUrl('icons/favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={kitUrl('icons/icon-180.png')} />
     <meta property="og:type" content="website" />

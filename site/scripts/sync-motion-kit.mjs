@@ -8,12 +8,20 @@ import { cpSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { MOTION_SCENES } from '../../scripts/motion-scenes.mjs';
 
-// A search-result description: the first sentence when it fits, otherwise cut at a word boundary (about 160 characters).
+// A search-result description: whole sentences up to about 160 characters (a short first sentence such as "Loading
+// placeholders and progress." takes the next one too), otherwise the text cut at a word boundary.
 const metaDescription = (text) => {
   const clean = text.replace(/‵/g, '').replace(/\s+/g, ' ').trim();
-  const first = clean.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? clean;
-  if (first.length <= 165) return first;
-  return `${clean.slice(0, 157).replace(/\s+\S*$/, '')}…`;
+  const sentences = clean.match(/.+?[.!?](?=\s|$)/g) ?? [clean];
+  const cut = () => `${clean.slice(0, 157).replace(/\s+\S*$/, '').replace(/[;,:]$/, '')}…`;
+  let out = sentences[0].trim();
+  if (out.length > 165) return cut();
+  for (const next of sentences.slice(1)) {
+    if (out.length >= 70) break;
+    if (`${out} ${next.trim()}`.length > 165) return cut();
+    out = `${out} ${next.trim()}`;
+  }
+  return out;
 };
 
 export const KIT_FAMILIES = [

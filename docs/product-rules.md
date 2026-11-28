@@ -15,6 +15,8 @@ Related pages: [`theming.md`](theming.md), [`motion.md`](motion.md), [`lessons-l
 path is configuration (`DESIGN_SITE_BASE`, with `DESIGN_SITE_URL` for the origin), never hard-coded; until
 `system.<domain>` exists the GitHub Pages deploy keeps working under its repository path.
 
+> **Current rule (v2.6.1, 2026-11-28):** The design system is served only at `https://system.spaceworkslabs.tech`, at the root, by Cloudflare Workers Static Assets (DS-11). The GitHub Pages deploy is removed; `DESIGN_SITE_BASE` and `DESIGN_SITE_URL` remain overrides with the root and that origin as defaults. — supersedes the line above; see [docs/current-rules.md#cr-hosting-01](current-rules.md#cr-hosting-01).
+
 **Hosting of docs (one rule for every product).** The design system is served at `system.<domain>`. Every
 product serves its own docs on its own domain at the `/docs` route (for example `<domain>/docs`), built from this
 system's tokens; there is no separate docs site, no `docs.<domain>` and no separate docs repository.

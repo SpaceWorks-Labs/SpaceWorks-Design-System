@@ -1,6 +1,6 @@
 ---
 title: Link
-description: Navigate to a named destination or resource.
+description: Navigate to a named destination or resource: a route, a Back link, a download or an in-page target.
 ---
 
 # Link

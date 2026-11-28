@@ -1,6 +1,6 @@
 ---
 title: Button
-description: Run one clearly named action in the current task.
+description: Run one clearly named action in the current task, such as Save, Create, Retry or a confirmation.
 ---
 
 # Button

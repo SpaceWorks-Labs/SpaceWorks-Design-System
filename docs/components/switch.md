@@ -1,6 +1,6 @@
 ---
 title: Switch
-description: Represent a setting that is on or off.
+description: Represent a setting that is on or off, with a stable name and one clear way to save it.
 ---
 
 # Switch

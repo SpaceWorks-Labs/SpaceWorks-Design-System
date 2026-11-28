@@ -4,14 +4,14 @@
 </picture>
 
 <p align="center">
-  <a href="https://system.spaceworkslabs.tech/"><img src="https://img.shields.io/badge/site-spaceworks--labs.github.io-006E63?style=flat-square&labelColor=142C2A" alt="Browse the design system site"></a>
+  <a href="https://system.spaceworkslabs.tech/"><img src="https://img.shields.io/badge/site-system.spaceworkslabs.tech-006E63?style=flat-square&labelColor=142C2A" alt="Browse the design system site"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0--or--later-006E63?style=flat-square&labelColor=142C2A" alt="Licence: AGPL-3.0-or-later"></a>
 </p>
 
 The Space Works design system: brand guidelines, logo masters, icons, fonts, design tokens and the UX
 pattern specs. Use it as a git submodule in any Space Works project so every surface draws from one source.
 
-**Version: Space Works Design System v2.6.0** (`VERSION` = `2.6.0`). What changed is in [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md); earlier releases are in [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
+**Version: Space Works Design System v2.6.1** (`VERSION` = `2.6.1`). What changed is in [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md); earlier releases are in [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md), [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
 
 > **Historical (v2.1.0, 2026-11-13; the current version is in the line at the top):** `VERSION` then read `2.1.0`; this is the additive publication target under decision 397, pending its tag and release. The v2.0.1 description above remains release history. (3-N01) — supersedes the version line above; see [current release guidance](docs/current-rules.md#cr-release-01) and [v2.1 notes](docs/whats-new-v2.1.md).
 
@@ -23,19 +23,35 @@ pattern specs. Use it as a git submodule in any Space Works project so every sur
 
 > **v2.6.0 (2026-11-19):** new uniform rules for sign-in, outside services and analytics (DS-10). The note above was true when written; `VERSION` now reads **2.6.0**. The release adds rules only, so a product pinned at v2.5.1 keeps working unchanged.
 
+> **v2.6.1 (2026-11-28):** the site is served only on Cloudflare at `https://system.spaceworkslabs.tech` (DS-11); the GitHub Pages copy is switched off. `VERSION` now reads **2.6.1**. The kit itself is unchanged, so a product pinned at v2.6.0 keeps working.
+
 ```bash
 git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
 ```
 
-**Browse it at [system.spaceworkslabs.tech](https://system.spaceworkslabs.tech/)**: the logo
+**Browse it at [system.spaceworkslabs.tech](https://system.spaceworkslabs.tech/)**: the logo masters, colours, type,
+voice, every design token and the UI specs, with its own landing page, published from this repository by `site/`.
+Product docs are not hosted here or on a docs site of their own: every product serves its docs on its own domain at
+`<domain>/docs`.
 
-The intended host is `system.<domain>` (served at the root, with its own landing page). Until that exists the GitHub Pages deploy keeps working; the base path is configuration (`DESIGN_SITE_BASE`, `DESIGN_SITE_URL`), not hard-coded. Product docs are not hosted here or on a docs site of their own: every product serves its docs on its own domain at `<domain>/docs`.
-masters, colours, type, voice, every design token and the UI specs, published from this repository by
-`site/` on every push to `main`. To run it locally: `cd site && npm install && npm run dev`.
+**Hosting: Cloudflare Workers only.** The site is served by Cloudflare Workers Static Assets at the root of
+`https://system.spaceworkslabs.tech` (`site/wrangler.jsonc`; headers and redirects in `site/public/_headers` and
+`_redirects`). `.github/workflows/deploy-cloudflare.yml` builds every pull request and, on `main`, deploys and
+submits the sitemap to IndexNow. There is no GitHub Pages copy (DS-11). The address is set once in
+`site/scripts/site-base.mjs`; `DESIGN_SITE_URL` and `DESIGN_SITE_BASE` override it. From `site/`:
 
-**Cloudflare Workers.** The same build also deploys to Cloudflare Workers Static Assets at the root (`site/wrangler.jsonc`; headers and redirects in `site/public/_headers` and `_redirects`). From `site/`: `npm run preview:cf` builds for the root and serves it on the local Cloudflare runtime at `http://localhost:8787`; `DESIGN_SITE_URL=https://<host> npm run deploy:cf` builds and deploys (after `npx wrangler login`). The build also publishes `/llms.txt`, `/llms-full.txt` and `/llms-small.txt` for AI answer engines.
+| Command | What it does |
+|---|---|
+| `npm install && npm run dev` | Runs the site locally |
+| `npm run build` | Builds `site/dist` and runs every check (tokens, links, publication, SEO, encoding) |
+| `npm run preview` | Builds, then serves it on the local Cloudflare runtime at `http://localhost:8787` |
+| `npm run deploy` | Builds and deploys to Cloudflare (after `npx wrangler login`) |
+| `npm run indexnow` | Submits every URL in the built sitemap to IndexNow |
 
-**SEO, GEO and AEO.** Every build runs `site/scripts/check-seo.mjs`: it fails on a missing title, description, canonical or `og:image`, a page missing from the sitemap, invalid JSON-LD, an FAQ question in JSON-LD that is not on the page, or a broken `robots.txt`/`llms.txt`, and warns on description length, duplicate titles and extra `<h1>`s. Site-wide structured data (SpaceWorks Labs, the creator, the design system and the SpaceWorks product) lives in `site/scripts/seo.mjs`; the makerspace page is `site/src/content/docs/makerspace-management.md`. Each Cloudflare deploy ends by submitting the sitemap to IndexNow (`site/scripts/indexnow.mjs`).
+The build also publishes `/sitemap.xml` (every page with its last-updated date), `/llms.txt`, `/llms-full.txt` and
+`/llms-small.txt` for AI answer engines.
+
+**SEO, GEO and AEO.** Every build runs `site/scripts/check-seo.mjs`: it fails on a missing title, description, canonical or `og:image`, a page missing from the sitemap or a sitemap entry without `<lastmod>`, invalid JSON-LD, an FAQ question in JSON-LD that is not on the page, or a broken `robots.txt`/`llms.txt`, and warns on description length, duplicate titles and extra `<h1>`s. Site-wide structured data (SpaceWorks Labs, the creator, the design system and the SpaceWorks product) lives in `site/scripts/seo.mjs`; the makerspace page is `site/src/content/docs/makerspace-management.md`. Each Cloudflare deploy ends by submitting the sitemap to IndexNow (`site/scripts/indexnow.mjs`).
 
 ## Screenshots
 
@@ -103,7 +119,7 @@ The best screen per component or pattern area (product rules [section 12.6](docs
 | `docs/ux-rules.md` | [**SpaceWorks UX rules**](docs/ux-rules.md) (adapted from ui-ux-pro-max): behaviour rules by priority, mapped to our screens and patterns, with the pre-delivery UX checklist; the visual system is unchanged |
 | `tokens/previews/` | Rendered previews of the colour tokens, light and dark |
 | `screenshots/ux/` | Screenshots of Space Works UX in Space Works Events (light, dark and phone), used by the site's UX pages |
-| `site/` | The Starlight website published to GitHub Pages; `scripts/sync-kit.mjs` copies the kit in at build time, and `scripts/split-docs.mjs` lists which long docs are published as an overview plus one page per part (the Markdown here stays one file) |
+| `site/` | The Starlight website served by Cloudflare Workers at system.spaceworkslabs.tech; `scripts/sync-kit.mjs` copies the kit in at build time, and `scripts/split-docs.mjs` lists which long docs are published as an overview plus one page per part (the Markdown here stays one file) |
 | `references/yuyu/` | The reference boards from [Yuyu](https://github.com/twilighty-abhi/yuyu) that inspired Space Works UX |
 
 ## Brand at a glance
@@ -135,6 +151,8 @@ Add the class `dark` to `<html>` for dark mode. The font URLs in `tokens.css` ar
 `tokens/` folder.
 
 ## Changelog
+
+- **v2.6.1 — hosted only on Cloudflare, one dated sitemap, a date on every page (2026-11-28).** The site is served only by Cloudflare Workers Static Assets at `https://system.spaceworkslabs.tech`; the GitHub Pages deploy is removed and Pages switched off, so search engines see one copy (DS-11). `/sitemap.xml` replaces `sitemap-index.xml` and `sitemap-0.xml` (both redirect to it) and gives every page a `<lastmod>`; pages published from repository sources now show "Last updated". The `workers.dev` and preview addresses answer with `X-Robots-Tag: noindex`. Short and long search descriptions and one duplicate title are fixed, and the brand book's QR codes point at the new address. See [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md).
 
 - **v2.6.0 — one sign-in list, one outside-services contract, analytics for every product (2026-11-19).** New product rule 15: every product with accounts supports password, Google, Apple, GitHub, any OIDC provider, SAML 2.0, passkeys and phone code by SMS (all but password off until the operator switches them on), with two-step sign-in and recovery codes, device checks for the phone apps, sessions and "sign out everywhere". New rule 16: one contract for outside services and one provider list each for email (SMTP, Amazon SES, Resend, Postmark), SMS (Twilio, MSG91), push (FCM, APNs), chat (Slack, Discord, Mattermost, Telegram, signed webhook) and AI (Anthropic API). Rule 8.2 names every product, web and native, and adds Mixpanel; new rule 8.4 keeps one list of event names. Rules only: no token, component or asset changes. See [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md).
 

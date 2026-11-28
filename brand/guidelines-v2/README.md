@@ -16,7 +16,9 @@ node brand/guidelines-v2/build.mjs --html   # src/index.html only (open it in a 
 The script starts headless Edge with a throwaway profile, prints the PDF through the DevTools protocol
 (`Page.printToPDF`, `@page` size from `src/styles.css`), screenshots each page into `png/`, then closes Edge
 and deletes the profile. It also prints a font check (Gilroy 300 and 800, Outfit, Unbounded must all say
-`true`) and lists any element that crosses the page margins. Edge's path is set in `build.mjs` (`EDGE`).
+`true`) and lists any element that crosses the page margins. Edge's path is set in `build.mjs` (`EDGE`); on another
+system, point `EDGE_PATH` at any Chromium browser (the same variable as the site's browser checks), for example
+`EDGE_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" node brand/guidelines-v2/build.mjs`.
 
 ## Files
 
@@ -50,5 +52,5 @@ rebuild: every swatch and ratio follows.
 The QR SVGs are committed so the build needs no packages. To regenerate one (for example after a URL change):
 
 ```bash
-npx qrcode@1.5.4 -t svg -e M -q 0 -d 142C2AFF -l 00000000 -o brand/guidelines-v2/src/qr/site.svg "https://spaceworks-labs.github.io/SpaceWorks-Design-System/"
+npx qrcode@1.5.4 -t svg -e M -q 0 -d 142C2AFF -l 00000000 -o brand/guidelines-v2/src/qr/site.svg "https://system.spaceworkslabs.tech/"
 ```

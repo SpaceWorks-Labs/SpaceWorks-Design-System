@@ -1,6 +1,6 @@
 ---
 title: Checkbox
-description: Choose independent options or select rows.
+description: Choose independent options, give required consent or select rows in a table.
 ---
 
 # Checkbox

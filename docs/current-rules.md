@@ -124,4 +124,12 @@ Authority is the SpaceWorks ledger `handover/research/decisions-2026-10-18.md` (
 
 **Occurrences:** [delivery general rules](delivery.md#1-rules-every-product-follows), [static sites](delivery.md#6-stack-5-static-sites-website-docs-design-system), [new-repository checklist](delivery.md#7-checklist-for-a-new-repository), [product CI/CD rule](product-rules.md#14-cicd-pipeline), [product §12.1](product-rules.md#121-landing-page-and-feature-docs-every-project-except-the-native-apps).
 
+## CR-HOSTING-01
+
+**The design system is served only at `https://system.spaceworkslabs.tech`, by Cloudflare Workers Static Assets.** Pull requests build the site; `main` deploys it and then notifies IndexNow. There is no GitHub Pages copy and no repository sub-path: the site is at the root, and `/sitemap.xml` lists every page with its last-updated date. Passages that say the design system publishes to GitHub Pages, or that its Pages deploy "keeps working", describe the earlier setup.
+
+**Deciding authority:** DS-11, **2026-11-28** (the owner: "host sw design completely in cloudflare not pages"), superseding DS-3 (**2026-10-16**) and the GitHub Pages clause of decision 552 (**2026-11-14**).
+
+**Occurrences:** [product rules, hosting of this design system](product-rules.md), [delivery general rules](delivery.md#1-rules-every-product-follows), [static sites](delivery.md#6-stack-5-static-sites-website-docs-design-system), [DS-11](decisions.md#ds-11--the-design-system-is-hosted-only-on-cloudflare), [DS-3](decisions.md#ds-3--starlight-design-site-on-github-pages).
+
 **UX rules (added 2026-11-19, decision 937):** [SpaceWorks UX rules](ux-rules.md) set behaviour (access, input, feedback, navigation, motion behaviour, layout, data) and the pre-delivery UX checklist; they never override the visual rules in this register.

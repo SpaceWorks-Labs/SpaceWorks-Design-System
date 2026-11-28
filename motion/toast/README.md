@@ -1,4 +1,4 @@
-# Toast
+# Toast motion
 
 > **Current rule (v2.0.1, 2026-11-13):** Success expires after 8,000 ms of reading time (UX P30); errors never expire automatically. Hover, focus and awaited Undo pause expiry. Undo failure persists and can be retried; Dismiss preserves focus. Use toast.js or react/ToastDemo.tsx for the complete portable lifecycle; ToastHost.tsx is an app integration reference. Entrance/exit use base and base × .75 (180/135 ms), from the same 12 px origin. Supersedes the retained implementation/timing claims below; see [docs/current-rules.md#cr-motion-01](../../docs/current-rules.md#cr-motion-01) and [motion-flow](../../docs/motion-flow.md#toast).
 
