@@ -4,7 +4,7 @@ name: Deploy to Cloudflare
 # main. The GitHub Pages deploy (deploy-site.yml) is separate and unchanged.
 #   secrets.CLOUDFLARE_API_TOKEN   a token with the "Edit Cloudflare Workers" permission
 #   secrets.CLOUDFLARE_ACCOUNT_ID  the Cloudflare account
-#   vars.CLOUDFLARE_SITE_URL       the Cloudflare origin, for the sitemap and canonical links (e.g. https://system.example.org)
+#   vars.CLOUDFLARE_SITE_URL       the Cloudflare origin, for the sitemap and canonical links (https://system.spaceworkslabs.tech)
 on:
   push:
     branches: [main]

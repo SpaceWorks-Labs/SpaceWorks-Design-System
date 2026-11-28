@@ -6,6 +6,7 @@
   "compatibility_date": "2026-11-19",
   "workers_dev": true,
   "preview_urls": true,
+  "routes": [{ "pattern": "system.spaceworkslabs.tech", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",
