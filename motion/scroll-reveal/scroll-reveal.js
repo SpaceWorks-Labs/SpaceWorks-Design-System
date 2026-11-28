@@ -35,7 +35,7 @@
     var p = {};
     ['scene', 'copy', 'stage', 'frame', 'figure', 'content', 'reveal', 'backdrop'].forEach(function (k) { p[k] = root.querySelector('[data-seq="' + k + '"]'); });
     root.setAttribute('data-animated', '');
-    var g, pending = false, moving, raf = 0;
+    var g, pending = false, raf = 0;
     var preference = global.matchMedia('(prefers-reduced-motion: reduce)');
     var wide = global.matchMedia('(min-width: ' + min + 'px)');
     var pieces = [p.copy,p.stage,p.frame,p.figure,p.reveal,p.backdrop];
@@ -55,6 +55,7 @@
       p.figure.style.opacity = f.figureOpacity; p.backdrop.style.opacity = f.backdropOpacity;
       p.reveal.style.opacity = f.revealOpacity; p.reveal.style.transform = 'translate3d(0,' + f.revealY + 'px,0) scale(' + f.revealScale + ')';
       p.copy.inert=f.copyOpacity===0;p.figure.inert=f.figureOpacity===0;p.reveal.inert=f.revealOpacity===0;
+      root.toggleAttribute('data-moving', progress > 0 && progress < 1); // will-change only while it moves, as useScrollSequence.ts
     }
     function onScroll() { if (!pending) { pending = true; raf=requestAnimationFrame(paint); } }
     measure(); paint();
