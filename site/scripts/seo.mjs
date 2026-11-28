@@ -30,10 +30,11 @@ export const structuredData = (home) =>
       {
         '@type': 'Organization',
         '@id': `${home}#organization`,
-        name: 'SpaceWorks Labs',
-        alternateName: ['Space Works', 'SpaceWorks'],
+        name: 'Space Works',
+        alternateName: ['SpaceWorks', 'SpaceWorks Labs', 'Space Works Labs'],
+        areaServed: 'Worldwide',
         description:
-          'SpaceWorks Labs builds free, open-source, self-hosted software for makerspaces, fab labs, hardware startups, communities and makers.',
+          'Space Works builds free, open-source, self-hosted software for makerspaces, fab labs, hardware startups, communities and makers.',
         url: productSite,
         logo: `${home}kit/icons/icon-512.png`,
         sameAs: [org, productSite],

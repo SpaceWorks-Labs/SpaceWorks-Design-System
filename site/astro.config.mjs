@@ -37,6 +37,8 @@ export default defineConfig({
       favicon: '/kit/icons/favicon.svg',
       head: [
         { tag: 'link', attrs: { rel: 'sitemap', href: `${base}/sitemap.xml` } },
+        { tag: 'link', attrs: { rel: 'icon', href: `${base}/favicon.ico`, sizes: '16x16 32x32 192x192' } },
+        { tag: 'link', attrs: { rel: 'icon', href: `${base}/kit/icons/icon-192.png`, sizes: '192x192', type: 'image/png' } },
         { tag: 'meta', attrs: { property: 'og:image', content: ogImage } },
         { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
         { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
