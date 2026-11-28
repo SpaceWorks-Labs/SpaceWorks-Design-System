@@ -374,6 +374,18 @@ below). Each product supports every provider that applies to that surface:
 | Metabase, Grafana | Dashboards | Over the read-only views above |
 
 - Choose **at most one** page-analytics provider; replay and diagnostics are separate choices.
+
+> **Current rule (v2.6.3, 2026-11-28, DS-12):** **Cloudflare Web Analytics** is an approved page-analytics provider for
+> public sites served through Cloudflare: the Space Works website and this design-system site. It sets no cookie and no
+> storage key, fingerprints nobody and sends no personal data, so on those sites it may load on every public page
+> **without a consent banner**, as the one page-analytics provider. It is off until a site token (a public identifier)
+> is configured, and the Content Security Policy widens only for `https://static.cloudflareinsights.com` (script) and
+> `https://cloudflareinsights.com` (beacon) while it is on. Product apps and the docs they serve keep the consent rule
+> below. **The Space Works website also loads Microsoft Clarity** (heatmaps and session recordings, project id in
+> `content/site.json`) on every public page without a consent banner, by the owner's decision; the CSP widens for
+> `https://*.clarity.ms` only while a project id is set, and Clarity's masking stays on. See
+> [CR-ANALYTICS-01](current-rules.md#cr-analytics-01).
+
 - **Off until two things are true:** the operator configured it, and the visitor consented to that provider's
   *purpose*. Until then no script loads, no request is sent and no cookie or storage key is written.
   Withdrawal stops the provider at once (it cannot erase what the provider already holds).

@@ -124,6 +124,21 @@ Authority is the SpaceWorks ledger `handover/research/decisions-2026-10-18.md` (
 
 **Occurrences:** [delivery general rules](delivery.md#1-rules-every-product-follows), [static sites](delivery.md#6-stack-5-static-sites-website-docs-design-system), [new-repository checklist](delivery.md#7-checklist-for-a-new-repository), [product CI/CD rule](product-rules.md#14-cicd-pipeline), [product §12.1](product-rules.md#121-landing-page-and-feature-docs-every-project-except-the-native-apps).
 
+## CR-ANALYTICS-01
+
+**Cloudflare Web Analytics is the cookieless page-analytics provider of the two public Cloudflare sites.** The Space Works
+website and this design-system site may load the Cloudflare Web Analytics beacon on every public page without a consent
+banner, because it sets no cookie or storage key, fingerprints nobody and sends no personal data. It is off until a public
+site token is configured, it counts as the one page-analytics provider, and the Content Security Policy widens only for
+`static.cloudflareinsights.com` and `cloudflareinsights.com` while it is on. Product apps keep the consent rule of
+product rules §8.2. The website also loads Microsoft Clarity on every public page without a consent banner, by the
+owner's decision, with Clarity's masking on and the CSP widened for `*.clarity.ms` only while a project id is set.
+
+**Deciding authority:** DS-12, **2026-11-28** (the owner chose cookieless Cloudflare Web Analytics on both sites, and
+Microsoft Clarity on the website without a consent banner: "no need for the consent thing, its my site").
+
+**Occurrences:** [product rules §8](product-rules.md#8-analytics), [DS-12](decisions.md#ds-12--cloudflare-web-analytics-on-the-public-sites-clarity-on-the-website).
+
 ## CR-HOSTING-01
 
 **The design system is served only at `https://system.spaceworkslabs.tech`, by Cloudflare Workers Static Assets.** Pull requests build the site; `main` deploys it and then notifies IndexNow. There is no GitHub Pages copy and no repository sub-path: the site is at the root, and `/sitemap.xml` lists every page with its last-updated date. Passages that say the design system publishes to GitHub Pages, or that its Pages deploy "keeps working", describe the earlier setup.
