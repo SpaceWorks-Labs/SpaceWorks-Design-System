@@ -13,7 +13,14 @@ https://:worker.:account.workers.dev/*
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Kit files (images, previews, scripts) keep their names across releases, so they get a short cache that refreshes
+# in the background instead of a revalidation on every view. Fonts follow and replace it with their own week (a
+# matching rule's header is joined, not replaced, unless it is detached first).
+/kit/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /kit/fonts/*
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 
 /*.svgz

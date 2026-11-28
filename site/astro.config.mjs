@@ -42,6 +42,10 @@ export default defineConfig({
         { tag: 'link', attrs: { rel: 'icon', href: `${base}/kit/icons/icon-192.png`, sizes: '192x192', type: 'image/png' } },
         { tag: 'link', attrs: { rel: 'apple-touch-icon', href: `${base}/kit/icons/icon-180.png` } },
         { tag: 'link', attrs: { rel: 'manifest', href: `${base}/site.webmanifest` } },
+        // The two faces above the fold load with the HTML instead of after the stylesheet is parsed.
+        ...['Outfit-Variable', 'Gilroy-ExtraBold'].map((font) => ({
+          tag: 'link', attrs: { rel: 'preload', href: `${base}/kit/fonts/${font}.woff2`, as: 'font', type: 'font/woff2', crossorigin: '' },
+        })),
         { tag: 'meta', attrs: { name: 'theme-color', content: '#FFF4E8', media: '(prefers-color-scheme: light)' } },
         { tag: 'meta', attrs: { name: 'theme-color', content: '#000000', media: '(prefers-color-scheme: dark)' } },
         { tag: 'meta', attrs: { property: 'og:image', content: ogImage } },

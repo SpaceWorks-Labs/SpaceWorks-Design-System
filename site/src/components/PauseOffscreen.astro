@@ -1,0 +1,19 @@
+---
+// Looping box-open marks (`loop`, `loop mono`) pause while they are off screen and resume where they stopped when they
+// come back, so a page full of loaders does not keep the main thread busy. Every mark is server-rendered, so one scan
+// after parsing is enough.
+---
+
+<style is:global>
+  .sw-box[data-sw-paused] * { animation-play-state: paused !important; }
+</style>
+<script is:inline>
+  (() => {
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) e.target.toggleAttribute('data-sw-paused', !e.isIntersecting);
+    });
+    const scan = () => document.querySelectorAll('.sw-box.loop').forEach((box) => io.observe(box));
+    if (document.readyState === 'loading') addEventListener('DOMContentLoaded', scan); else scan();
+  })();
+</script>

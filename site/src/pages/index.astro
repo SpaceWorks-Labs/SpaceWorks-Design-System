@@ -7,6 +7,7 @@
 import '../styles/fonts.css';
 import '../styles/generated/tokens.css';
 import '../styles/generated/box-open.css';
+import '../styles/generated/box-open-variants.css';
 import '../styles/generated/theme-reveal.css';
 import '../styles/landing.css';
 import { readFileSync } from 'node:fs';
@@ -14,6 +15,7 @@ import { join } from 'node:path';
 import BoxMark from '../components/BoxMark.astro';
 import Wordmark from '../components/Wordmark.astro';
 import ThemeSelect from '../components/ThemeSelect.astro';
+import PauseOffscreen from '../components/PauseOffscreen.astro';
 import { kitUrl } from '../components/kit-url';
 import { archiveUrl } from '../components/release';
 import { siteName, structuredData } from '../../scripts/seo.mjs';
@@ -95,6 +97,8 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
     <link rel="icon" href={kitUrl('icons/icon-192.png')} sizes="192x192" type="image/png" />
     <link rel="apple-touch-icon" href={kitUrl('icons/icon-180.png')} />
     <link rel="manifest" href={u('/site.webmanifest')} />
+    <link rel="preload" href={kitUrl('fonts/Outfit-Variable.woff2')} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={kitUrl('fonts/Gilroy-ExtraBold.woff2')} as="font" type="font/woff2" crossorigin />
     <meta name="theme-color" content="#FFF4E8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     {cloudflareWebAnalyticsToken && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: cloudflareWebAnalyticsToken })}></script>}
@@ -122,9 +126,25 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
         new MutationObserver(mirror).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
       })();
     </script>
+    {/* Box-open splash: the first landing visit of a browser session opens the box (the kit's 1600 ms cold-start
+        opening), then fades to the page. Set before first paint; skipped without JavaScript, under reduced motion and on
+        repeat visits. The fade is pure CSS, so the overlay clears even if nothing else runs. */}
+    <script is:inline>
+      (() => {
+        try {
+          if (matchMedia('(prefers-reduced-motion: reduce)').matches || sessionStorage.getItem('sw-splash')) return;
+          sessionStorage.setItem('sw-splash', '1');
+        } catch { return; }
+        const root = document.documentElement;
+        root.classList.add('sw-splash');
+        setTimeout(() => { root.classList.remove('sw-splash'); document.querySelector('.sw-land-splash')?.remove(); }, 2200);
+      })();
+    </script>
     <script is:inline src={kitUrl('motion/theme-reveal/theme-reveal.js')}></script>
+    <PauseOffscreen />
   </head>
   <body class="sw-land">
+    <div class="sw-land-splash" aria-hidden="true"><BoxMark height={96} variant="open" /></div>
     <a href="#land-main" class="sw-land-skip">Skip to content</a>
     <header class="sw-land-header">
       <div class="sw-land-bar">

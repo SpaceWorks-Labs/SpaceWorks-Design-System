@@ -91,13 +91,32 @@ How to read it:
 | DS-10 | One sign-in list, one outside-services contract and the full analytics list for every product | current |
 | DS-11 | The design system is hosted only on Cloudflare | current |
 | DS-12 | Cloudflare Web Analytics on the public sites, Clarity on the website | current |
+| DS-13 | Site performance: off-screen loops pause, loader CSS per page, landing splash | current |
 
-Count: 69 entries, 58 from the ledger (SW-) and 11 design-only (DS-). Ledger decisions 219, 220, 222 and the
+Count: 70 entries, 58 from the ledger (SW-) and 12 design-only (DS-). Ledger decisions 219, 220, 222 and the
 other fonts and dark-mode steps are listed separately because each one changed the rules at a different date.
 
 ---
 
 ## Decisions, newest first
+
+### DS-13 — Site performance: off-screen loops pause, loader CSS per page, landing splash
+- **Date:** 28 November
+- **Decision:** (1) On the design-system site, every looping box-open mark pauses while it is off screen and resumes
+  where it stopped. (2) The site splits its synced copy of `box-open.css` rule by rule: the core (colours, logo hover,
+  forced grounds, forced colours, reduced motion) loads on every page; the `loop`, `once` and `mono` rules and their
+  keyframes load only on the pages that render them. (3) The two above-the-fold
+  fonts are preloaded. (4) `/kit/*` is cached for an hour, refreshing in the background for a day; fonts keep a week.
+  (5) The landing page opens with the box-open splash (the 1600 ms cold-start opening, then a fade to the page) on
+  the first visit of a browser session; never without JavaScript, under reduced motion or on a repeat visit.
+- **Why:** The owner reported the site as laggy. Measured with a 4x CPU slowdown, the loops kept the main thread 25-32%
+  busy on the landing page and 82-95% on the box-open page while idle, and the full 227 KB loader stylesheet cost
+  46 ms to parse on every page. The owner asked for the box-open loading animation before the main page, and for
+  nothing on the site to be lost. The kit's own `motion/box-open/` files are unchanged; products consume them as is.
+- **Status:** current.
+- **Implemented in:** `site/src/components/PauseOffscreen.astro`, `site/scripts/split-box-css.mjs`,
+  `site/scripts/sync-extra.mjs`, `site/src/components/BoxMark.astro`, `site/src/pages/index.astro`,
+  `site/src/styles/landing.css`, `site/astro.config.mjs`, `site/public/_headers`.
 
 ### DS-12 — Cloudflare Web Analytics on the public sites, Clarity on the website
 - **Date:** 28 November
