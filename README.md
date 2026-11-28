@@ -11,7 +11,7 @@
 The Space Works design system: brand guidelines, logo masters, icons, fonts, design tokens and the UX
 pattern specs. Use it as a git submodule in any Space Works project so every surface draws from one source.
 
-**Version: Space Works Design System v2.6.1** (`VERSION` = `2.6.1`). What changed is in [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md); earlier releases are in [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md), [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
+**Version: Space Works Design System v2.6.2** (`VERSION` = `2.6.2`). What changed is in [`docs/whats-new-v2.6.2.md`](docs/whats-new-v2.6.2.md); earlier releases are in [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md), [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md), [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
 
 > **Historical (v2.1.0, 2026-11-13; the current version is in the line at the top):** `VERSION` then read `2.1.0`; this is the additive publication target under decision 397, pending its tag and release. The v2.0.1 description above remains release history. (3-N01) — supersedes the version line above; see [current release guidance](docs/current-rules.md#cr-release-01) and [v2.1 notes](docs/whats-new-v2.1.md).
 
@@ -24,6 +24,8 @@ pattern specs. Use it as a git submodule in any Space Works project so every sur
 > **v2.6.0 (2026-11-19):** new uniform rules for sign-in, outside services and analytics (DS-10). The note above was true when written; `VERSION` now reads **2.6.0**. The release adds rules only, so a product pinned at v2.5.1 keeps working unchanged.
 
 > **v2.6.1 (2026-11-28):** the site is served only on Cloudflare at `https://system.spaceworkslabs.tech` (DS-11); the GitHub Pages copy is switched off. `VERSION` now reads **2.6.1**. The kit itself is unchanged, so a product pinned at v2.6.0 keeps working.
+
+> **v2.6.2 (2026-11-28):** the pinned scroll story sets `will-change` while it moves, as its own rule always said. `VERSION` now reads **2.6.2**. Tokens, components and timings are unchanged.
 
 ```bash
 git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
@@ -152,6 +154,7 @@ Add the class `dark` to `<html>` for dark mode. The font URLs in `tokens.css` ar
 
 ## Changelog
 
+- **v2.6.2 — the pinned scroll story composites while it moves (2026-11-28).** The `[data-moving]` rule in `motion/scroll-reveal/scroll-reveal.css` and `react/landing-scroll.css` was empty, and the plain-JS `scroll-reveal.js` never set `data-moving`, so the scaled frame and fading layers were repainted on every scroll frame and the hero stuttered. The rule now sets `will-change: transform, opacity` on the moving pieces (backdrop and figure included), and `scroll-reveal.js` toggles `data-moving` while progress is between 0 and 1, as `useScrollSequence.ts` already did. See [`docs/whats-new-v2.6.2.md`](docs/whats-new-v2.6.2.md).
 - **v2.6.1 — hosted only on Cloudflare, one dated sitemap, a date on every page (2026-11-28).** The site is served only by Cloudflare Workers Static Assets at `https://system.spaceworkslabs.tech`; the GitHub Pages deploy is removed and Pages switched off, so search engines see one copy (DS-11). `/sitemap.xml` replaces `sitemap-index.xml` and `sitemap-0.xml` (both redirect to it) and gives every page a `<lastmod>`; pages published from repository sources now show "Last updated". The `workers.dev` and preview addresses answer with `X-Robots-Tag: noindex`. Short and long search descriptions and one duplicate title are fixed, and the brand book's QR codes point at the new address. See [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md).
 
 - **v2.6.0 — one sign-in list, one outside-services contract, analytics for every product (2026-11-19).** New product rule 15: every product with accounts supports password, Google, Apple, GitHub, any OIDC provider, SAML 2.0, passkeys and phone code by SMS (all but password off until the operator switches them on), with two-step sign-in and recovery codes, device checks for the phone apps, sessions and "sign out everywhere". New rule 16: one contract for outside services and one provider list each for email (SMTP, Amazon SES, Resend, Postmark), SMS (Twilio, MSG91), push (FCM, APNs), chat (Slack, Discord, Mattermost, Telegram, signed webhook) and AI (Anthropic API). Rule 8.2 names every product, web and native, and adds Mixpanel; new rule 8.4 keeps one list of event names. Rules only: no token, component or asset changes. See [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md).

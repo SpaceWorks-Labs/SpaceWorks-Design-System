@@ -34,7 +34,7 @@
 .sw-hub-seq[data-animated] .sw-hub-seq-reveal { position: absolute; inset: 0; z-index: 1; display: grid; align-content: center;
   border: 0; background: none; opacity: 0; transform-origin: 50% 40%; }
 .sw-hub-seq[data-animated] .sw-hub-intro { padding-block: 32px; }
-.sw-hub-seq[data-moving] :is(.sw-hub-seq-copy, .sw-hub-seq-stage, .sw-hub-seq-frame, .sw-hub-seq-reveal) {  }
+.sw-hub-seq[data-moving] :is(.sw-hub-seq-copy, .sw-hub-seq-stage, .sw-hub-seq-frame, .sw-hub-seq-reveal, .sw-hub-seq-backdrop, [data-seq="figure"]) { will-change: transform, opacity; }
 
 /* ── Handover steps beside the pinned record ───────────────────────────────────────────── */
 .sw-hub-scrolly { display: grid; gap: 48px; margin-top: 48px; }
