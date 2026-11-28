@@ -24,7 +24,7 @@ export const structuredData = (home) =>
         name: 'SpaceWorks Labs',
         alternateName: ['Space Works', 'SpaceWorks'],
         description:
-          'SpaceWorks Labs builds free, open-source, self-hosted software for makerspaces, fab labs and communities.',
+          'SpaceWorks Labs builds free, open-source, self-hosted software for makerspaces, fab labs, hardware startups, communities and makers.',
         url: productSite,
         logo: `${home}kit/icons/icon-512.png`,
         sameAs: [org, productSite],
@@ -64,6 +64,10 @@ export const structuredData = (home) =>
         applicationCategory: 'BusinessApplication',
         applicationSubCategory: 'Makerspace management software',
         operatingSystem: 'Web',
+        audience: {
+          '@type': 'Audience',
+          audienceType: 'Makerspaces, fab labs, hackerspaces, hardware startups, tool libraries and individual makers',
+        },
         license,
         isAccessibleForFree: true,
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },

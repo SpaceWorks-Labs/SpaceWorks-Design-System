@@ -79,7 +79,7 @@ export default defineConfig({
           projectName: siteName,
           description: siteDescription,
           details:
-            'This is the design system of SpaceWorks (https://spaceworkslabs.tech/), free, open-source, self-hosted makerspace management software from SpaceWorks Labs for inventory, equipment lending, machines, events and members.',
+            'This is the design system of SpaceWorks (https://spaceworkslabs.tech/), free, open-source, self-hosted makerspace management software from SpaceWorks Labs for makerspaces, fab labs, hardware startups and individual makers: inventory, equipment lending, machines, events and members.',
           promote: ['overview', 'makerspace-management'],
         }),
       ],
