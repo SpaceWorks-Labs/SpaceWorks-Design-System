@@ -35,6 +35,8 @@ masters, colours, type, voice, every design token and the UI specs, published fr
 
 **Cloudflare Workers.** The same build also deploys to Cloudflare Workers Static Assets at the root (`site/wrangler.jsonc`; headers and redirects in `site/public/_headers` and `_redirects`). From `site/`: `npm run preview:cf` builds for the root and serves it on the local Cloudflare runtime at `http://localhost:8787`; `DESIGN_SITE_URL=https://<host> npm run deploy:cf` builds and deploys (after `npx wrangler login`). The build also publishes `/llms.txt`, `/llms-full.txt` and `/llms-small.txt` for AI answer engines.
 
+**SEO, GEO and AEO.** Every build runs `site/scripts/check-seo.mjs`: it fails on a missing title, description, canonical or `og:image`, a page missing from the sitemap, invalid JSON-LD, an FAQ question in JSON-LD that is not on the page, or a broken `robots.txt`/`llms.txt`, and warns on description length, duplicate titles and extra `<h1>`s. Site-wide structured data (SpaceWorks Labs, the creator, the design system and the SpaceWorks product) lives in `site/scripts/seo.mjs`; the makerspace page is `site/src/content/docs/makerspace-management.md`. Each Cloudflare deploy ends by submitting the sitemap to IndexNow (`site/scripts/indexnow.mjs`).
+
 ## Screenshots
 
 > **Refreshed 2026-11-15 (v2.5.1).** The published site, captured from the production build in **both themes, side by side**: desktop (1440 px) light and dark, and the phone (390 px) light and dark. The Home row is the v2.5 landing page. Each thumbnail links to the full image; all 48 files are in [`screenshots/site/`](screenshots/site/) and are re-captured with `node scripts/capture-site-screenshots.mjs` after a site build.
