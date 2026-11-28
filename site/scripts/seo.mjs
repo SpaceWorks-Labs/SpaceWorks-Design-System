@@ -73,6 +73,8 @@ export const structuredData = (home) =>
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
         publisher: { '@id': `${home}#organization` },
         sameAs: ['https://github.com/SpaceWorks-Labs/SpaceWorks'],
+        keywords:
+          'makerspace management software, fab lab management software, hackerspace software, tool library software, equipment lending, inventory management, 3D printing queue, open source, self-hosted',
       },
     ],
   });
