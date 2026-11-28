@@ -24,7 +24,8 @@ const [major, minor] = version.split('.');
 const notes = u(`/whats-new-v${major}-${minor}/`);
 const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
 const home = new URL(u('/'), Astro.site).href;
-const description = 'The Space Works Design System: tokens, components, brand, motion and the uniform rules every Space Works product follows.';
+const title = 'Space Works Design System: Tokens, Components and Brand';
+const description = 'The open-source design system behind SpaceWorks makerspace software: design tokens, 19 components, brand, motion and UX rules for web, Android and iOS.';
 const ogImage = new URL(kitUrl('icons/og-1200x630.png'), Astro.site).href;
 
 const nav = [
@@ -83,7 +84,7 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{siteName}</title>
+    <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={home} />
     <link rel="sitemap" href={u('/sitemap-index.xml')} />
@@ -91,7 +92,7 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
     <link rel="apple-touch-icon" href={kitUrl('icons/icon-180.png')} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteName} />
-    <meta property="og:title" content={siteName} />
+    <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={home} />
     <meta property="og:image" content={ogImage} />
@@ -352,6 +353,7 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
         <p class="sw-land-footer-note">Space Works Design System v{version}. Open source under the GNU AGPL v3 or later. Maintained by SpaceWorks Labs.</p>
         <nav aria-label="Footer" class="sw-land-footer-links">
           {nav.map(([label, href]) => <a href={u(href)} class="sw-land-footer-link">{label}</a>)}
+          <a href={u('/makerspace-management/')} class="sw-land-footer-link">Makerspace software</a>
           <a href={u('/about/credits/')} class="sw-land-footer-link">Credits and licences</a>
           <a href={repo} class="sw-land-footer-link" rel="noreferrer noopener">GitHub</a>
         </nav>

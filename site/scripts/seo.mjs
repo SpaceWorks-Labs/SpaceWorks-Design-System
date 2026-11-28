@@ -1,11 +1,19 @@
 // Search and answer-engine metadata shared by the Starlight pages (astro.config.mjs) and the landing page.
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
 export const siteName = 'Space Works Design System';
 export const siteDescription =
   'The Space Works design system: logo, colour, type, voice, design tokens, UI specs and Space Works UX.';
 export const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
+const org = 'https://github.com/SpaceWorks-Labs';
+const productSite = 'https://spaceworkslabs.tech/';
+const license = 'https://www.gnu.org/licenses/agpl-3.0.html';
+// The build runs from site/, the same way the landing page reads VERSION.
+const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim();
 
-// JSON-LD for the whole site: the publisher and the website, linked by @id. `home` is the absolute site root with a
-// trailing slash.
+// JSON-LD for the whole site, linked by @id: the publisher, the website, the design system it documents, and the
+// SpaceWorks product it is the design system of. `home` is the absolute site root with a trailing slash.
 export const structuredData = (home) =>
   JSON.stringify({
     '@context': 'https://schema.org',
@@ -13,10 +21,13 @@ export const structuredData = (home) =>
       {
         '@type': 'Organization',
         '@id': `${home}#organization`,
-        name: 'Space Works',
-        url: home,
+        name: 'SpaceWorks Labs',
+        alternateName: ['Space Works', 'SpaceWorks'],
+        description:
+          'SpaceWorks Labs builds free, open-source, self-hosted software for makerspaces, fab labs, hardware startups, communities and makers.',
+        url: productSite,
         logo: `${home}kit/icons/icon-512.png`,
-        sameAs: [repo],
+        sameAs: [org, productSite],
       },
       {
         '@type': 'WebSite',
@@ -26,6 +37,42 @@ export const structuredData = (home) =>
         url: home,
         inLanguage: 'en',
         publisher: { '@id': `${home}#organization` },
+        about: { '@id': `${home}#design-system` },
+      },
+      {
+        '@type': 'SoftwareSourceCode',
+        '@id': `${home}#design-system`,
+        name: siteName,
+        description:
+          'Design tokens, components, brand, motion and UX rules shared by every SpaceWorks product, for web, Android and iOS.',
+        url: home,
+        codeRepository: repo,
+        license,
+        version,
+        programmingLanguage: ['CSS', 'JSON', 'TypeScript', 'Kotlin', 'Swift'],
+        isAccessibleForFree: true,
+        author: { '@id': `${home}#organization` },
+        isPartOf: { '@id': `${home}#spaceworks` },
+      },
+      {
+        '@type': 'SoftwareApplication',
+        '@id': `${home}#spaceworks`,
+        name: 'SpaceWorks',
+        description:
+          'Open-source, self-hosted makerspace management software: inventory, tool and equipment lending with QR check-out, 3D printing, members and an audit trail.',
+        url: productSite,
+        applicationCategory: 'BusinessApplication',
+        applicationSubCategory: 'Makerspace management software',
+        operatingSystem: 'Web',
+        audience: {
+          '@type': 'Audience',
+          audienceType: 'Makerspaces, fab labs, hackerspaces, hardware startups, tool libraries and individual makers',
+        },
+        license,
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        publisher: { '@id': `${home}#organization` },
+        sameAs: ['https://github.com/SpaceWorks-Labs/SpaceWorks'],
       },
     ],
   });

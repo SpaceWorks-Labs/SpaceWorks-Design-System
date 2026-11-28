@@ -75,7 +75,13 @@ export default defineConfig({
       plugins: [
         starlightLinksValidator(),
         // /llms.txt, /llms-full.txt and /llms-small.txt: the docs as plain Markdown for AI answer engines.
-        starlightLlmsTxt({ projectName: siteName, description: siteDescription }),
+        starlightLlmsTxt({
+          projectName: siteName,
+          description: siteDescription,
+          details:
+            'This is the design system of SpaceWorks (https://spaceworkslabs.tech/), free, open-source, self-hosted makerspace management software from SpaceWorks Labs for makerspaces, fab labs, hardware startups and individual makers: inventory, equipment lending, machines, events and members.',
+          promote: ['overview', 'makerspace-management'],
+        }),
       ],
       // Design System v2.0 information architecture (decision 385): start, brand, foundations, motion, components,
       // content, rules, reference. Long docs are split into an overview plus parts (scripts/split-docs.mjs). Groups
@@ -83,7 +89,7 @@ export default defineConfig({
       sidebar: [
         {
           label: 'Start here',
-          items: [{ label: 'Overview', link: '/overview/' }, ...publicationItems('Start here'), 'tokens/using-the-kit', 'whats-new-v2'],
+          items: [{ label: 'Overview', link: '/overview/' }, ...publicationItems('Start here'), 'tokens/using-the-kit', 'makerspace-management', 'whats-new-v2'],
         },
         {
           label: 'Foundations',
