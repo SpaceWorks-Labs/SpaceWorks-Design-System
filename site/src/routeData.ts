@@ -18,7 +18,7 @@ const trail = (entries: Entry[], path: string[] = []): string[] | undefined => {
 
 export const onRequest = defineRouteMiddleware((context) => {
   const route = context.locals.starlightRoute;
-  if (route.id === '404') return;
+  if (context.url.pathname.endsWith('/404/') || context.url.pathname.endsWith('/404')) return;
   const site = context.site!;
   const home = new URL(import.meta.env.BASE_URL, site).href;
   const url = new URL(context.url.pathname, site).href;

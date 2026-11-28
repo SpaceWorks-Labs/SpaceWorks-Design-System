@@ -47,6 +47,7 @@ export default defineConfig({
       social: [{ icon: 'github', label: 'GitHub', href: repo }],
       editLink: { baseUrl: `${repo}/edit/main/site/` },
       lastUpdated: true,
+      disable404Route: true,
       routeMiddleware: './src/routeData.ts',
       customCss: [
         './src/styles/fonts.css',
