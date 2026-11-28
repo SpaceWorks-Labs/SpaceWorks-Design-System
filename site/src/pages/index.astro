@@ -15,6 +15,7 @@ import Wordmark from '../components/Wordmark.astro';
 import ThemeSelect from '../components/ThemeSelect.astro';
 import { kitUrl } from '../components/kit-url';
 import { archiveUrl } from '../components/release';
+import { siteName, structuredData } from '../../scripts/seo.mjs';
 
 const root = import.meta.env.BASE_URL.replace(/\/$/, '');
 const u = (path: string) => `${root}${path}`;
@@ -22,6 +23,9 @@ const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim(
 const [major, minor] = version.split('.');
 const notes = u(`/whats-new-v${major}-${minor}/`);
 const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
+const home = new URL(u('/'), Astro.site).href;
+const description = 'The Space Works Design System: tokens, components, brand, motion and the uniform rules every Space Works product follows.';
+const ogImage = new URL(kitUrl('icons/og-1200x630.png'), Astro.site).href;
 
 const nav = [
   ['Foundations', '/foundations/'],
@@ -79,11 +83,24 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Space Works Design System</title>
-    <meta name="description" content="The Space Works Design System: tokens, components, brand, motion and the uniform rules every Space Works product follows." />
+    <title>{siteName}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={home} />
+    <link rel="sitemap" href={u('/sitemap-index.xml')} />
     <link rel="icon" href={kitUrl('icons/favicon.svg')} type="image/svg+xml" />
-    <meta property="og:title" content="Space Works Design System" />
-    <meta property="og:image" content={kitUrl('icons/og-1200x630.png')} />
+    <link rel="apple-touch-icon" href={kitUrl('icons/icon-180.png')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={siteName} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={home} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={siteName} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
+    <script type="application/ld+json" is:inline set:html={structuredData(home)} />
     {/* Light is the default; dark only after a reader chooses it, remembered under the docs' own key. */}
     <script is:inline>
       (() => {

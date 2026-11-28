@@ -2,12 +2,14 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
+import starlightLlmsTxt from 'starlight-llms-txt';
 import { satteri } from '@astrojs/markdown-satteri';
 import { readFileSync } from 'node:fs';
 import { baseLinksPlugin } from './src/plugins/base-links.mjs';
 import { splitItems } from './scripts/split-docs.mjs';
 import { publicationItems } from './scripts/publication-map.mjs';
 import { base, astroBase } from './scripts/site-base.mjs';
+import { siteName, siteDescription, repo, structuredData } from './scripts/seo.mjs';
 
 // The intended host is system.<domain> (decision 552), served at the root. Until that DNS exists the GitHub Pages
 // deploy keeps working at https://spaceworks-labs.github.io/SpaceWorks-Design-System/. Nothing is hard-coded:
@@ -15,7 +17,7 @@ import { base, astroBase } from './scripts/site-base.mjs';
 //   DESIGN_SITE_BASE  the path the site is served under ("/" at system.<domain>); default /SpaceWorks-Design-System
 const site = process.env.DESIGN_SITE_URL || 'https://spaceworks-labs.github.io';
 const tokens = JSON.parse(readFileSync(new URL('../tokens/tokens.json', import.meta.url), 'utf8'));
-const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
+const ogImage = `${site}${base}/kit/icons/og-1200x630.png`;
 
 export default defineConfig({
   site,
@@ -26,9 +28,8 @@ export default defineConfig({
   redirects: { '/whats-new': `${base}/whats-new-v2/` },
   integrations: [
     starlight({
-      title: 'Space Works Design System',
-      description:
-        'The Space Works design system: logo, colour, type, voice, design tokens, UI specs and Space Works UX.',
+      title: siteName,
+      description: siteDescription,
       logo: {
         light: './src/assets/kit/lockup-horizontal.svg',
         dark: './src/assets/kit/lockup-horizontal-reversed.svg',
@@ -36,11 +37,18 @@ export default defineConfig({
       },
       favicon: '/kit/icons/favicon.svg',
       head: [
-        { tag: 'meta', attrs: { property: 'og:image', content: `${site}${base}/kit/icons/og-1200x630.png` } },
+        { tag: 'meta', attrs: { property: 'og:image', content: ogImage } },
+        { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+        { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+        { tag: 'meta', attrs: { property: 'og:image:alt', content: siteName } },
+        { tag: 'meta', attrs: { name: 'twitter:image', content: ogImage } },
+        { tag: 'script', attrs: { type: 'application/ld+json' }, content: structuredData(`${site}${base}/`) },
       ],
       social: [{ icon: 'github', label: 'GitHub', href: repo }],
       editLink: { baseUrl: `${repo}/edit/main/site/` },
       lastUpdated: true,
+      disable404Route: true,
+      routeMiddleware: './src/routeData.ts',
       customCss: [
         './src/styles/fonts.css',
         './src/styles/generated/tokens.css',
@@ -64,7 +72,11 @@ export default defineConfig({
           frames: { shadowColor: 'transparent' },
         },
       },
-      plugins: [starlightLinksValidator()],
+      plugins: [
+        starlightLinksValidator(),
+        // /llms.txt, /llms-full.txt and /llms-small.txt: the docs as plain Markdown for AI answer engines.
+        starlightLlmsTxt({ projectName: siteName, description: siteDescription }),
+      ],
       // Design System v2.0 information architecture (decision 385): start, brand, foundations, motion, components,
       // content, rules, reference. Long docs are split into an overview plus parts (scripts/split-docs.mjs). Groups
       // start collapsed (the one holding the current page opens), so the whole map fits on one screen.

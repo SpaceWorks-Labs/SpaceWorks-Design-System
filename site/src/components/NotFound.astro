@@ -1,0 +1,37 @@
+---
+// The 404 page: Patch walking over with the wrench (the house poster-and-Play pattern from MediaEnhancements, so it
+// never autoplays), a light-hearted line that the page is still being built, and the ways back into the docs.
+import { LinkButton } from '@astrojs/starlight/components';
+import { media, thumb } from './media';
+import { kitUrl } from './kit-url';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const patch = (theme: 'light' | 'dark') => {
+  const path = theme === 'dark' ? 'mascot/dark/compressed/walk/patch-walk-animated.webp' : 'mascot/compressed/walk/patch-walk-animated.webp';
+  return { ...thumb(path), 'data-animation': media[path]?.animated ? kitUrl(path) : undefined };
+};
+const links = [
+  ['Overview', '/overview/'],
+  ['Components', '/components/'],
+  ['Foundations', '/foundations/'],
+  ['Downloads', '/downloads/'],
+];
+---
+
+<div class="not-content sw-404">
+  <p class="sw-404__code" aria-hidden="true">404</p>
+  {(['light', 'dark'] as const).map((theme) => (
+    <span class={`sw-404__patch sw-404__patch--${theme}`}>
+      <img {...patch(theme)} alt="Patch, the Space Works mascot, walking over with a wrench" decoding="async" />
+    </span>
+  ))}
+  <p class="sw-404__lead">
+    Patch has fetched the wrench and our designer is on it. This page has not been built yet, or the address has a
+    typo.
+  </p>
+  <p class="sw-404__hint">Until it ships, these pages are ready:</p>
+  <div class="sw-404__actions">
+    <LinkButton href={`${base}/`} icon="right-arrow">Go to the home page</LinkButton>
+    {links.map(([label, path]) => <LinkButton href={`${base}${path}`} variant="secondary">{label}</LinkButton>)}
+  </div>
+</div>

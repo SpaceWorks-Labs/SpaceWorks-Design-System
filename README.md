@@ -33,6 +33,8 @@ The intended host is `system.<domain>` (served at the root, with its own landing
 masters, colours, type, voice, every design token and the UI specs, published from this repository by
 `site/` on every push to `main`. To run it locally: `cd site && npm install && npm run dev`.
 
+**Cloudflare Workers.** The same build also deploys to Cloudflare Workers Static Assets at the root (`site/wrangler.jsonc`; headers and redirects in `site/public/_headers` and `_redirects`). From `site/`: `npm run preview:cf` builds for the root and serves it on the local Cloudflare runtime at `http://localhost:8787`; `DESIGN_SITE_URL=https://<host> npm run deploy:cf` builds and deploys (after `npx wrangler login`). The build also publishes `/llms.txt`, `/llms-full.txt` and `/llms-small.txt` for AI answer engines.
+
 ## Screenshots
 
 > **Refreshed 2026-11-15 (v2.5.1).** The published site, captured from the production build in **both themes, side by side**: desktop (1440 px) light and dark, and the phone (390 px) light and dark. The Home row is the v2.5 landing page. Each thumbnail links to the full image; all 48 files are in [`screenshots/site/`](screenshots/site/) and are re-captured with `node scripts/capture-site-screenshots.mjs` after a site build.

@@ -1,0 +1,19 @@
+---
+// Replaces Starlight's built-in 404 (disable404Route in astro.config.mjs) with the same splash layout, outside the
+// docs collection so it stays out of search, llms.txt and the sitemap.
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import NotFound from '../components/NotFound.astro';
+---
+
+<StarlightPage
+  frontmatter={{
+    title: 'This page is still in the box',
+    description: 'The page you asked for has not been built yet. Patch and the designer are on it.',
+    template: 'splash',
+    editUrl: false,
+    lastUpdated: false,
+    pagefind: false,
+  }}
+>
+  <NotFound />
+</StarlightPage>

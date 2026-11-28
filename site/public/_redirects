@@ -1,0 +1,3 @@
+# Cloudflare Workers Static Assets redirects (GitHub Pages falls back to Astro's HTML redirect).
+/whats-new /whats-new-v2/ 301
+/whats-new/ /whats-new-v2/ 301
