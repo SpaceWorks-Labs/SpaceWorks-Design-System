@@ -9,6 +9,15 @@ export const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System
 const org = 'https://github.com/SpaceWorks-Labs';
 const productSite = 'https://spaceworkslabs.tech/';
 const license = 'https://www.gnu.org/licenses/agpl-3.0.html';
+export const creator = {
+  name: 'Shaan Shoukath',
+  url: 'https://www.shaans.works',
+  sameAs: [
+    'https://github.com/Shaan-Shoukath',
+    'https://www.linkedin.com/in/shaan-shoukath-04a9b12b2/',
+    'https://medium.com/@shaanshoukath',
+  ],
+};
 // The build runs from site/, the same way the landing page reads VERSION.
 const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim();
 
@@ -28,6 +37,17 @@ export const structuredData = (home) =>
         url: productSite,
         logo: `${home}kit/icons/icon-512.png`,
         sameAs: [org, productSite],
+        founder: { '@id': `${home}#creator` },
+      },
+      {
+        '@type': 'Person',
+        '@id': `${home}#creator`,
+        name: creator.name,
+        url: creator.url,
+        sameAs: creator.sameAs,
+        jobTitle: 'Backend engineer',
+        homeLocation: { '@type': 'Place', name: 'Kochi, Kerala, India' },
+        worksFor: { '@id': `${home}#organization` },
       },
       {
         '@type': 'WebSite',
@@ -52,6 +72,7 @@ export const structuredData = (home) =>
         programmingLanguage: ['CSS', 'JSON', 'TypeScript', 'Kotlin', 'Swift'],
         isAccessibleForFree: true,
         author: { '@id': `${home}#organization` },
+        creator: { '@id': `${home}#creator` },
         isPartOf: { '@id': `${home}#spaceworks` },
       },
       {
@@ -72,6 +93,7 @@ export const structuredData = (home) =>
         isAccessibleForFree: true,
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
         publisher: { '@id': `${home}#organization` },
+        creator: { '@id': `${home}#creator` },
         sameAs: ['https://github.com/SpaceWorks-Labs/SpaceWorks'],
         keywords:
           'makerspace management software, fab lab management software, hackerspace software, tool library software, equipment lending, inventory management, 3D printing queue, open source, self-hosted',

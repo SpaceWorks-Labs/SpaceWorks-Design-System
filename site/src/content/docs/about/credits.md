@@ -3,6 +3,12 @@ title: Credits and licences
 description: Where the Space Works design kit comes from, and the licences that cover it.
 ---
 
+## Made by
+
+The Space Works Design System and [SpaceWorks](/makerspace-management/) are created by
+[Shaan Shoukath](https://www.shaans.works) ([GitHub](https://github.com/Shaan-Shoukath)) and developed in the open by
+[SpaceWorks Labs](https://github.com/SpaceWorks-Labs).
+
 ## Visual identity
 
 The colour, type, logo, icons and voice come only from the Space Works brand guidelines v1, exported from

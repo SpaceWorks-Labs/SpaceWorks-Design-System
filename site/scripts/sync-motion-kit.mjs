@@ -8,6 +8,14 @@ import { cpSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { MOTION_SCENES } from '../../scripts/motion-scenes.mjs';
 
+// A search-result description: the first sentence when it fits, otherwise cut at a word boundary (about 160 characters).
+const metaDescription = (text) => {
+  const clean = text.replace(/‵/g, '').replace(/\s+/g, ' ').trim();
+  const first = clean.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? clean;
+  if (first.length <= 165) return first;
+  return `${clean.slice(0, 157).replace(/\s+\S*$/, '')}…`;
+};
+
 export const KIT_FAMILIES = [
   ['route-transition', 'Route transition'], ['page-enter', 'Page enter'], ['scroll-reveal', 'Scroll reveal and pinned hero'],
   ['overlays', 'Overlays'], ['toast', 'Toast'], ['sidebar', 'Sidebar and tab indicator'], ['collapse', 'Collapse and chevrons'],
@@ -35,7 +43,7 @@ export function syncMotionKit({ root, kit, docsDir, repo, prepare, splitTitle })
       .join('\n');
     writeFileSync(
       join(docsDir, 'motion', `${slug}.mdx`),
-      `---\ntitle: "${title.replace(/"/g, '\\"')}"\ndescription: "${intro.replace(/"/g, '\\"').replace(/‵/g, '').slice(0, 280)}"\nsidebar: { order: ${10 + index}, label: "${label}" }\neditUrl: ${repo}/edit/main/motion/${slug}/README.md\n---\n\nimport MotionPreview from '../../../components/MotionPreview.astro';\n\n<div class="not-content sw-kit-prevs">\n${previews}\n</div>\n\n## Live demo\n\nThe page below is the real [\`demo.html\`](${base}/${slug}/demo.html) from the kit. Use its "Toggle dark" button for the dark theme.\n\n<iframe title="${label} demo" src="${base}/${slug}/demo.html" class="not-content" style="width:100%;height:520px;border:1px solid var(--sl-color-gray-5);border-radius:12px" loading="lazy"></iframe>\n\n${prepare(rest, 'motion/' + slug)}\n## Source\n\nCopied from [\`motion/${slug}/\`](${tree}/${slug}) on every build: the stylesheet, \`demo.html\`, \`react/\` copies of the app files and the \`previews/\`.\n`,
+      `---\ntitle: "${title.replace(/"/g, '\\"')}"\ndescription: "${metaDescription(intro).replace(/"/g, '\\"')}"\nsidebar: { order: ${10 + index}, label: "${label}" }\neditUrl: ${repo}/edit/main/motion/${slug}/README.md\n---\n\nimport MotionPreview from '../../../components/MotionPreview.astro';\n\n<div class="not-content sw-kit-prevs">\n${previews}\n</div>\n\n## Live demo\n\nThe page below is the real [\`demo.html\`](${base}/${slug}/demo.html) from the kit. Use its "Toggle dark" button for the dark theme.\n\n<iframe title="${label} demo" src="${base}/${slug}/demo.html" class="not-content" style="width:100%;height:520px;border:1px solid var(--sl-color-gray-5);border-radius:12px" loading="lazy"></iframe>\n\n${prepare(rest, 'motion/' + slug)}\n## Source\n\nCopied from [\`motion/${slug}/\`](${tree}/${slug}) on every build: the stylesheet, \`demo.html\`, \`react/\` copies of the app files and the \`previews/\`.\n`,
     );
   });
 
