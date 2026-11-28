@@ -1,0 +1,45 @@
+name: Deploy to Cloudflare
+
+# Builds site/ for the root and deploys it to Cloudflare Workers Static Assets (site/wrangler.jsonc) on every push to
+# main. The GitHub Pages deploy (deploy-site.yml) is separate and unchanged.
+#   secrets.CLOUDFLARE_API_TOKEN   a token with the "Edit Cloudflare Workers" permission
+#   secrets.CLOUDFLARE_ACCOUNT_ID  the Cloudflare account
+#   vars.CLOUDFLARE_SITE_URL       the Cloudflare origin, for the sitemap and canonical links (e.g. https://system.example.org)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history, so each page's "last updated" date is right
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Previews match tokens and motion sources
+        run: node scripts/check-previews.mjs
+        working-directory: .
+      - run: npm ci
+      - run: npm run build:cf
+        env:
+          DESIGN_SITE_URL: ${{ vars.CLOUDFLARE_SITE_URL }}
+      - run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

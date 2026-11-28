@@ -92,3 +92,4 @@ public/examples/
 public/robots.txt
 build-batch3.log
 verification/
+.wrangler/
