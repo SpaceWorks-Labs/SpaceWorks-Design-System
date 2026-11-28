@@ -12,7 +12,7 @@ tool library in one place: what equipment exists, who may use or borrow it, what
 each handover. **SpaceWorks** is free, open-source, self-hosted makerspace management software from SpaceWorks
 Labs, and this design system is the one it is built with.
 
-- Website: [SpaceWorks](https://spaceworks-labs.github.io/SpaceWorks-Website/)
+- Website: [SpaceWorks](https://spaceworkslabs.tech/)
 - Source code and installation guide: [SpaceWorks-Labs/SpaceWorks](https://github.com/SpaceWorks-Labs/SpaceWorks)
 - Licence: AGPL-3.0-or-later. Stack: Django and React.
 

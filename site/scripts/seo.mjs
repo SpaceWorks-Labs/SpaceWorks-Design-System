@@ -7,7 +7,7 @@ export const siteDescription =
   'The Space Works design system: logo, colour, type, voice, design tokens, UI specs and Space Works UX.';
 export const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
 const org = 'https://github.com/SpaceWorks-Labs';
-const productSite = 'https://spaceworks-labs.github.io/SpaceWorks-Website/';
+const productSite = 'https://spaceworkslabs.tech/';
 const license = 'https://www.gnu.org/licenses/agpl-3.0.html';
 // The build runs from site/, the same way the landing page reads VERSION.
 const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim();
