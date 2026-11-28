@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://spaceworks-labs.github.io/SpaceWorks-Design-System/"><img src="https://img.shields.io/badge/site-spaceworks--labs.github.io-006E63?style=flat-square&labelColor=142C2A" alt="Browse the design system site"></a>
+  <a href="https://system.spaceworkslabs.tech/"><img src="https://img.shields.io/badge/site-spaceworks--labs.github.io-006E63?style=flat-square&labelColor=142C2A" alt="Browse the design system site"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0--or--later-006E63?style=flat-square&labelColor=142C2A" alt="Licence: AGPL-3.0-or-later"></a>
 </p>
 
@@ -27,7 +27,7 @@ pattern specs. Use it as a git submodule in any Space Works project so every sur
 git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
 ```
 
-**Browse it at [spaceworks-labs.github.io/SpaceWorks-Design-System](https://spaceworks-labs.github.io/SpaceWorks-Design-System/)**: the logo
+**Browse it at [system.spaceworkslabs.tech](https://system.spaceworkslabs.tech/)**: the logo
 
 The intended host is `system.<domain>` (served at the root, with its own landing page). Until that exists the GitHub Pages deploy keeps working; the base path is configuration (`DESIGN_SITE_BASE`, `DESIGN_SITE_URL`), not hard-coded. Product docs are not hosted here or on a docs site of their own: every product serves its docs on its own domain at `<domain>/docs`.
 masters, colours, type, voice, every design token and the UI specs, published from this repository by
