@@ -11,7 +11,7 @@
 The Space Works design system: brand guidelines, logo masters, icons, fonts, design tokens and the UX
 pattern specs. Use it as a git submodule in any Space Works project so every surface draws from one source.
 
-**Version: Space Works Design System v2.6.2** (`VERSION` = `2.6.2`). What changed is in [`docs/whats-new-v2.6.2.md`](docs/whats-new-v2.6.2.md); earlier releases are in [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md), [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md), [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
+**Version: Space Works Design System v2.6.3** (`VERSION` = `2.6.3`). What changed is in [`docs/whats-new-v2.6.3.md`](docs/whats-new-v2.6.3.md); earlier releases are in [`docs/whats-new-v2.6.2.md`](docs/whats-new-v2.6.2.md), [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md), [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md), [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
 
 > **Historical (v2.1.0, 2026-11-13; the current version is in the line at the top):** `VERSION` then read `2.1.0`; this is the additive publication target under decision 397, pending its tag and release. The v2.0.1 description above remains release history. (3-N01) — supersedes the version line above; see [current release guidance](docs/current-rules.md#cr-release-01) and [v2.1 notes](docs/whats-new-v2.1.md).
 
@@ -26,6 +26,8 @@ pattern specs. Use it as a git submodule in any Space Works project so every sur
 > **v2.6.1 (2026-11-28):** the site is served only on Cloudflare at `https://system.spaceworkslabs.tech` (DS-11); the GitHub Pages copy is switched off. `VERSION` now reads **2.6.1**. The kit itself is unchanged, so a product pinned at v2.6.0 keeps working.
 
 > **v2.6.2 (2026-11-28):** the pinned scroll story sets `will-change` while it moves, as its own rule always said. `VERSION` now reads **2.6.2**. Tokens, components and timings are unchanged.
+
+> **v2.6.3 (2026-11-28):** `robots.txt` names the AI crawlers and allows AI training, the same policy as the Space Works website, and cookieless Cloudflare Web Analytics is approved for the two public sites (DS-12). `VERSION` now reads **2.6.3**. The kit is unchanged.
 
 ```bash
 git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
@@ -154,6 +156,7 @@ Add the class `dark` to `<html>` for dark mode. The font URLs in `tokens.css` ar
 
 ## Changelog
 
+- **v2.6.3 — the same crawler policy as the website (2026-11-28).** `robots.txt`, written by `site/scripts/sync-publications.mjs`, now names OpenAI, Anthropic, Perplexity, Google, Apple, Microsoft, Meta, Common Crawl, Amazon, DuckDuckGo and Mistral crawlers and signals `search=yes, ai-input=yes, ai-train=yes`, as spaceworkslabs.tech does. Raw kit downloads, examples and thumbnails stay excluded for every crawler. Cloudflare Web Analytics is approved as the cookieless page-analytics provider of the website and this site, without a consent banner (DS-12, [CR-ANALYTICS-01](docs/current-rules.md#cr-analytics-01)). See [`docs/whats-new-v2.6.3.md`](docs/whats-new-v2.6.3.md).
 - **v2.6.2 — the pinned scroll story composites while it moves (2026-11-28).** The `[data-moving]` rule in `motion/scroll-reveal/scroll-reveal.css` and `react/landing-scroll.css` was empty, and the plain-JS `scroll-reveal.js` never set `data-moving`, so the scaled frame and fading layers were repainted on every scroll frame and the hero stuttered. The rule now sets `will-change: transform, opacity` on the moving pieces (backdrop and figure included), and `scroll-reveal.js` toggles `data-moving` while progress is between 0 and 1, as `useScrollSequence.ts` already did. Every site page now also links the Apple touch icon, a web manifest and a theme colour. See [`docs/whats-new-v2.6.2.md`](docs/whats-new-v2.6.2.md).
 - **v2.6.1 — hosted only on Cloudflare, one dated sitemap, a date on every page (2026-11-28).** The site is served only by Cloudflare Workers Static Assets at `https://system.spaceworkslabs.tech`; the GitHub Pages deploy is removed and Pages switched off, so search engines see one copy (DS-11). `/sitemap.xml` replaces `sitemap-index.xml` and `sitemap-0.xml` (both redirect to it) and gives every page a `<lastmod>`; pages published from repository sources now show "Last updated". The `workers.dev` and preview addresses answer with `X-Robots-Tag: noindex`. Short and long search descriptions and one duplicate title are fixed, and the brand book's QR codes point at the new address. See [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md).
 

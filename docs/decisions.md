@@ -90,6 +90,7 @@ How to read it:
 | DS-9 | Links and Pages move to the SpaceWorks-Labs organisation | current |
 | DS-10 | One sign-in list, one outside-services contract and the full analytics list for every product | current |
 | DS-11 | The design system is hosted only on Cloudflare | current |
+| DS-12 | Cloudflare Web Analytics on the public sites, Clarity on the website | current |
 
 Count: 69 entries, 58 from the ledger (SW-) and 11 design-only (DS-). Ledger decisions 219, 220, 222 and the
 other fonts and dark-mode steps are listed separately because each one changed the rules at a different date.
@@ -97,6 +98,23 @@ other fonts and dark-mode steps are listed separately because each one changed t
 ---
 
 ## Decisions, newest first
+
+### DS-12 — Cloudflare Web Analytics on the public sites, Clarity on the website
+- **Date:** 28 November
+- **Decision:** The Space Works website and this design-system site use Cloudflare Web Analytics as their one
+  page-analytics provider, loaded on every public page without a consent banner. The token is a public site identifier
+  kept in `site/scripts/analytics.mjs` here and `content/site.json` on the website; with no token there is no script.
+  The Content Security Policy widens only for the two Cloudflare Insights hosts while it is on. The website also loads
+  Microsoft Clarity (heatmaps and session recordings) on every page without a consent banner, its project id in
+  `content/site.json` and the CSP widened for `https://*.clarity.ms` only while it is set.
+- **Why:** The owner wanted page views, visits and Core Web Vitals for both sites from the free Cloudflare tools.
+  The beacon is cookieless, fingerprints nobody and sends no personal data, so the consent requirement of §8.2, written
+  for providers that set cookies or identify browsers, does not apply. Zone analytics keep counting unique visitors.
+  Clarity does set cookies; the owner chose to run it without a banner on the website ("no need for the consent
+  thing, its my site"), accepting that EEA and UK visitors may need consent under their law. Product apps keep §8.2.
+- **Status:** current. Adds a provider to product rules §8.2 for these two sites only.
+- **Implemented in:** `site/scripts/analytics.mjs`, `site/astro.config.mjs`, `site/src/pages/index.astro`; on the
+  website `content/site.json`, `sitegen/layout.py`, `sitegen/crawl.py`. See [current rules CR-ANALYTICS-01](current-rules.md#cr-analytics-01).
 
 ### DS-11 — The design system is hosted only on Cloudflare
 - **Date:** 28 November

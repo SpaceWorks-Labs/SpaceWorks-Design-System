@@ -41,7 +41,15 @@ export function syncPublications({ root, site, kit, docsDir, repo, prepare, spli
 
 export function applyIndexingPolicy({ site, pageRoutes }) {
   const pub = join(site, 'public');
-  writeFileSync(join(pub, 'robots.txt'), `User-agent: *\nContent-Signal: search=yes, ai-input=yes\nAllow: ${base}/\nAllow: ${base}/kit/icons/\nDisallow: ${base}/kit/\nDisallow: ${base}/examples/\nDisallow: ${base}/thumbs/\nSitemap: ${origin}${base}/sitemap.xml\n`);
+  // Same crawler policy as the Space Works website: search engines, AI answer engines and AI agents may read, cite and
+  // learn from the documentation. A named group replaces the * group for that bot, so every group repeats the rules.
+  const aiBots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot',
+    'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'meta-externalagent', 'CCBot', 'Amazonbot',
+    'DuckAssistBot', 'MistralAI-User'];
+  const rules = `Content-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: ${base}/\nAllow: ${base}/kit/icons/\nDisallow: ${base}/kit/\nDisallow: ${base}/examples/\nDisallow: ${base}/thumbs/\n`;
+  writeFileSync(join(pub, 'robots.txt'), `# Search engines, AI answer engines and AI agents are welcome to read, cite and learn from the documentation.\n`
+    + `# Raw kit downloads, examples and thumbnails stay out of indexes; the documentation is the canonical entry point.\n\n`
+    + aiBots.map((b) => `User-agent: ${b}\n`).join('') + rules + `\nUser-agent: *\n${rules}\nSitemap: ${origin}${base}/sitemap.xml\n`);
   const walk = dir => existsSync(dir) ? readdirSync(dir).flatMap(f => statSync(join(dir, f)).isDirectory() ? walk(join(dir, f)) : [join(dir, f)]) : [];
   for (const file of [...walk(join(pub, 'kit')), ...walk(join(pub, 'examples'))].filter(f => f.endsWith('.html'))) {
     let html = readFileSync(file, 'utf8');

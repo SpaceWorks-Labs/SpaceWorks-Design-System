@@ -10,6 +10,7 @@ import { splitItems } from './scripts/split-docs.mjs';
 import { publicationItems } from './scripts/publication-map.mjs';
 import { base, astroBase, origin } from './scripts/site-base.mjs';
 import { siteName, siteDescription, repo, structuredData } from './scripts/seo.mjs';
+import { beaconHead } from './scripts/analytics.mjs';
 
 // Served by Cloudflare Workers at the root of https://system.spaceworkslabs.tech; scripts/site-base.mjs decides the
 // address. Astro's own sitemap is written as sitemap-index.xml and sitemap-0.xml; scripts/write-sitemap.mjs replaces
@@ -49,6 +50,7 @@ export default defineConfig({
         { tag: 'meta', attrs: { property: 'og:image:alt', content: siteName } },
         { tag: 'meta', attrs: { name: 'twitter:image', content: ogImage } },
         { tag: 'script', attrs: { type: 'application/ld+json' }, content: structuredData(`${site}${base}/`) },
+        ...beaconHead,
       ],
       social: [{ icon: 'github', label: 'GitHub', href: repo }],
       editLink: { baseUrl: `${repo}/edit/main/site/` },
