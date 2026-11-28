@@ -38,7 +38,7 @@ export function syncPublications({ root, site, kit, docsDir, repo, prepare, spli
 export function applyIndexingPolicy({ site, pageRoutes }) {
   const pub = join(site, 'public');
   const origin = process.env.DESIGN_SITE_URL || 'https://spaceworks-labs.github.io';
-  writeFileSync(join(pub, 'robots.txt'), `User-agent: *\nAllow: ${base}/\nAllow: ${base}/kit/icons/\nDisallow: ${base}/kit/\nDisallow: ${base}/examples/\nDisallow: ${base}/thumbs/\nSitemap: ${origin}${base}/sitemap-index.xml\n`);
+  writeFileSync(join(pub, 'robots.txt'), `User-agent: *\nContent-Signal: search=yes, ai-input=yes\nAllow: ${base}/\nAllow: ${base}/kit/icons/\nDisallow: ${base}/kit/\nDisallow: ${base}/examples/\nDisallow: ${base}/thumbs/\nSitemap: ${origin}${base}/sitemap-index.xml\n`);
   const walk = dir => existsSync(dir) ? readdirSync(dir).flatMap(f => statSync(join(dir, f)).isDirectory() ? walk(join(dir, f)) : [join(dir, f)]) : [];
   for (const file of [...walk(join(pub, 'kit')), ...walk(join(pub, 'examples'))].filter(f => f.endsWith('.html'))) {
     let html = readFileSync(file, 'utf8');
