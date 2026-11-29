@@ -1,0 +1,99 @@
+---
+title: 使用工具包
+description: 将 Space Works 设计工具包作为锁定到某个发布版本的 git 子模块添加到项目中，然后使用它的 CSS 自定义属性和 JSON 设计令牌。
+---
+
+import ReleaseInstall from '../../../../components/ReleaseInstall.astro';
+import { Steps } from '@astrojs/starlight/components';
+
+这套工具包就是为了被引入其他 Space Works 项目而设计的，让每个界面都取用同一个来源。
+
+## 锁定一个经过审查的版本
+
+<ReleaseInstall />
+
+> **现行规则（v2.1.0，2026-11-13）：** 锁定已获取的发布标签或经过审查的不可变提交，并记录子模块的 SHA。下方保留的设置步骤要求在导入令牌之前先完成上面所示的检出。（3-N02）参见 [现行发布指引](/current-rules/#cr-release-01)。
+
+## 添加到项目中
+
+<Steps>
+
+1. 将代码仓库添加为子模块：
+
+   ```bash
+   git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+   ```
+
+2. 导入令牌。`tokens.css` 中的字体 URL 是相对于 `tokens/` 文件夹的，因此字体无需额外设置
+   即可加载：
+
+   ```css
+   @import "design/tokens/tokens.css";
+   ```
+
+3. 使用变量。颜色是以空格分隔的 sRGB 三元组，所以要用 `rgb()` 包裹：
+
+   ```css
+   body {
+     background: rgb(var(--color-bg));
+     color: rgb(var(--color-ink));
+     font-family: var(--font-sans);
+   }
+   h1, h2, h3 { font-family: var(--font-display); font-weight: 600; }
+   .button-primary {
+     background: rgb(var(--color-accent));
+     color: rgb(var(--color-on-accent));
+   }
+   ```
+
+4. 如需深色模式，在 `<html>` 上添加 `dark` 类。默认为浅色。
+
+5. 之后要获取工具包更新：
+
+   ```bash
+   git submodule update --remote design
+   ```
+
+   > **现行规则（v2.1.0，2026-11-13）：** 上面的命令跟踪的是开发分支。生产环境升级时，请获取标签，在子模块中检出经过审查的版本，阅读迁移说明，并在升级 PR 中提交该 SHA。（3-N03）参见 [现行发布指引](/current-rules/#cr-release-01)。
+
+</Steps>
+
+## 只用纯色
+
+每一种柔和填充色都以不透明颜色存储，因此没有 `bg-teal/20`，也没有半透明文字。
+三元组格式仍然允许用 `rgb(var(--color-accent) / 0.5)` 做装饰，但绝不能用于文字，文字必须
+保持经过测试的对比度。
+
+## 改用 JSON
+
+`tokens/tokens.json` 以十六进制保存相同的数值，分为 `brand`（七种颜色）、`fonts`、`light`
+和 `dark` 几组。可用于原生应用、Figma 插件或任何无法读取 CSS 的场景：
+
+```json
+{
+  "brand": { "maker-teal": "#006E63", "workshop-orange": "#FF7447" },
+  "light": { "bg": "#FFF4E8", "accent": "#006E63", "on-accent": "#FFF4E8" },
+  "dark": { "bg": "#000000", "accent": "#006E63", "on-accent": "#FFF4E8" }
+}
+```
+
+## 代码仓库里有什么
+
+| 文件夹 | 内容 |
+|---|---|
+| `brand/` | 品牌指南 PDF、全部 17 页的 SVG 和 PNG、标志总览页和 Figma 样式记录 |
+| `logo/` | 十个矢量母版及对应的 4× PNG |
+| `mascot/` | [Patch](/brand/mascot/)：主形象、打喷嚏循环和行走循环及其每一帧的矢量 SVG 和 PNG，循环动画的 GIF，`original/` 中的原始像素图，`compressed/` 中的压缩版本，`dark/` 中适用于深色表面的全部素材，以及概念设计稿 |
+| `icons/` | 网站图标、PNG 应用图标（16、32、180、192、512）和 1200 × 630 社交分享卡片 |
+| `fonts/` | Gilroy（免费的 Light 和 ExtraBold）、Outfit 和 Unbounded 网页字体，附许可证 |
+| `tokens/` | `tokens.css` 和 `tokens.json` |
+| `docs/` | UI 品牌规格和 UX 设计模式规格 |
+| `site/` | 本网站 |
+
+完整的令牌列表见 [令牌参考](/tokens/reference/)。
+
+## 可移植与原生导出
+
+[下载与 tokens.css 配套的 portable.css、两种 DTCG 模式、Tailwind 预设、Android XML/Compose 以及 Swift/资源目录](/downloads/)。旧版颜色是 RGB 三元组；新的可移植颜色变量是完整的 CSS 颜色。[架构](/tokens/architecture/) 规定了 px/dp/sp/pt、秒、别名以及原生宿主的职责。[选择一个平台起步模板](/adoption/) 来搭建第一个界面。
+
+本页译自英文。Space Works 设计系统的其余文档均为英文，请参阅 [English](/tokens/using-the-kit/) 原文。

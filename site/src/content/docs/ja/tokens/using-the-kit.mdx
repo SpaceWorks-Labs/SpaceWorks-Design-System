@@ -1,0 +1,98 @@
+---
+title: キットの使い方
+description: Space Works のデザインキットを、リリースに固定した git サブモジュールとしてプロジェクトに追加し、CSS カスタムプロパティと JSON のデザイントークンを使う方法。
+---
+
+import ReleaseInstall from '../../../../components/ReleaseInstall.astro';
+import { Steps } from '@astrojs/starlight/components';
+
+キットは他の Space Works プロジェクトに取り込むためにつくられているので、すべての画面がひとつの情報源から描かれます。
+
+## レビュー済みのリリースに固定する
+
+<ReleaseInstall />
+
+> **現行のルール（v2.1.0、2026-11-13）：** 取得したリリースタグか、レビュー済みの不変なコミットに固定し、サブモジュールの SHA を記録してください。下に残している手順では、トークンをインポートする前に上のチェックアウトが必要です。（3-N02）[現行のリリースガイダンス](/current-rules/#cr-release-01)をご覧ください。
+
+## プロジェクトに追加する
+
+<Steps>
+
+1. リポジトリをサブモジュールとして追加します：
+
+   ```bash
+   git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+   ```
+
+2. トークンをインポートします。`tokens.css` 内のフォント URL は `tokens/` フォルダーからの相対パスなので、
+   追加の設定なしでフォントが読み込まれます：
+
+   ```css
+   @import "design/tokens/tokens.css";
+   ```
+
+3. 変数を使います。色はスペース区切りの sRGB の3つ組なので、`rgb()` で囲みます：
+
+   ```css
+   body {
+     background: rgb(var(--color-bg));
+     color: rgb(var(--color-ink));
+     font-family: var(--font-sans);
+   }
+   h1, h2, h3 { font-family: var(--font-display); font-weight: 600; }
+   .button-primary {
+     background: rgb(var(--color-accent));
+     color: rgb(var(--color-on-accent));
+   }
+   ```
+
+4. ダークモードにするには、`<html>` に `dark` クラスを追加します。デフォルトはライトです。
+
+5. 後でキットの更新を取り込むには：
+
+   ```bash
+   git submodule update --remote design
+   ```
+
+   > **現行のルール（v2.1.0、2026-11-13）：** 上のコマンドは開発版を追跡します。本番環境のアップグレードでは、タグを取得し、サブモジュールでレビュー済みのリリースをチェックアウトし、移行ノートを読んでから、その SHA をアップグレード PR でコミットしてください。（3-N03）[現行のリリースガイダンス](/current-rules/#cr-release-01)をご覧ください。
+
+</Steps>
+
+## 不透明な色だけ
+
+柔らかい塗りもすべて不透明な色として保存されているので、`bg-teal/20` も半透明の文字もありません。
+3つ組の形式なら装飾には `rgb(var(--color-accent) / 0.5)` も使えますが、検証済みのコントラストを保つ必要がある文字には決して使いません。
+
+## 代わりに JSON を使う
+
+`tokens/tokens.json` は同じ値を16進数で持ち、`brand`（7つの色）、`fonts`、`light`、`dark` にまとめています。
+ネイティブアプリ、Figma プラグイン、CSS を読めないものにはこちらを使ってください：
+
+```json
+{
+  "brand": { "maker-teal": "#006E63", "workshop-orange": "#FF7447" },
+  "light": { "bg": "#FFF4E8", "accent": "#006E63", "on-accent": "#FFF4E8" },
+  "dark": { "bg": "#000000", "accent": "#006E63", "on-accent": "#FFF4E8" }
+}
+```
+
+## リポジトリの中身
+
+| フォルダー | 中身 |
+|---|---|
+| `brand/` | ブランドガイドラインの PDF、全17ページの SVG と PNG、ロゴシート、Figma のスタイル記録 |
+| `logo/` | 10種類のベクターマスターと、対応する4倍の PNG |
+| `mascot/` | [Patch](/brand/mascot/)：ヒーロー、くしゃみのループ、歩行サイクルとその全フレームのベクター SVG と PNG、ループの GIF、`original/` にある元のピクセル、`compressed/` にある圧縮版、`dark/` にある暗いサーフェス用のすべての素材、コンセプトシート |
+| `icons/` | ファビコン、PNG のアプリアイコン（16、32、180、192、512）、1200 × 630 のソーシャルカード |
+| `fonts/` | Gilroy（無料の Light と ExtraBold）、Outfit、Unbounded のウェブフォントとライセンス |
+| `tokens/` | `tokens.css` と `tokens.json` |
+| `docs/` | UI ブランド仕様と UX パターンの仕様 |
+| `site/` | このウェブサイト |
+
+トークンの完全な一覧は[トークンリファレンス](/tokens/reference/)にあります。
+
+## ポータブルとネイティブのエクスポート
+
+[tokens.css と並ぶ portable.css、DTCG の両モード、Tailwind プリセット、Android XML/Compose、Swift/アセットカタログをダウンロード](/downloads/)。従来の色は RGB の3つ組で、新しいポータブルなカラー変数は完全な CSS カラーです。[アーキテクチャ](/tokens/architecture/)では px/dp/sp/pt、秒、エイリアス、ネイティブのホスト側の責任を定めています。最初の画面には[プラットフォーム別スターターを選んで](/adoption/)ください。
+
+このページは英語から翻訳されています。Space Works デザインシステムのその他のドキュメントは[英語](/tokens/using-the-kit/)です。

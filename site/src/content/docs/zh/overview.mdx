@@ -1,0 +1,115 @@
+---
+title: 概览
+description: Space Works 设计系统一览：为创客空间管理软件打造的标志、颜色、字体、语气、设计令牌、动效、UX 设计模式和统一规范。
+---
+
+import ReleaseInstall from '../../../components/ReleaseInstall.astro';
+import { tag as currentTag } from '../../../components/release';
+
+## 当前版本：v2.6
+
+[v2.6 新内容](/whats-new-v2-6/) · [v2.5.1 新内容](/whats-new-v2-5-1/) · [v2.5 新内容](/whats-new-v2-5/) · [v2.1 新内容](/whats-new-v2-1/) · [现行规范](/current-rules/) · [命名组件](/components/) · [选择平台](/adoption/) · [下载](/downloads/)
+
+> **当前版本（2026 年 11 月 13 日补充说明，v2.1.1）：** 目前使用的版本是 **{currentTag}**，每次构建时从
+> `VERSION` 读取。上下文中的“Design System v2.0”徽章和“v2.0 新内容”指的是 v2
+> 这一代及其首个版本；此后的变化见 [v2.6 新内容](/whats-new-v2-6/)、[v2.5 新内容](/whats-new-v2-5/)、[v2.1 新内容](/whats-new-v2-1/) 和
+> [发布](/releases/)。
+
+<ReleaseInstall />
+
+import { CardGrid, LinkCard, LinkButton } from '@astrojs/starlight/components';
+
+## 一份开放的邀请
+
+一个熟悉的盒子，为充满可能的空间而造。四片盒盖迎接下一个项目，清晰的结构让每个部件各得其所，
+其余的交给颜色：青色让它沉稳，橙色让它动起来。
+
+## v2.0 新内容
+
+<div class="sw-home-split">
+<div>
+
+设计系统 2.0 版与 SpaceWorks 0.12.0 同步发布。主要变化：
+
+- **纯黑深色模式。** 一套中性黑色系，品牌亮色在两种主题中保持不变。
+- **标志会动了。** 悬停和获得焦点时盒子会打开，同一个盒子也是所有地方的加载动画。
+- **动效工具包。** 产品中的每一个动画都是可复用模板：CSS、React 版本、实时演示和 README。
+- **品牌指南 v2。** 一本 50 页的手册，涵盖浅色与深色、动效和产品。
+- **产品规范。** 每一款 Space Works 产品和代码仓库都遵循的统一规范。
+
+</div>
+<div class="sw-stack">
+  <LinkCard title="v2.0 新内容" description="纯黑深色模式、开盒标志、全部动画以及 UX 变化。" href="/whats-new-v2/" />
+  <LinkCard title="设计决策" description="v2.0 背后的每一项决策，以及各自的理由。" href="/decisions/" />
+</div>
+</div>
+
+## 探索这套系统
+
+<CardGrid>
+  <LinkCard title="品牌" description="标志、颜色、字体、图形、吉祥物 Patch 和品牌指南。" href="/zh/brand/introduction/" />
+  <LinkCard title="基础" description="设计令牌、主题、对比度、字号阶梯、形状、间距和图标。" href="/zh/foundations/" />
+  <LinkCard title="动效" description="动画目录、开盒加载动画和动效令牌，均可实时查看。" href="/motion/principles/" />
+  <LinkCard title="组件与设计模式" description="Space Works UX：设计模式、布局、状态、状态标签和每一个界面。" href="/zh/ux/introduction/" />
+  <LinkCard title="内容" description="语气、语调和界面文案。" href="/zh/brand/voice/" />
+  <LinkCard title="规范" description="每一款 Space Works 产品都遵循的产品与工程规范。" href="/rules/" />
+</CardGrid>
+
+## 直接跳转
+
+<CardGrid>
+  <LinkCard title="标志" description="十个母版、安全间距、最小尺寸和六条禁忌。" href="/zh/brand/logo/" />
+  <LinkCard title="颜色" description="七种颜色、一套清晰的体系，以及对比度达标的文字配对。" href="/zh/brand/colour/" />
+  <LinkCard title="字体" description="Gilroy ExtraBold 担当主角，Outfit 负责日常排版，Unbounded 带来一个醒目的瞬间。" href="/zh/brand/typography/" />
+  <LinkCard title="语气" description="像一位乐于助人的创客那样说话：清晰、温暖、具体。" href="/zh/brand/voice/" />
+  <LinkCard title="设计令牌" description="全部浅色与深色颜色令牌，可直接以 CSS 或 JSON 导入。" href="/tokens/reference/" />
+  <LinkCard title="UI 规格" description="品牌如何落地为应用：状态、标签、字号阶梯和界面模式。" href="/specs/ui-brand-spec/" />
+  <LinkCard title="Space Works UX" description="我们的交互体系：30 个设计模式、10 种布局，以及每个界面都要达到的质量标准。" href="/zh/ux/introduction/" />
+  <LinkCard title="流水线与发布" description="每个代码仓库如何检查、管理版本并交付工作。" href="/delivery/" />
+</CardGrid>
+
+## 下载与实时演示
+
+<div class="sw-home-split">
+<div>
+
+### 品牌指南
+
+当前版本是第 2 版；两本手册有出入时，以 v2 为准。第 1 版保留作参考，两本手册的每一页都在
+[品牌指南](/brand/guidelines/) 中。
+
+<div class="sw-actions">
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v2.pdf" icon="download">品牌指南 v2（PDF）</LinkButton>
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v1.pdf" variant="secondary">v1（PDF）</LinkButton>
+</div>
+
+</div>
+<div>
+
+### 在线演示
+
+每个动画都有独立页面，支持浅色与深色：
+[开盒加载动画](/kit/motion/box-open/demo.html)、
+[主题切换](/kit/motion/theme-reveal/demo.html)、
+[搜索框](/kit/motion/search/demo.html)、
+[路由过渡](/kit/motion/route-transition/demo.html)、
+[浮层](/kit/motion/overlays/demo.html)、
+[提示消息](/kit/motion/toast/demo.html)、
+[反馈](/kit/motion/feedback/demo.html) 和
+[惊喜动效](/kit/motion/delight/demo.html)。
+完整列表及各自的使用位置见 [全部动画](/motion/kit/)。
+
+</div>
+</div>
+
+## 唯一的事实来源
+
+本站的全部内容都直接发布自
+[SpaceWorks-Design-System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System) 代码仓库。把它作为 git 子模块添加到任何 Space Works
+项目中，每个界面都会取用同一套工具包：
+
+```bash
+git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+```
+
+本页译自英文。Space Works 设计系统的其余文档均为英文，请参阅 [English](/overview/) 原文。

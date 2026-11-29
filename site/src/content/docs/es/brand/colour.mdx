@@ -1,0 +1,64 @@
+---
+title: Colores de la marca Space Works
+description: Los siete colores de la marca Space Works, cómo equilibrarlos en los temas claro y oscuro, y las parejas de texto y fondo que cumplen el contraste WCAG.
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## Siete colores. Un sistema claro.
+
+Valores sRGB exactos: tres colores principales, tres acentos y un lienzo cálido. Salen directamente de
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json).
+
+<ColorGrid />
+
+## Primero el neutro, después el acento
+
+La mayor parte de cualquier composición es Warm Cream y Deep Ink. El verde azulado lleva las acciones, el naranja es el
+único momento de energía y los pasteles se quedan pequeños.
+
+<div class="sw-balance not-content" role="img" aria-label="Equilibrio de color: sobre todo crema, después verde azulado, después tinta, con pequeñas cantidades de naranja, citron, celeste y amarillo">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** es el color principal de la marca y el color de acción.
+- **Workshop Orange** es energía y énfasis: contadores de atención, etiquetas de stock bajo, un momento audaz por composición.
+- **Citron** puede rellenar secciones enteras. **Warm Yellow** es un acento pequeño con texto en Deep Ink.
+
+## Legible por diseño
+
+Usa solo parejas de texto probadas y añade una palabra o un icono a cada estado.
+
+<Pairings />
+
+- El texto normal necesita **≥ 4.5:1**; el texto grande, **≥ 3:1**. Grande significa 24 px normal o 18.7 px en negrita.
+- **Evita el texto naranja sobre crema.** Solo llega a 2.47:1.
+- Las relaciones siguen los criterios de WCAG 2.2 *Contrast (Minimum)* y *Use of Color*.
+
+## Claro y oscuro, uno al lado del otro
+
+El oscuro es una única familia de negros neutros sólidos (página `#000000`, capas `#0B0B0B`, `#141414` y `#1C1C1C`) sin
+tinte verde; el verde azulado, Citron y el naranja son solo acentos. El claro es Warm Cream con tarjetas blancas. Cambia
+la vista previa en vivo para ver la misma interfaz en cada tema y después lee cada token más abajo.
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+Las paletas completas en claro y oscuro que usa la app, con cada relación calculada, están en la
+[referencia de tokens](/tokens/reference/) y en la [especificación de marca de la UI](/specs/ui-brand-spec/).
+
+## Modos emparejados y límites por organización
+
+Consulta la [arquitectura de tokens](/tokens/architecture/) para ver las parejas exactas de claro y oscuro, la familia pública de siete colores de marca para cada organización y las exclusiones fijas, y la [matriz de contraste completa](/tokens/contrast-matrix/) para la validación.
+
+Esta página está traducida del inglés. El resto de la documentación del Space Works Design System está en [inglés](/brand/colour/).

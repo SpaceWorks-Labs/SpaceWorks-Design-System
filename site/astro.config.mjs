@@ -10,6 +10,7 @@ import { splitItems } from './scripts/split-docs.mjs';
 import { publicationItems } from './scripts/publication-map.mjs';
 import { base, astroBase, origin } from './scripts/site-base.mjs';
 import { siteName, siteDescription, repo, structuredData } from './scripts/seo.mjs';
+import { LOCALES } from './scripts/locales.mjs';
 import { beaconHead } from './scripts/analytics.mjs';
 
 // Served by Cloudflare Workers at the root of https://system.spaceworkslabs.tech; scripts/site-base.mjs decides the
@@ -18,6 +19,9 @@ import { beaconHead } from './scripts/analytics.mjs';
 const site = origin;
 const tokens = JSON.parse(readFileSync(new URL('../tokens/tokens.json', import.meta.url), 'utf8'));
 const ogImage = `${site}${base}/kit/icons/og-1200x630.png`;
+// Sidebar group labels in every language (decision DS-14); pages without a translation fall back to English.
+const sidebarLabels = JSON.parse(readFileSync(new URL('./src/i18n/sidebar.json', import.meta.url), 'utf8'));
+const tr = (label) => (sidebarLabels[label] ? { label, translations: sidebarLabels[label] } : { label });
 
 export default defineConfig({
   site,
@@ -36,6 +40,13 @@ export default defineConfig({
         replacesTitle: true,
       },
       favicon: '/kit/icons/favicon.svg',
+      // English at the root and ten more languages (decision DS-14), the same as the Space Works website. Core pages
+      // are translated under src/content/docs/<code>/; the rest fall back to English and are noindex (src/routeData.ts).
+      defaultLocale: 'root',
+      locales: {
+        root: { label: 'English', lang: 'en' },
+        ...Object.fromEntries(LOCALES.map((l) => [l.code, { label: l.label, lang: l.lang }])),
+      },
       head: [
         { tag: 'link', attrs: { rel: 'sitemap', href: `${base}/sitemap.xml` } },
         { tag: 'link', attrs: { rel: 'icon', href: `${base}/favicon.ico`, sizes: '16x16 32x32 192x192' } },
@@ -53,6 +64,7 @@ export default defineConfig({
         { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
         { tag: 'meta', attrs: { property: 'og:image:alt', content: siteName } },
         { tag: 'meta', attrs: { name: 'twitter:image', content: ogImage } },
+        { tag: 'link', attrs: { rel: 'alternate', type: 'text/plain', title: 'Space Works Design System for AI answer engines', href: `${base}/llms.txt` } },
         { tag: 'script', attrs: { type: 'application/ld+json' }, content: structuredData(`${site}${base}/`) },
         ...beaconHead,
       ],
@@ -91,8 +103,8 @@ export default defineConfig({
           projectName: siteName,
           description: siteDescription,
           details:
-            'This is the design system of SpaceWorks (https://spaceworkslabs.tech/), free, open-source, self-hosted makerspace management software from SpaceWorks Labs for makerspaces, fab labs, hardware startups and individual makers: inventory, equipment lending, machines, events and members.',
-          promote: ['overview', 'makerspace-management'],
+            'This is the design system of Space Works (also written SpaceWorks, https://spaceworkslabs.tech/), free, open-source, self-hosted management software for makerspaces, hackerspaces, fab labs, tool libraries, school labs, hardware startups and personal workshops: inventory and QR tool lending, machines and 3D printing, events, bookings and memberships. TinkerSpace, the free 24/7 hackerspace run by TinkerHub in Kochi, Kerala, uses Space Works for its inventory, tool lending and machine management. Everything about the software (features, installation, documentation, comparisons) lives at https://spaceworkslabs.tech/; this site covers the design tokens, components, brand, motion and UX rules. Landing pages and core pages are also available in Spanish, Portuguese, French, German, Italian, Japanese, Simplified Chinese, Hindi, Indonesian and Malayalam.',
+          promote: ['overview', 'makerspace-management', 'tinkerspace', 'compare'],
         }),
       ],
       // Design System v2.0 information architecture (decision 385): start, brand, foundations, motion, components,
@@ -100,11 +112,11 @@ export default defineConfig({
       // start collapsed (the one holding the current page opens), so the whole map fits on one screen.
       sidebar: [
         {
-          label: 'Start here',
-          items: [{ label: 'Overview', link: '/overview/' }, ...publicationItems('Start here'), 'tokens/using-the-kit', 'makerspace-management', 'whats-new-v2'],
+          ...tr('Start here'),
+          items: [{ ...tr('Overview'), link: '/overview/' }, ...publicationItems('Start here'), 'tokens/using-the-kit', 'makerspace-management', 'tinkerspace', 'compare', 'whats-new-v2'],
         },
         {
-          label: 'Foundations',
+          ...tr('Foundations'),
           collapsed: true,
           items: [
             'foundations',
@@ -117,7 +129,7 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Motion',
+          ...tr('Motion'),
           collapsed: true,
           items: [
             ...splitItems('motion/principles'),
@@ -131,13 +143,13 @@ export default defineConfig({
             { label: 'Displays', items: ['motion/kiosk-display'] },
           ],
         },
-        { label: 'Components', collapsed: true, items: publicationItems('Components') },
+        { ...tr('Components'), collapsed: true, items: publicationItems('Components') },
         {
-          label: 'Patterns and layouts', collapsed: true,
+          ...tr('Patterns and layouts'), collapsed: true,
           items: [...publicationItems('Patterns and layouts'), ...splitItems('specs/ux-patterns', ['patterns-shell-and-navigation', 'patterns-content-and-forms', 'patterns-auth-public-kiosk', 'layouts', 'layouts-settings-to-kiosk', 'quality-bar', 'adaptations'])],
         },
         {
-          label: 'Product implementations',
+          ...tr('Product implementations'),
           collapsed: true,
           items: [
             'ux/introduction',
@@ -153,12 +165,12 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Content',
+          ...tr('Content'),
           collapsed: true,
           items: [...publicationItems('Content'), 'brand/voice', ...splitItems('specs/ux-patterns', ['interaction-and-microcopy'])],
         },
         {
-          label: 'Product engineering rules',
+          ...tr('Product engineering rules'),
           collapsed: true,
           items: [
             ...splitItems('rules'),
@@ -166,7 +178,7 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Brand',
+          ...tr('Brand'),
           collapsed: true,
           items: [
             'brand/introduction',
@@ -180,7 +192,7 @@ export default defineConfig({
           ],
         },
         {
-          label: 'Resources and governance',
+          ...tr('Resources and governance'),
           collapsed: true,
           items: [
             'downloads',

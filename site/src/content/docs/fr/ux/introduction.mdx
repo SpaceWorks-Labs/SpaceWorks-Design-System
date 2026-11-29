@@ -1,0 +1,74 @@
+---
+title: "Space Works UX, le système d’interaction"
+description: "Space Works UX, le système d’interaction : les patterns, mises en page et exigences de qualité de chaque écran Space Works, du comptoir de prêt à la borne."
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import UxShot from '../../../../components/UxShot.astro';
+
+**Space Works UX** définit le fonctionnement de chaque écran Space Works : où vont les éléments, comment on passe de
+l’un à l’autre et ce qui se passe quand on agit. La marque décide de l’apparence d’un écran. Space Works UX décide de
+son comportement.
+
+<UxShot name="workspace-dashboard" alt="Un tableau de bord Space Works construit avec Space Works UX" phone caption="Space Works Events, construit avec Space Works UX : la structure de l’application, un encadré qui nomme l’étape suivante, et de vrais chiffres." />
+
+## Les règles à retenir
+
+<CardGrid>
+  <Card title="Une seule étape suivante claire">
+    Une seule action principale pleine par en-tête de page, carte fixe ou encadré. Tout le reste est une pastille à
+    contour, un lien texte ou un menu de ligne.
+  </Card>
+  <Card title="Espace de travail calme, vitrine chaleureuse">
+    Les écrans du personnel et des responsables restent sobres : fond crème, panneaux blancs, filets fins, pas
+    d’ombres. Les pages publiques ont droit à un temps fort.
+  </Card>
+  <Card title="Agir tout de suite, proposer Annuler">
+    Les actions réversibles s’exécutent immédiatement et proposent Annuler sur place. Les actions irréversibles
+    vivent dans une zone de danger, derrière un bouton qui se termine par « … » et une confirmation.
+  </Card>
+  <Card title="Les chiffres là où l’on regarde">
+    Les chiffres vivent sur les cartes de statistiques, les libellés d’onglets et les emplacements de ligne : la
+    file qui vous attend n’est jamais cachée.
+  </Card>
+  <Card title="Les états vides nomment l’étape suivante">
+    « Aucune pièce ajoutée pour l’instant. Ajoutez votre premier article. » Une liste vide dit toujours quoi faire,
+    et dit autre chose quand un filtre masque tout.
+  </Card>
+  <Card title="Utilisable par tous">
+    Des cibles de 44 px, un anneau de focus visible, un seul `h1` par page, un lien d’évitement et des onglets qui
+    sont de vraies URL.
+  </Card>
+</CardGrid>
+
+## Ce qu’il couvre
+
+- **30 patterns (P1–P30) :** la structure de l’application et la barre latérale, les en-têtes de page et de détail,
+  les cartes de statistiques, les encadrés, les lignes de liste, les onglets, les pastilles, les boutons, le fil
+  d’activité, les lignes de réglages, la zone de danger, les états vides, les formulaires, l’authentification, les
+  pages publiques, les écrans de borne, ainsi que le comportement d’Annuler et des confirmations.
+- **10 mises en page (L1–L10) :** un ensemble fermé. Chaque écran est la structure de l’application plus exactement
+  une mise en page parmi `AppShell`, `DashboardLayout`, `ListLayout`, `DetailLayout`, `SettingsLayout`,
+  `FormPageLayout`, `FlowLayout`, `AuthLayout` / `CenteredCardLayout`, `PublicLayout` / `PublicDetailLayout` et
+  `KioskLayout`.
+- **Spécifications d’écrans :** les écrans principaux, puis les écrans secondaires, chacun associé à une mise en page
+  et à ses patterns.
+- **Un niveau d’exigence** que chaque écran doit atteindre avant sa mise en production.
+
+<CardGrid>
+  <LinkCard title="Les patterns en pratique" description="Chaque pattern principal dans un vrai écran, en vue claire, sombre et téléphone." href="/ux/patterns/" />
+  <LinkCard title="Galerie d’écrans" description="Chaque écran capturé, regroupé selon la mise en page qu’il utilise." href="/ux/gallery/" />
+  <LinkCard title="Spécification Space Works UX" description="Patterns, mises en page, navigation, écrans principaux et niveau d’exigence." href="/specs/ux-patterns/" />
+  <LinkCard title="Écrans secondaires" description="Les écrans restants, chacun composé des mêmes patterns et mises en page." href="/specs/ux-long-tail-screens/" />
+  <LinkCard title="Spécification UI de la marque" description="Comment la marque devient interface : tokens, états, pastilles et échelle typographique." href="/specs/ui-brand-spec/" />
+</CardGrid>
+
+## D’où il vient
+
+Space Works UX nous est propre. Il s’inspire de [Yuyu](https://github.com/twilighty-abhi/yuyu), dont nous avons étudié
+les écrans comme planches de référence (R1–R28 dans la spécification) avant de les adapter à Space Works : tableaux
+plus grands, parcours guidés, paiements, bornes et nombreux rôles. L’identité visuelle provient uniquement de la
+[charte de marque Space Works](/brand/guidelines/). Voir [Inspiré par Yuyu](/ux/inspiration/) et
+[Crédits et licences](/about/credits/).
+
+Cette page est traduite de l’anglais. Le reste de la documentation du Space Works Design System est en [anglais](/ux/introduction/).

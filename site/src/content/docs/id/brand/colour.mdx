@@ -1,0 +1,64 @@
+---
+title: Warna merek Space Works
+description: Tujuh warna merek Space Works, cara menyeimbangkannya dalam tema terang dan gelap, serta pasangan teks dan latar yang lolos uji kontras WCAG.
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## Tujuh warna. Satu sistem yang jelas.
+
+Nilai sRGB yang persis: tiga warna inti, tiga aksen, dan satu kanvas hangat. Semuanya diambil langsung dari
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json).
+
+<ColorGrid />
+
+## Netral dulu, aksen kemudian
+
+Sebagian besar tata letak berwarna Warm Cream dan Deep Ink. Teal membawa aksi, oranye adalah satu momen energi,
+dan warna pastel tetap kecil.
+
+<div class="sw-balance not-content" role="img" aria-label="Keseimbangan warna: sebagian besar krem, lalu teal, lalu ink, dengan sedikit oranye, citron, sky, dan kuning">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** adalah warna utama merek sekaligus warna aksi.
+- **Workshop Orange** adalah energi dan penekanan: penghitung perhatian, label stok menipis, satu momen berani per tata letak.
+- **Citron** bisa mengisi seluruh bagian. **Warm Yellow** adalah aksen kecil dengan teks Deep Ink.
+
+## Mudah dibaca sejak dirancang
+
+Pakai hanya pasangan teks yang sudah diuji, dan tambahkan kata atau ikon pada setiap status.
+
+<Pairings />
+
+- Teks normal membutuhkan **≥ 4.5:1**; teks besar membutuhkan **≥ 3:1**. Besar berarti 24 px reguler atau 18.7 px tebal.
+- **Hindari teks oranye di atas krem.** Kontrasnya hanya mencapai 2.47:1.
+- Rasio mengikuti WCAG 2.2 *Contrast (Minimum)* dan *Use of Color*.
+
+## Terang dan gelap, berdampingan
+
+Tema gelap adalah satu keluarga netral hitam pekat (halaman `#000000`, lapisan `#0B0B0B`, `#141414`, dan `#1C1C1C`) tanpa
+semburat hijau; teal, Citron, dan oranye hanya sebagai aksen. Tema terang adalah Warm Cream dengan kartu putih. Ganti
+pratinjau langsung untuk melihat UI yang sama di setiap tema, lalu baca setiap token di bawah ini.
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+Palet terang dan gelap lengkap yang dipakai aplikasi, dengan setiap rasio terhitung, ada di
+[referensi token](/tokens/reference/) dan [spesifikasi merek UI](/specs/ui-brand-spec/).
+
+## Mode berpasangan dan batas tenant
+
+Lihat [arsitektur token](/tokens/architecture/) untuk pasangan terang/gelap yang persis, keluarga merek tenant publik dengan tujuh anggota, dan pengecualian tetap, serta [matriks kontras lengkap](/tokens/contrast-matrix/) untuk validasi.
+
+Halaman ini diterjemahkan dari bahasa Inggris. Dokumentasi Space Works Design System lainnya tersedia dalam bahasa [Inggris](/brand/colour/).

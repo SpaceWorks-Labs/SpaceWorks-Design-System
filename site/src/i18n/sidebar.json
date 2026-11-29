@@ -1,0 +1,13 @@
+{
+  "Start here": { "es": "Empieza aquí", "pt": "Comece aqui", "fr": "Commencer ici", "de": "Hier starten", "it": "Inizia qui", "ja": "はじめに", "zh-CN": "从这里开始", "hi": "यहाँ से शुरू करें", "id": "Mulai di sini", "ml": "ഇവിടെ തുടങ്ങാം" },
+  "Overview": { "es": "Resumen", "pt": "Visão geral", "fr": "Vue d’ensemble", "de": "Überblick", "it": "Panoramica", "ja": "概要", "zh-CN": "概览", "hi": "अवलोकन", "id": "Ikhtisar", "ml": "അവലോകനം" },
+  "Foundations": { "es": "Fundamentos", "pt": "Fundamentos", "fr": "Fondations", "de": "Grundlagen", "it": "Fondamenti", "ja": "基礎", "zh-CN": "基础", "hi": "बुनियाद", "id": "Fondasi", "ml": "അടിസ്ഥാനങ്ങൾ" },
+  "Motion": { "es": "Movimiento", "pt": "Movimento", "fr": "Animation", "de": "Bewegung", "it": "Movimento", "ja": "モーション", "zh-CN": "动效", "hi": "मोशन", "id": "Gerak", "ml": "മോഷൻ" },
+  "Components": { "es": "Componentes", "pt": "Componentes", "fr": "Composants", "de": "Komponenten", "it": "Componenti", "ja": "コンポーネント", "zh-CN": "组件", "hi": "कंपोनेंट", "id": "Komponen", "ml": "കമ്പോണന്റുകൾ" },
+  "Patterns and layouts": { "es": "Patrones y diseños", "pt": "Padrões e layouts", "fr": "Modèles et mises en page", "de": "Muster und Layouts", "it": "Pattern e layout", "ja": "パターンとレイアウト", "zh-CN": "模式与布局", "hi": "पैटर्न और लेआउट", "id": "Pola dan tata letak", "ml": "പാറ്റേണുകളും ലേഔട്ടുകളും" },
+  "Product implementations": { "es": "Implementaciones de producto", "pt": "Implementações de produto", "fr": "Mises en œuvre produit", "de": "Produktumsetzungen", "it": "Implementazioni di prodotto", "ja": "プロダクトでの実装", "zh-CN": "产品实现", "hi": "प्रोडक्ट में उपयोग", "id": "Implementasi produk", "ml": "പ്രോഡക്ട് നിർവഹണം" },
+  "Content": { "es": "Contenido", "pt": "Conteúdo", "fr": "Contenu", "de": "Inhalt", "it": "Contenuti", "ja": "コンテンツ", "zh-CN": "内容", "hi": "कंटेंट", "id": "Konten", "ml": "ഉള്ളടക്കം" },
+  "Product engineering rules": { "es": "Reglas de ingeniería de producto", "pt": "Regras de engenharia de produto", "fr": "Règles d’ingénierie produit", "de": "Regeln für die Produktentwicklung", "it": "Regole di ingegneria di prodotto", "ja": "プロダクト開発ルール", "zh-CN": "产品工程规则", "hi": "प्रोडक्ट इंजीनियरिंग नियम", "id": "Aturan rekayasa produk", "ml": "പ്രോഡക്ട് എഞ്ചിനീയറിങ് നിയമങ്ങൾ" },
+  "Brand": { "es": "Marca", "pt": "Marca", "fr": "Marque", "de": "Marke", "it": "Brand", "ja": "ブランド", "zh-CN": "品牌", "hi": "ब्रांड", "id": "Merek", "ml": "ബ്രാൻഡ്" },
+  "Resources and governance": { "es": "Recursos y gobernanza", "pt": "Recursos e governança", "fr": "Ressources et gouvernance", "de": "Ressourcen und Governance", "it": "Risorse e governance", "ja": "リソースとガバナンス", "zh-CN": "资源与治理", "hi": "संसाधन और गवर्नेंस", "id": "Sumber daya dan tata kelola", "ml": "റിസോഴ്സുകളും ഭരണവും" }
+}

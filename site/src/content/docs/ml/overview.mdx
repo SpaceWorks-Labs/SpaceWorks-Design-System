@@ -1,0 +1,115 @@
+---
+title: ഒരു ഒറ്റനോട്ടം
+description: "Space Works Design System ഒറ്റനോട്ടത്തിൽ: ലോഗോ, നിറം, ടൈപ്പ്, ശബ്ദം, ഡിസൈൻ ടോക്കണുകൾ, മോഷൻ, UX പാറ്റേണുകൾ, മേക്കർസ്പേസ് സോഫ്റ്റ്‌വെയറിന്റെ നിയമങ്ങൾ."
+---
+
+import ReleaseInstall from '../../../components/ReleaseInstall.astro';
+import { tag as currentTag } from '../../../components/release';
+
+## നിലവിലെ റിലീസ്: v2.6
+
+[v2.6-ൽ പുതിയതെന്ത്](/whats-new-v2-6/) · [v2.5.1-ൽ പുതിയതെന്ത്](/whats-new-v2-5-1/) · [v2.5-ൽ പുതിയതെന്ത്](/whats-new-v2-5/) · [v2.1-ൽ പുതിയതെന്ത്](/whats-new-v2-1/) · [നിലവിലെ നിയമങ്ങൾ](/current-rules/) · [പേരുള്ള കമ്പോണന്റുകൾ](/components/) · [ഒരു പ്ലാറ്റ്ഫോം തിരഞ്ഞെടുക്കുക](/adoption/) · [ഡൗൺലോഡുകൾ](/downloads/)
+
+> **നിലവിലെ റിലീസ് (കുറിപ്പ് ചേർത്തത് 2026 നവംബർ 13, v2.1.1):** ഇപ്പോൾ ഉപയോഗത്തിലുള്ള റിലീസ് **{currentTag}** ആണ്;
+> ഓരോ ബിൽഡിലും ഇത് `VERSION`-ൽ നിന്ന് വായിക്കുന്നു. മുകളിലും താഴെയുമുള്ള “Design System v2.0” ബാഡ്ജും “v2.0-ൽ പുതിയതെന്ത്” എന്നതും v2
+> തലമുറയെയും അതിന്റെ ആദ്യ റിലീസിനെയുമാണ് സൂചിപ്പിക്കുന്നത്; അതിനുശേഷം മാറിയവ [v2.6-ൽ പുതിയതെന്ത്](/whats-new-v2-6/), [v2.5-ൽ പുതിയതെന്ത്](/whats-new-v2-5/), [v2.1-ൽ പുതിയതെന്ത്](/whats-new-v2-1/),
+> [റിലീസുകൾ](/releases/) എന്നിവയിലുണ്ട്.
+
+<ReleaseInstall />
+
+import { CardGrid, LinkCard, LinkButton } from '@astrojs/starlight/components';
+
+## ഒരു തുറന്ന ക്ഷണം
+
+സാധ്യതകൾ നിറഞ്ഞ ഒരു സ്പേസിനായി ഒരുക്കിയ, പരിചിതമായ ഒരു പെട്ടി. നാല് മടക്കുകൾ അടുത്ത പ്രോജക്റ്റിനെ ക്ഷണിക്കുന്നു, വ്യക്തമായ
+ഘടന ഓരോ ഭാഗത്തിനും ഒരിടം നൽകുന്നു, ബാക്കി നിറങ്ങൾ ചെയ്യും: teal അതിന് ഉറപ്പ് നൽകുന്നു, orange അതിനെ ചലിപ്പിക്കുന്നു.
+
+## v2.0-ൽ പുതിയതെന്ത്
+
+<div class="sw-home-split">
+<div>
+
+ഡിസൈൻ സിസ്റ്റത്തിന്റെ 2.0 പതിപ്പ് SpaceWorks 0.12.0-നൊപ്പമാണ് പുറത്തിറങ്ങുന്നത്. പ്രധാന മാറ്റങ്ങൾ:
+
+- **കട്ടക്കറുപ്പ് ഡാർക്ക് മോഡ്.** ഒരൊറ്റ ന്യൂട്രൽ കറുപ്പ് കുടുംബം; ബ്രാൻഡിന്റെ തിളക്കമുള്ള നിറങ്ങൾ രണ്ട് തീമിലും മാറ്റമില്ല.
+- **ലോഗോ ചലിക്കുന്നു.** ഹോവറിലും ഫോക്കസിലും പെട്ടി തുറക്കുന്നു; അതേ പെട്ടി തന്നെയാണ് എല്ലായിടത്തും ലോഡർ.
+- **ഒരു മോഷൻ കിറ്റ്.** പ്രോഡക്റ്റിലെ ഓരോ ആനിമേഷനും പുനരുപയോഗിക്കാവുന്ന ടെംപ്ലേറ്റായി: CSS, React പകർപ്പുകൾ, ലൈവ് ഡെമോ, ഒരു README.
+- **Brand guidelines v2.** ലൈറ്റും ഡാർക്കും, മോഷനും, പ്രോഡക്റ്റും ഉൾക്കൊള്ളുന്ന 50 പേജുള്ള പുസ്തകം.
+- **പ്രോഡക്റ്റ് നിയമങ്ങൾ.** ഓരോ Space Works പ്രോഡക്റ്റും റിപ്പോസിറ്ററിയും പാലിക്കുന്ന ഏകീകൃത നിയമങ്ങൾ.
+
+</div>
+<div class="sw-stack">
+  <LinkCard title="v2.0-ൽ പുതിയതെന്ത്" description="കട്ടക്കറുപ്പ് ഡാർക്ക് മോഡ്, തുറക്കുന്ന പെട്ടി ലോഗോ, ഓരോ ആനിമേഷനും, UX മാറ്റങ്ങളും." href="/whats-new-v2/" />
+  <LinkCard title="ഡിസൈൻ തീരുമാനങ്ങൾ" description="v2.0-ന് പിന്നിലെ ഓരോ തീരുമാനവും, ഓരോന്നിന്റെയും കാരണം സഹിതം." href="/decisions/" />
+</div>
+</div>
+
+## സിസ്റ്റം പരിചയപ്പെടാം
+
+<CardGrid>
+  <LinkCard title="ബ്രാൻഡ്" description="ലോഗോ, നിറം, ടൈപ്പ്, ഗ്രാഫിക്സ്, മാസ്കോട്ട് Patch, ബ്രാൻഡ് ഗൈഡ്‌ലൈനുകൾ." href="/ml/brand/introduction/" />
+  <LinkCard title="അടിസ്ഥാനങ്ങൾ" description="ഡിസൈൻ ടോക്കണുകൾ, തീമിങ്, കോൺട്രാസ്റ്റ്, ടൈപ്പ് സ്കെയിൽ, ആകൃതി, സ്പേസിങ്, ഐക്കണുകൾ." href="/ml/foundations/" />
+  <LinkCard title="മോഷൻ" description="ആനിമേഷൻ കാറ്റലോഗ്, പെട്ടി തുറക്കുന്ന ലോഡർ, മോഷൻ ടോക്കണുകൾ, ലൈവായി." href="/motion/principles/" />
+  <LinkCard title="കമ്പോണന്റുകളും പാറ്റേണുകളും" description="Space Works UX: പാറ്റേണുകൾ, ലേഔട്ടുകൾ, സ്റ്റേറ്റുകൾ, സ്റ്റാറ്റസ് പില്ലുകൾ, ഓരോ സ്ക്രീനും." href="/ml/ux/introduction/" />
+  <LinkCard title="ഉള്ളടക്കം" description="ശബ്ദം, ടോൺ, മൈക്രോകോപ്പി." href="/ml/brand/voice/" />
+  <LinkCard title="നിയമങ്ങൾ" description="ഓരോ Space Works പ്രോഡക്റ്റും പാലിക്കുന്ന പ്രോഡക്റ്റ്, എഞ്ചിനീയറിങ് നിയമങ്ങൾ." href="/rules/" />
+</CardGrid>
+
+## നേരെ പോകാം
+
+<CardGrid>
+  <LinkCard title="ലോഗോ" description="പത്ത് മാസ്റ്ററുകൾ, ക്ലിയർ സ്പേസ്, ഏറ്റവും കുറഞ്ഞ വലുപ്പങ്ങൾ, ഒരിക്കലും ചെയ്യരുതാത്ത ആറ് കാര്യങ്ങൾ." href="/ml/brand/logo/" />
+  <LinkCard title="നിറം" description="ഏഴ് നിറങ്ങൾ, വ്യക്തമായ ഒരു സിസ്റ്റം, കോൺട്രാസ്റ്റ് പാസാകുന്ന ടെക്സ്റ്റ് ജോഡികൾ." href="/ml/brand/colour/" />
+  <LinkCard title="ടൈപ്പോഗ്രഫി" description="Gilroy ExtraBold നയിക്കുന്നു, Outfit ദിവസേനയുള്ള ജോലി ചെയ്യുന്നു, Unbounded ഒരു ബോൾഡ് നിമിഷം നൽകുന്നു." href="/ml/brand/typography/" />
+  <LinkCard title="ശബ്ദം" description="സഹായിക്കുന്ന ഒരു മേക്കറെപ്പോലെ സംസാരിക്കുക: വ്യക്തം, സൗഹൃദപരം, കൃത്യം." href="/ml/brand/voice/" />
+  <LinkCard title="ഡിസൈൻ ടോക്കണുകൾ" description="ഓരോ ലൈറ്റ്, ഡാർക്ക് കളർ ടോക്കണും, CSS ആയോ JSON ആയോ ഇംപോർട്ട് ചെയ്യാൻ തയ്യാർ." href="/tokens/reference/" />
+  <LinkCard title="UI സ്പെക്കുകൾ" description="ബ്രാൻഡ് ആപ്പായി മാറുന്നത് എങ്ങനെ: സ്റ്റേറ്റുകൾ, പില്ലുകൾ, ടൈപ്പ് സ്കെയിൽ, സ്ക്രീൻ പാറ്റേണുകൾ." href="/specs/ui-brand-spec/" />
+  <LinkCard title="Space Works UX" description="ഞങ്ങളുടെ ഇന്ററാക്ഷൻ സിസ്റ്റം: 30 പാറ്റേണുകൾ, 10 ലേഔട്ടുകൾ, ഓരോ സ്ക്രീനും പാലിക്കുന്ന ഗുണനിലവാര മാനദണ്ഡം." href="/ml/ux/introduction/" />
+  <LinkCard title="പൈപ്പ്‌ലൈനുകളും റിലീസുകളും" description="ഓരോ റിപ്പോസിറ്ററിയും അതിന്റെ ജോലി പരിശോധിക്കുന്നതും പതിപ്പിടുന്നതും പുറത്തിറക്കുന്നതും എങ്ങനെ." href="/delivery/" />
+</CardGrid>
+
+## ഡൗൺലോഡുകളും ലൈവ് ഡെമോകളും
+
+<div class="sw-home-split">
+<div>
+
+### ബ്രാൻഡ് ഗൈഡ്‌ലൈനുകൾ
+
+പതിപ്പ് 2 ആണ് നിലവിലുള്ളത്; രണ്ട് പുസ്തകങ്ങളും തമ്മിൽ വ്യത്യാസമുള്ളിടത്ത് v2 ആണ് അന്തിമം. പതിപ്പ് 1 റഫറൻസിനായി നിലനിർത്തിയിട്ടുണ്ട്;
+രണ്ട് പുസ്തകങ്ങളുടെയും ഓരോ പേജും [Brand guidelines](/brand/guidelines/)-ൽ ഉണ്ട്.
+
+<div class="sw-actions">
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v2.pdf" icon="download">Brand guidelines v2 (PDF)</LinkButton>
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v1.pdf" variant="secondary">v1 (PDF)</LinkButton>
+</div>
+
+</div>
+<div>
+
+### ഹോസ്റ്റ് ചെയ്ത ഡെമോകൾ
+
+ഓരോ ആനിമേഷനും സ്വന്തം പേജിൽ, ലൈറ്റിലും ഡാർക്കിലും പ്രവർത്തിക്കുന്നു:
+[പെട്ടി തുറക്കുന്ന ലോഡർ](/kit/motion/box-open/demo.html),
+[തീം സ്വിച്ച്](/kit/motion/theme-reveal/demo.html),
+[സെർച്ച് ഫീൽഡ്](/kit/motion/search/demo.html),
+[റൂട്ട് ട്രാൻസിഷൻ](/kit/motion/route-transition/demo.html),
+[ഓവർലേകൾ](/kit/motion/overlays/demo.html),
+[ടോസ്റ്റ്](/kit/motion/toast/demo.html),
+[ഫീഡ്‌ബാക്ക്](/kit/motion/feedback/demo.html),
+[ഡിലൈറ്റ്](/kit/motion/delight/demo.html).
+ഓരോന്നും എവിടെ ഉപയോഗിക്കുന്നു എന്നതടക്കമുള്ള പൂർണ്ണ പട്ടിക [Every animation](/motion/kit/)-ൽ ഉണ്ട്.
+
+</div>
+</div>
+
+## സത്യത്തിന്റെ ഒരൊറ്റ ഉറവിടം
+
+ഈ സൈറ്റിലെ എല്ലാം നേരിട്ട്
+[SpaceWorks-Design-System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System) റിപ്പോസിറ്ററിയിൽ നിന്നാണ് പ്രസിദ്ധീകരിക്കുന്നത്. ഏത് Space Works
+പ്രോജക്റ്റിലും ഇത് ഒരു git submodule ആയി ചേർക്കൂ, എല്ലാ സർഫേസുകളും ഒരേ കിറ്റിൽ നിന്ന് എടുക്കും:
+
+```bash
+git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+```
+
+ഈ പേജ് ഇംഗ്ലീഷിൽ നിന്ന് വിവർത്തനം ചെയ്തതാണ്. Space Works Design System ഡോക്യുമെന്റേഷന്റെ ബാക്കി ഭാഗം [ഇംഗ്ലീഷിലാണ്](/overview/).

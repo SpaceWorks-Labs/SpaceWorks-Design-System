@@ -1,0 +1,43 @@
+---
+title: "Fondations du design system"
+description: "Les briques de chaque écran Space Works : tokens de couleur, thèmes, contraste, typo, formes, espacement, élévation et icônes, et où chacune est spécifiée."
+tableOfContents: false
+sidebar: { label: "Vue d’ensemble" }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Les fondations sont les valeurs dont chaque écran est fait. Elles vivent dans [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)
+sous forme de variables CSS et de JSON, et sont identiques dans l’application web, les applications sœurs et les
+applications natives. Utilisez un token, jamais une valeur saisie à la main : c’est ce qui fait fonctionner le clair
+et le sombre, les couleurs des organisations et les animations réduites.
+
+## Couleur et thèmes
+
+<CardGrid>
+  <LinkCard title="Tokens de design" description="Chaque token de couleur en clair et en sombre, côte à côte, généré depuis tokens.json." href="/tokens/reference/" />
+  <LinkCard title="Valeurs des tokens et contraste" description="D’où vient chaque valeur, et le contraste calculé de chaque token de texte sur chaque surface." href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="CSS prêt à coller" description="Le bloc de tokens complet pour index.css, clair et sombre." href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="Thèmes" description="Clair, sombre et système : la couche de tokens, le sélecteur, le script pre-paint et une démo en direct." href="/theming/" />
+</CardGrid>
+
+## Typographie, formes et icônes
+
+<CardGrid>
+  <LinkCard title="La typographie dans le produit" description="Polices et rôles, le CSS auto-hébergé, les tokens d’échelle typographique et le choix de la chasse fixe." href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="Formes, espacement et élévation" description="Rayons, bordures, ombres, l’échelle d’espacement et les valeurs d’animation." href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="Iconographie" description="Le jeu d’icônes, les tailles et les règles d’utilisation." href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="Animation" description="Durées, courbes d’accélération et distances, et chaque animation construite avec elles." href="/motion/tokens/" />
+</CardGrid>
+
+## Voir aussi
+
+- La marque dont viennent ces valeurs : [Couleur](/fr/brand/colour/) et [Typographie](/fr/brand/typography/).
+- Pourquoi la palette sombre est ce qu’elle est : [Leçons apprises](/lessons-learned/).
+- Comment les composants utilisent les fondations : [Composants et patterns](/fr/ux/introduction/).
+
+## Tokens portables et accessibilité
+
+[Architecture des tokens](/tokens/architecture/) · [Rechercher par rôle et usage](/tokens/reference/#find-a-token-by-purpose) · [Tableau d’usage complet](/tokens/usage/) · [Matrice de contraste](/tokens/contrast-matrix/) · [Exports par plateforme et sommes de contrôle](/downloads/) · [Accessibilité](/foundations/accessibility/)
+
+Cette page est traduite de l’anglais. Le reste de la documentation du Space Works Design System est en [anglais](/foundations/).

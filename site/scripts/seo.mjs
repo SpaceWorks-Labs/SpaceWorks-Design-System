@@ -2,22 +2,40 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+import { ALL, productSite } from './locales.mjs';
+
 export const siteName = 'Space Works Design System';
 export const siteDescription =
-  'The Space Works design system: logo, colour, type, voice, design tokens, UI specs and Space Works UX.';
+  'The open-source Space Works design system: design tokens, components, brand, motion and UX rules for makerspace, hackerspace and fab lab software.';
 export const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
 const org = 'https://github.com/SpaceWorks-Labs';
-const productSite = 'https://spaceworkslabs.tech/';
 const license = 'https://www.gnu.org/licenses/agpl-3.0.html';
+// The same entities, by the same @id, as the Space Works website (SpaceWorks-Labs-Website/sitegen/schema.py), so search
+// and answer engines see one organisation, one founder and one TinkerSpace across both domains.
+export const ids = {
+  organization: `${productSite}#organization`,
+  founder: `${productSite}#founder`,
+  tinkerspace: `${productSite}#tinkerspace-kochi`,
+  tinkerhub: `${productSite}#tinkerhub`,
+  product: `${productSite}#software`,
+};
 export const creator = {
   name: 'Shaan Shoukath',
-  url: 'https://www.shaans.works',
+  url: 'https://shaans.works/',
   sameAs: [
+    'https://shaans.works/',
     'https://github.com/Shaan-Shoukath',
     'https://www.linkedin.com/in/shaan-shoukath-04a9b12b2/',
     'https://medium.com/@shaanshoukath',
   ],
 };
+// Search terms the site answers for, head term first. Product terms point readers on to spaceworkslabs.tech.
+export const keywords = [
+  'design system', 'open-source design system', 'design tokens', 'makerspace software design system',
+  'makerspace management software', 'hackerspace software', 'hackerspace management', 'fab lab software',
+  'tool library software', 'makerspace inventory management', 'makerspace machine management', 'equipment lending',
+  '3D printing queue', 'TinkerSpace', 'TinkerHub', 'Kerala hackerspace', 'Kochi makerspace', 'Space Works', 'SpaceWorks',
+];
 // The build runs from site/, the same way the landing page reads VERSION.
 const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim();
 
@@ -29,35 +47,60 @@ export const structuredData = (home) =>
     '@graph': [
       {
         '@type': 'Organization',
-        '@id': `${home}#organization`,
+        '@id': ids.organization,
         name: 'Space Works',
         alternateName: ['SpaceWorks', 'SpaceWorks Labs', 'Space Works Labs'],
+        url: productSite,
         areaServed: 'Worldwide',
         description:
-          'Space Works builds free, open-source, self-hosted software for makerspaces, fab labs, hardware startups, communities and makers.',
-        url: productSite,
-        logo: `${home}kit/icons/icon-512.png`,
-        sameAs: [org, productSite],
-        founder: { '@id': `${home}#creator` },
+          'Free, open-source, self-hosted software for makerspaces, fab labs, hackerspaces, tool libraries, school labs, hardware startups and personal workshops.',
+        logo: { '@type': 'ImageObject', url: `${productSite}brand/icon-512.png`, width: 512, height: 512 },
+        sameAs: [org, home],
+        knowsAbout: ['makerspace management', 'hackerspace software', 'fab lab software', 'tool library software',
+          'makerspace inventory management', 'machine management', 'design systems', 'design tokens', 'self-hosted software'],
+        founder: { '@id': ids.founder },
+        foundingLocation: { '@id': ids.tinkerspace },
       },
       {
         '@type': 'Person',
-        '@id': `${home}#creator`,
+        '@id': ids.founder,
         name: creator.name,
         url: creator.url,
         sameAs: creator.sameAs,
-        jobTitle: 'Backend engineer',
+        jobTitle: 'Maker',
+        description: 'Maker of Space Works, backend engineer and solution architect in Kochi, and a core organiser of Maker Faire Kochi.',
+        knowsAbout: ['makerspace operations', 'hardware inventory management', 'self-hosted software', 'design systems'],
         homeLocation: { '@type': 'Place', name: 'Kochi, Kerala, India' },
-        worksFor: { '@id': `${home}#organization` },
+        worksFor: { '@id': ids.organization },
+      },
+      {
+        '@type': 'NGO',
+        '@id': ids.tinkerhub,
+        name: 'TinkerHub',
+        alternateName: 'TinkerHub Foundation',
+        url: 'https://tinkerhub.org/',
+        sameAs: ['https://github.com/tinkerhub'],
+      },
+      {
+        '@type': 'Place',
+        '@id': ids.tinkerspace,
+        name: 'TinkerSpace Kochi',
+        alternateName: ['TinkerSpace', 'TinkerSpace Kalamassery'],
+        description:
+          "TinkerHub's free, 24/7 open tech lab and hackerspace in Kalamassery, Kochi. It runs its inventory, tool lending and machine management on Space Works.",
+        url: 'https://tinkerhub.org/tinkerspace',
+        address: { '@type': 'PostalAddress', streetAddress: 'Seaport-Airport Road, Thrikkakara', addressLocality: 'Kalamassery, Kochi', addressRegion: 'Kerala', postalCode: '682022', addressCountry: 'IN' },
+        containedInPlace: { '@type': 'AdministrativeArea', name: 'Kerala, India' },
       },
       {
         '@type': 'WebSite',
         '@id': `${home}#website`,
         name: siteName,
+        alternateName: ['SpaceWorks Design System', 'Space Works design kit'],
         description: siteDescription,
         url: home,
-        inLanguage: 'en',
-        publisher: { '@id': `${home}#organization` },
+        inLanguage: ALL.map((l) => l.hreflang),
+        publisher: { '@id': ids.organization },
         about: { '@id': `${home}#design-system` },
       },
       {
@@ -65,39 +108,60 @@ export const structuredData = (home) =>
         '@id': `${home}#design-system`,
         name: siteName,
         description:
-          'Design tokens, components, brand, motion and UX rules shared by every SpaceWorks product, for web, Android and iOS.',
+          'Design tokens, components, brand, motion and UX rules shared by every Space Works product, for web, Android and iOS.',
         url: home,
         codeRepository: repo,
         license,
         version,
         programmingLanguage: ['CSS', 'JSON', 'TypeScript', 'Kotlin', 'Swift'],
         isAccessibleForFree: true,
-        author: { '@id': `${home}#organization` },
-        creator: { '@id': `${home}#creator` },
-        isPartOf: { '@id': `${home}#spaceworks` },
+        keywords: keywords.join(', '),
+        author: { '@id': ids.organization },
+        creator: { '@id': ids.founder },
+        targetProduct: { '@id': ids.product },
       },
       {
         '@type': 'SoftwareApplication',
-        '@id': `${home}#spaceworks`,
-        name: 'SpaceWorks',
+        '@id': ids.product,
+        name: 'Space Works',
+        alternateName: 'SpaceWorks',
         description:
-          'Open-source, self-hosted makerspace management software: inventory, tool and equipment lending with QR check-out, 3D printing, members and an audit trail.',
+          'Free, open-source, self-hosted management software for makerspaces, fab labs, hackerspaces and tool libraries: inventory and QR tool lending, machines and 3D printing, events, bookings, memberships and a shop in one install.',
         url: productSite,
         applicationCategory: 'BusinessApplication',
         applicationSubCategory: 'Makerspace management software',
-        operatingSystem: 'Web',
-        audience: {
-          '@type': 'Audience',
-          audienceType: 'Makerspaces, fab labs, hackerspaces, hardware startups, tool libraries and individual makers',
-        },
+        operatingSystem: 'Linux (Docker Compose)',
+        audience: ['Makerspaces', 'Hackerspaces', 'Fab labs', 'Tool libraries', 'School and university labs', 'Hardware startups', 'Personal workshops']
+          .map((audienceType) => ({ '@type': 'Audience', audienceType })),
         license,
         isAccessibleForFree: true,
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-        publisher: { '@id': `${home}#organization` },
-        creator: { '@id': `${home}#creator` },
+        publisher: { '@id': ids.organization },
+        creator: { '@id': ids.founder },
         sameAs: ['https://github.com/SpaceWorks-Labs/SpaceWorks'],
         keywords:
-          'makerspace management software, fab lab management software, hackerspace software, tool library software, equipment lending, inventory management, 3D printing queue, open source, self-hosted',
+          'makerspace management software, hackerspace software, fab lab management software, tool library software, makerspace inventory, machine management, equipment lending, 3D printing queue, open source, self-hosted',
       },
     ],
   });
+
+// Questions and answers from a page's Markdown: the section under the H2 that follows a `<!-- faq -->` marker, one
+// `### question` per answer, until the next H2. Links are reduced to their text. Used for FAQPage JSON-LD, so the
+// structured data is always the visible text (check-seo.mjs verifies it).
+export const faqFromMarkdown = (body = '') => {
+  const at = body.indexOf('<!-- faq -->');
+  if (at < 0) return [];
+  const section = body.slice(at).split(/\n## /)[1]?.split('\n').slice(1).join('\n') || '';
+  const plain = (t) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+  return section.split(/\n### /).slice(1).map((block) => {
+    const [q, ...rest] = block.split('\n');
+    return { q: plain(q), a: plain(rest.join(' ')) };
+  }).filter((i) => i.q && i.a);
+};
+export const faqLd = (url, items, lang) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': `${url}#faq`,
+  inLanguage: lang,
+  mainEntity: items.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+});

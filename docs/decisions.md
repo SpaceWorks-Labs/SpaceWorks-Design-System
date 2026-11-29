@@ -100,6 +100,24 @@ other fonts and dark-mode steps are listed separately because each one changed t
 
 ## Decisions, newest first
 
+### DS-14 — The design-system site in eleven languages, with the website's search and answer-engine work
+- **Date:** 29 November
+- **Decision:** (1) The site uses Starlight i18n with English at the root and the website's ten other languages (es,
+  pt, fr, de, it, ja, zh, hi, id, ml), listed once in `site/scripts/locales.mjs`. (2) The landing page
+  (`src/components/Landing.astro`, strings in `src/i18n/landing/<code>.json`) and twelve core pages
+  (`src/content/docs/<code>/`) are translated. Every other page falls back to English under the language's address
+  with `noindex, follow`, a canonical link to the English page and no `hreflang`, and stays out of the sitemap.
+  (3) `hreflang` is reciprocal between real translations only, in the head and the sitemap, with `x-default` on English.
+  (4) Organisation, founder, TinkerSpace and product nodes use the website's `@id`s (`https://spaceworkslabs.tech/#…`),
+  so both domains describe one entity. (5) Everything about the software links to spaceworkslabs.tech; this site keeps
+  to the design system. (6) Every indexable page has a Markdown copy at `<page>/index.md`. (7) No Content Security
+  Policy yet: Starlight needs inline scripts. HSTS, Permissions-Policy and COOP are sent.
+- **Why:** The owner asked for "all the SEO, GEO and AEO done in the Space Works website", keywords around
+  hackerspaces, TinkerSpace and competitors, and localisation. Translating all 157 pages into ten languages (about 3.8
+  million words) would drift from normative English rules and risks scaled-content penalties. The owner chose the core
+  set with indexable translations only.
+- **Status:** current.
+
 ### DS-13 — Site performance: off-screen loops pause, loader CSS per page, landing splash
 - **Date:** 28 November
 - **Decision:** (1) On the design-system site, every looping box-open mark pauses while it is off screen and resumes

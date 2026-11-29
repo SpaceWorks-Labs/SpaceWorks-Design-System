@@ -1,0 +1,65 @@
+---
+title: Farbe
+description: Die sieben Markenfarben von Space Works, wie man sie im hellen und dunklen Design ausbalanciert, und die Text- und Hintergrundpaare, die WCAG-Kontrast erfüllen.
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## Sieben Farben. Ein klares System.
+
+Exakte sRGB-Werte: drei Kernfarben, drei Akzente und eine warme Grundfläche. Sie stammen direkt aus
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json).
+
+<ColorGrid />
+
+## Erst neutral, dann Akzent
+
+Der größte Teil jedes Layouts ist Warm Cream und Deep Ink. Teal trägt die Aktionen, Orange ist der eine Moment
+voller Energie, und die Pastelltöne bleiben klein.
+
+<div class="sw-balance not-content" role="img" aria-label="Farbbalance: überwiegend Creme, dann Teal, dann Ink, mit kleinen Anteilen Orange, Citron, Sky und Yellow">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** ist die primäre Markenfarbe und die Aktionsfarbe.
+- **Workshop Orange** steht für Energie und Betonung: Aufmerksamkeitszähler, Hinweise auf niedrigen Bestand, ein kräftiger Akzent pro Layout.
+- **Citron** darf ganze Abschnitte füllen. **Warm Yellow** ist ein kleiner Akzent mit Text in Deep Ink.
+
+## Lesbar von Grund auf
+
+Verwende nur getestete Textpaare und ergänze jeden Status um ein Wort oder ein Icon.
+
+<Pairings />
+
+- Normaler Text braucht **≥ 4,5:1**, großer Text **≥ 3:1**. Groß heißt 24 px regulär oder 18,7 px fett.
+- **Kein orangefarbener Text auf Creme.** Er erreicht nur 2,47:1.
+- Die Verhältnisse folgen WCAG 2.2 *Contrast (Minimum)* und *Use of Color*.
+
+## Hell und Dunkel nebeneinander
+
+Dunkel ist eine einzige neutrale Familie aus reinem Schwarz (Seite `#000000`, Ebenen `#0B0B0B`, `#141414` und `#1C1C1C`)
+ohne Grünstich; Teal, Citron und Orange sind nur Akzente. Hell ist Warm Cream mit weißen Karten. Schalte die
+Live-Vorschau um, um dieselbe Oberfläche in jedem Design zu sehen, und lies dann jedes Token unten.
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+Die vollständigen hellen und dunklen Paletten der App, mit jedem berechneten Verhältnis, stehen in der
+[Token-Referenz](/tokens/reference/) und der [UI-Markenspezifikation](/specs/ui-brand-spec/).
+
+## Gepaarte Modi und Mandantengrenzen
+
+Siehe [Token-Architektur](/tokens/architecture/) für exakte Hell/Dunkel-Paare, die siebenteilige öffentliche Markenfamilie für Mandanten und feste Ausschlüsse, und die [vollständige Kontrastmatrix](/tokens/contrast-matrix/) zur Prüfung.
+
+Diese Seite ist aus dem Englischen übersetzt. Die übrige Dokumentation des Space Works Design System ist auf
+[Englisch](/brand/colour/).

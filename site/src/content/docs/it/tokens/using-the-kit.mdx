@@ -1,0 +1,99 @@
+---
+title: Usare il kit
+description: Aggiungi il kit di design Space Works a un progetto come submodule git fissato a una release, poi usa le sue CSS custom properties e i design token JSON.
+---
+
+import ReleaseInstall from '../../../../components/ReleaseInstall.astro';
+import { Steps } from '@astrojs/starlight/components';
+
+Il kit è fatto per essere incluso in altri progetti Space Works, così ogni superficie attinge a un’unica fonte.
+
+## Fissa una release verificata
+
+<ReleaseInstall />
+
+> **Regola attuale (v2.1.0, 2026-11-13):** Fissa il tag della release scaricata o un commit immutabile verificato e registra lo SHA del submodule. La configurazione mantenuta qui sotto richiede il checkout mostrato sopra prima di importare i token. (3-N02) Vedi le [indicazioni attuali sulle release](/current-rules/#cr-release-01).
+
+## Aggiungilo a un progetto
+
+<Steps>
+
+1. Aggiungi il repository come submodule:
+
+   ```bash
+   git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+   ```
+
+2. Importa i token. Gli URL dei font in `tokens.css` sono relativi alla cartella `tokens/`, quindi i font si caricano
+   senza configurazioni aggiuntive:
+
+   ```css
+   @import "design/tokens/tokens.css";
+   ```
+
+3. Usa le variabili. I colori sono triplette sRGB separate da spazi, quindi racchiudile in `rgb()`:
+
+   ```css
+   body {
+     background: rgb(var(--color-bg));
+     color: rgb(var(--color-ink));
+     font-family: var(--font-sans);
+   }
+   h1, h2, h3 { font-family: var(--font-display); font-weight: 600; }
+   .button-primary {
+     background: rgb(var(--color-accent));
+     color: rgb(var(--color-on-accent));
+   }
+   ```
+
+4. Per la modalità scura, aggiungi la classe `dark` a `<html>`. Il chiaro è il predefinito.
+
+5. Per ricevere in seguito gli aggiornamenti del kit:
+
+   ```bash
+   git submodule update --remote design
+   ```
+
+   > **Regola attuale (v2.1.0, 2026-11-13):** Il comando qui sopra segue lo sviluppo. Per gli aggiornamenti in produzione, scarica i tag, fai il checkout della release verificata nel submodule, leggi le note di migrazione e fai il commit di quello SHA in una PR di aggiornamento. (3-N03) Vedi le [indicazioni attuali sulle release](/current-rules/#cr-release-01).
+
+</Steps>
+
+## Solo colori pieni
+
+Ogni riempimento tenue è salvato come colore opaco, quindi non esiste `bg-teal/20` né testo traslucido. Il formato a
+tripletta permette comunque `rgb(var(--color-accent) / 0.5)` per la decorazione, ma mai per il testo, che deve
+mantenere il contrasto verificato.
+
+## Oppure usa il JSON
+
+`tokens/tokens.json` contiene gli stessi valori in esadecimale, raggruppati in `brand` (i sette colori), `fonts`,
+`light` e `dark`. Usalo per app native, plugin Figma o qualsiasi cosa non sappia leggere il CSS:
+
+```json
+{
+  "brand": { "maker-teal": "#006E63", "workshop-orange": "#FF7447" },
+  "light": { "bg": "#FFF4E8", "accent": "#006E63", "on-accent": "#FFF4E8" },
+  "dark": { "bg": "#000000", "accent": "#006E63", "on-accent": "#FFF4E8" }
+}
+```
+
+## Cosa c’è nel repository
+
+| Cartella | Cosa contiene |
+|---|---|
+| `brand/` | Il PDF delle linee guida del brand, tutte le 17 pagine in SVG e PNG, il foglio del logo e il registro degli stili Figma |
+| `logo/` | Dieci master vettoriali con i relativi PNG 4× |
+| `mascot/` | [Patch](/brand/mascot/): SVG vettoriali e PNG dell’immagine principale, del ciclo dello starnuto e del ciclo di camminata con ogni fotogramma, GIF dei cicli, i pixel originali in `original/`, copie compresse in `compressed/`, ogni elemento per superfici scure in `dark/` e le tavole di concept |
+| `icons/` | La favicon, le icone app PNG (16, 32, 180, 192, 512) e la social card 1200 × 630 |
+| `fonts/` | I web font Gilroy (Light ed ExtraBold gratuiti), Outfit e Unbounded, con le licenze |
+| `tokens/` | `tokens.css` e `tokens.json` |
+| `docs/` | La specifica UI del brand e le specifiche dei pattern UX |
+| `site/` | Questo sito |
+
+L’elenco completo dei token è nel [riferimento dei token](/tokens/reference/).
+
+## Esportazioni portabili e native
+
+[Scarica portable.css accanto a tokens.css, entrambe le modalità DTCG, il preset Tailwind, Android XML/Compose e il catalogo Swift/asset](/downloads/). I colori legacy sono triplette RGB; le nuove variabili di colore portabili sono colori CSS completi. L’[architettura](/tokens/architecture/) specifica px/dp/sp/pt, secondi, alias e le responsabilità della piattaforma nativa ospite. [Scegli uno starter per piattaforma](/adoption/) per una prima schermata.
+
+Questa pagina è tradotta dall’inglese. Il resto della documentazione del Space Works Design System è in [inglese](/tokens/using-the-kit/).

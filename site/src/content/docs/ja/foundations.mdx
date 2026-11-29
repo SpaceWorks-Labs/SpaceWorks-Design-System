@@ -1,0 +1,42 @@
+---
+title: 基礎
+description: "Space Works のすべての画面を支える構成要素。カラートークン、テーマ、コントラスト、文字、形、余白、エレベーション、アイコンと、それぞれの仕様の在りか。"
+tableOfContents: false
+sidebar: { label: 概要 }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+基礎とは、すべての画面をつくる値のことです。CSS 変数と JSON として [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)
+にあり、ウェブアプリ、関連アプリ、ネイティブアプリで共通です。手で打ち込んだ値ではなく、必ずトークンを使ってください。
+それがライトとダーク、テナントカラー、動きの軽減を正しく機能させる鍵です。
+
+## カラーとテーマ
+
+<CardGrid>
+  <LinkCard title="デザイントークン" description="ライトとダークのすべてのカラートークンを並べて表示。tokens.json から生成。" href="/tokens/reference/" />
+  <LinkCard title="トークンの値とコントラスト" description="すべての値の由来と、各サーフェス上での各テキストトークンの算出コントラスト。" href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="貼り付けて使える CSS" description="index.css 用の完全なトークンブロック。ライトとダーク。" href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="テーマ" description="ライト、ダーク、システム：トークン層、切り替え、プリペイントスクリプト、ライブデモ。" href="/theming/" />
+</CardGrid>
+
+## 文字、形、アイコン
+
+<CardGrid>
+  <LinkCard title="製品での文字" description="書体と役割、セルフホストの CSS、文字サイズのトークン、等幅フォントの決定。" href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="形、余白、エレベーション" description="角丸、境界線、影、余白のスケール、モーションの値。" href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="アイコン" description="アイコンセット、サイズ、使い方のルール。" href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="モーション" description="デュレーション、イージング、距離と、それらからつくられたすべてのアニメーション。" href="/motion/tokens/" />
+</CardGrid>
+
+## 関連
+
+- これらの値の元になるブランド：[カラー](/ja/brand/colour/)と[タイポグラフィ](/ja/brand/typography/)。
+- ダークパレットがこうなっている理由：[学んだこと](/lessons-learned/)。
+- コンポーネントが基礎をどう使うか：[コンポーネントとパターン](/ja/ux/introduction/)。
+
+## ポータブルなトークンとアクセシビリティ
+
+[トークンのアーキテクチャ](/tokens/architecture/) · [役割と用途で探す](/tokens/reference/#find-a-token-by-purpose) · [用途の完全な表](/tokens/usage/) · [コントラストマトリクス](/tokens/contrast-matrix/) · [プラットフォーム別エクスポートとチェックサム](/downloads/) · [アクセシビリティ](/foundations/accessibility/)
+
+このページは英語から翻訳されています。Space Works デザインシステムのその他のドキュメントは[英語](/foundations/)です。

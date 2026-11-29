@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { fromHtml } from 'hast-util-from-html';
 import sharp from 'sharp';
 import { PUBLICATIONS } from './publication-map.mjs';
+import { LOCALES } from './locales.mjs';
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const dist = join(root, 'site/dist');
 const walk = dir => readdirSync(dir).flatMap(f => statSync(join(dir, f)).isDirectory() ? walk(join(dir, f)) : [join(dir, f)]);
@@ -14,12 +15,15 @@ const htmlFiles = walk(dist).filter(f => f.endsWith('.html') && !relative(dist, 
 const report = { htmlPages: htmlFiles.length, checkedLinks: 0, checkedAssets: 0, animatedPosters: 0, thumbnails: 0, newPages: PUBLICATIONS.length, failures: [] };
 const parsed = new Map();
 const visit = (n, fn) => { fn(n); (n.children || []).forEach(c => visit(c, fn)); };
+// Only each page's ids are kept between files (fragment checks); a page's tree is parsed when it is walked, so the
+// ~1,800 pages of eleven languages fit in memory.
+const idsOf = ast => { const ids = new Set(); visit(ast, n => { if (n.properties?.id) ids.add(n.properties.id); }); return ids; };
 function parse(file) {
-  if (parsed.has(file)) return parsed.get(file);
-  const ast = fromHtml(readFileSync(file, 'utf8')), ids = new Set();
-  visit(ast, n => { if (n.properties?.id) ids.add(n.properties.id); });
-  const value = { ast, ids }; parsed.set(file, value); return value;
+  if (parsed.has(file)) return { ids: parsed.get(file) };
+  const ast = fromHtml(readFileSync(file, 'utf8')), ids = idsOf(ast);
+  parsed.set(file, ids); return { ast, ids };
 }
+let moved;
 function checkUrl(value, source, type) {
   if (!value || /^(data:|mailto:|tel:|javascript:)/.test(value)) return;
   const local = relative(dist, source).replaceAll('\\', '/');
@@ -32,16 +36,22 @@ function checkUrl(value, source, type) {
   if (type === 'link') report.checkedLinks++; else report.checkedAssets++;
   if (url.hash && target.endsWith('.html') && !parse(target).ids.has(decodeURIComponent(url.hash.slice(1)))) {
     // Historical overview hashes are deliberately redirected using the preserved map.
-    const moved = JSON.parse(readFileSync(join(dist, 'kit/moved-anchors.json')));
+    moved ??= JSON.parse(readFileSync(join(dist, 'kit/moved-anchors.json')));
     const key = url.pathname.slice(base.length) + url.hash;
     if (!moved[key]) report.failures.push(`${local}: missing fragment: ${value}`);
   }
 }
+// English pages shown under another language (decision DS-14) repeat a checked English page with locale menus; they
+// are noindex with an English canonical, which check-seo.mjs verifies, so their links are not walked again here.
+const localeRe = new RegExp(`^(${LOCALES.map((l) => l.code).join('|')})/`);
+let fallbacks = 0;
 for (const file of htmlFiles) {
   const local = relative(dist, file).replaceAll('\\', '/');
+  const html = readFileSync(file, 'utf8');
+  if (localeRe.test(local) && html.includes('<meta name="robots" content="noindex, follow"')) { fallbacks++; continue; }
   const rawDemo = local.startsWith('kit/') || local.startsWith('examples/');
   let noindex = false;
-  visit(parse(file).ast, n => {
+  visit(fromHtml(html), n => {
     if (n.type !== 'element') return;
     if (n.tagName === 'meta' && n.properties.name === 'robots' && n.properties.content === 'noindex,follow') noindex = true;
     if (n.properties?.href) checkUrl(n.properties.href, file, n.tagName === 'a' ? 'link' : 'asset');
@@ -53,7 +63,7 @@ for (const file of htmlFiles) {
       checkUrl(n.properties.dataAnimation, file, 'asset');
     }
   });
-  if (rawDemo !== noindex && /<head(?:\s|>)/i.test(readFileSync(file, 'utf8'))) report.failures.push(`${local}: wrong robots meta policy`);
+  if (rawDemo !== noindex && /<head(?:\s|>)/i.test(html)) report.failures.push(`${local}: wrong robots meta policy`);
 }
 for (const p of PUBLICATIONS) if (!existsSync(join(dist, p.route, 'index.html'))) report.failures.push(`Unpublished ${p.file}`);
 const manifest = JSON.parse(readFileSync(join(dist, 'thumbs/manifest.json')));

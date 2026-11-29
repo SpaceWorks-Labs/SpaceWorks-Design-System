@@ -1,0 +1,68 @@
+---
+title: Space Works UX, sistem interaksi
+description: Space Works UX adalah sistem interaksi berisi pola, tata letak, dan standar kualitas setiap layar Space Works, dari meja peminjaman hingga tampilan kios.
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import UxShot from '../../../../components/UxShot.astro';
+
+**Space Works UX** menentukan cara kerja setiap layar Space Works: di mana letak setiap hal, bagaimana Anda berpindah
+di antaranya, dan apa yang terjadi saat Anda bertindak. Merek menentukan tampilan sebuah layar. Space Works UX menentukan perilakunya.
+
+<UxShot name="workspace-dashboard" alt="Dasbor Space Works yang dibangun dengan Space Works UX" phone caption="Space Works Events, dibangun dengan Space Works UX: shell aplikasi, callout yang menyebutkan langkah berikutnya, dan angka nyata." />
+
+## Aturan yang perlu diingat
+
+<CardGrid>
+  <Card title="Satu langkah berikutnya yang jelas">
+    Satu aksi utama berisi warna per header halaman, kartu sticky, atau callout. Selebihnya berupa pill garis tepi,
+    tautan teks, atau menu baris.
+  </Card>
+  <Card title="Ruang kerja tenang, wajah publik hangat">
+    Layar staf dan manajer tetap tenang: kanvas krem, panel putih, garis tipis, tanpa bayangan. Halaman publik
+    mendapat satu momen yang berani.
+  </Card>
+  <Card title="Lakukan sekarang, tawarkan Urungkan">
+    Aksi yang bisa dibatalkan langsung dijalankan dan menawarkan Urungkan di tempat. Aksi yang tidak bisa dibatalkan
+    berada di zona bahaya, di balik tombol yang diakhiri "…" dan sebuah konfirmasi.
+  </Card>
+  <Card title="Angka di tempat Anda melihat">
+    Angka ada di kartu statistik, label tab, dan slot baris, sehingga antrean yang membutuhkan Anda tidak pernah tersembunyi.
+  </Card>
+  <Card title="Tampilan kosong menyebutkan langkah berikutnya">
+    "Belum ada komponen. Tambahkan barang pertama Anda." Daftar kosong selalu menyebutkan apa yang harus dilakukan, dan
+    mengatakan hal yang berbeda saat filter menyembunyikan semuanya.
+  </Card>
+  <Card title="Bisa dipakai semua orang">
+    Target 44 px, cincin fokus yang terlihat, satu `h1` per halaman, tautan lewati, dan tab yang merupakan URL sungguhan.
+  </Card>
+</CardGrid>
+
+## Cakupannya
+
+- **30 pola (P1–P30):** shell aplikasi dan sidebar, header halaman dan detail, kartu statistik, callout, baris
+  daftar, tab, pill, tombol, rel aktivitas, baris pengaturan, zona bahaya, tampilan kosong, formulir, autentikasi,
+  halaman publik, layar kios, serta perilaku Urungkan dan konfirmasi.
+- **10 tata letak (L1–L10):** set tertutup. Setiap layar adalah shell aplikasi ditambah tepat satu dari `AppShell`,
+  `DashboardLayout`, `ListLayout`, `DetailLayout`, `SettingsLayout`, `FormPageLayout`, `FlowLayout`,
+  `AuthLayout` / `CenteredCardLayout`, `PublicLayout` / `PublicDetailLayout`, dan `KioskLayout`.
+- **Spesifikasi layar:** layar inti, lalu layar-layar pelengkap, masing-masing dipetakan ke satu tata letak dan pola-polanya.
+- **Standar kualitas** yang harus dilewati setiap layar sebelum dirilis.
+
+<CardGrid>
+  <LinkCard title="Pola dalam praktik" description="Setiap pola inti di layar sungguhan, dalam tampilan terang, gelap, dan ponsel." href="/ux/patterns/" />
+  <LinkCard title="Galeri layar" description="Setiap layar yang direkam, dikelompokkan berdasarkan tata letak yang dipakainya." href="/ux/gallery/" />
+  <LinkCard title="Spesifikasi Space Works UX" description="Pola, tata letak, navigasi, layar inti, dan standar kualitas." href="/specs/ux-patterns/" />
+  <LinkCard title="Layar pelengkap" description="Layar-layar lainnya, masing-masing disusun dari pola dan tata letak yang sama." href="/specs/ux-long-tail-screens/" />
+  <LinkCard title="Spesifikasi merek UI" description="Bagaimana merek menjadi antarmuka: token, status, pill, dan skala tipografi." href="/specs/ui-brand-spec/" />
+</CardGrid>
+
+## Asal-usulnya
+
+Space Works UX adalah milik kami sendiri. Sistem ini terinspirasi oleh [Yuyu](https://github.com/twilighty-abhi/yuyu), yang layarnya kami
+pelajari sebagai papan referensi (R1–R28 dalam spesifikasi) lalu kami sesuaikan untuk Space Works: tabel yang lebih besar, alur
+terpandu, pembayaran, kios, dan banyak peran. Identitas visual hanya berasal dari
+[panduan merek Space Works](/brand/guidelines/). Lihat [Terinspirasi oleh Yuyu](/ux/inspiration/) dan
+[Kredit dan lisensi](/about/credits/).
+
+Halaman ini diterjemahkan dari bahasa Inggris. Dokumentasi Space Works Design System lainnya tersedia dalam bahasa [Inggris](/ux/introduction/).

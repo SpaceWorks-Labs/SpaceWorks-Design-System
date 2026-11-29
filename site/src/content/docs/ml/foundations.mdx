@@ -1,0 +1,42 @@
+---
+title: അടിസ്ഥാനങ്ങൾ
+description: "ഓരോ Space Works സ്ക്രീനിന്റെയും അടിസ്ഥാന ഘടകങ്ങൾ: കളർ ടോക്കണുകൾ, തീമിങ്, കോൺട്രാസ്റ്റ്, ടൈപ്പ്, ആകൃതി, സ്പേസിങ്, എലിവേഷൻ, ഐക്കണുകൾ, ഓരോന്നും എവിടെ."
+tableOfContents: false
+sidebar: { label: ഒരു ഒറ്റനോട്ടം }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+ഓരോ സ്ക്രീനും നിർമ്മിക്കുന്ന മൂല്യങ്ങളാണ് അടിസ്ഥാനങ്ങൾ (foundations). അവ CSS വേരിയബിളുകളായും JSON ആയും [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)-ൽ
+ഉണ്ട്; വെബ് ആപ്പിലും സഹോദര ആപ്പുകളിലും നേറ്റീവ് ആപ്പുകളിലും അവ ഒന്നുതന്നെ. എപ്പോഴും ടോക്കൺ ഉപയോഗിക്കുക,
+കൈകൊണ്ട് ടൈപ്പ് ചെയ്ത മൂല്യം ഒരിക്കലും വേണ്ട: ലൈറ്റും ഡാർക്കും, ടെനന്റ് നിറങ്ങളും, റെഡ്യൂസ്ഡ് മോഷനും ശരിയായി പ്രവർത്തിക്കുന്നത് അതുകൊണ്ടാണ്.
+
+## നിറവും തീമിങ്ങും
+
+<CardGrid>
+  <LinkCard title="ഡിസൈൻ ടോക്കണുകൾ" description="ലൈറ്റിലും ഡാർക്കിലുമുള്ള ഓരോ കളർ ടോക്കണും, അടുത്തടുത്ത്, tokens.json-ൽ നിന്ന് ജനറേറ്റ് ചെയ്തത്." href="/tokens/reference/" />
+  <LinkCard title="ടോക്കൺ മൂല്യങ്ങളും കോൺട്രാസ്റ്റും" description="ഓരോ മൂല്യവും എവിടെ നിന്ന് വരുന്നു, ഓരോ സർഫേസിലും ഓരോ ടെക്സ്റ്റ് ടോക്കണിന്റെയും കണക്കാക്കിയ കോൺട്രാസ്റ്റ്." href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="പേസ്റ്റ് ചെയ്യാൻ തയ്യാറായ CSS" description="index.css-നുള്ള പൂർണ്ണ ടോക്കൺ ബ്ലോക്ക്, ലൈറ്റും ഡാർക്കും." href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="തീമിങ്" description="ലൈറ്റ്, ഡാർക്ക്, സിസ്റ്റം: ടോക്കൺ ലെയർ, സ്വിച്ച്, പ്രീ-പെയിന്റ് സ്ക്രിപ്റ്റ്, ഒരു ലൈവ് ഡെമോ." href="/theming/" />
+</CardGrid>
+
+## ടൈപ്പ്, ആകൃതി, ഐക്കണുകൾ
+
+<CardGrid>
+  <LinkCard title="പ്രോഡക്റ്റിലെ ടൈപ്പ്" description="ഫോണ്ടുകളും അവയുടെ റോളുകളും, സെൽഫ്-ഹോസ്റ്റഡ് CSS, ടൈപ്പ്-സ്കെയിൽ ടോക്കണുകൾ, മോണോ തീരുമാനം." href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="ആകൃതി, സ്പേസിങ്, എലിവേഷൻ" description="റേഡിയസുകൾ, ബോർഡറുകൾ, ഷാഡോകൾ, സ്പേസിങ് സ്കെയിൽ, മോഷൻ മൂല്യങ്ങൾ." href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="ഐക്കണോഗ്രഫി" description="ഐക്കൺ സെറ്റ്, വലുപ്പങ്ങൾ, അത് ഉപയോഗിക്കാനുള്ള നിയമങ്ങൾ." href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="മോഷൻ" description="ദൈർഘ്യങ്ങൾ, ഈസിങ്ങുകൾ, ദൂരങ്ങൾ, അവയിൽ നിന്ന് നിർമ്മിച്ച ഓരോ ആനിമേഷനും." href="/motion/tokens/" />
+</CardGrid>
+
+## ബന്ധപ്പെട്ടവ
+
+- ഈ മൂല്യങ്ങൾ വരുന്ന ബ്രാൻഡ്: [നിറം](/ml/brand/colour/), [ടൈപ്പോഗ്രഫി](/ml/brand/typography/).
+- ഡാർക്ക് പാലറ്റ് ഇങ്ങനെ കാണപ്പെടുന്നത് എന്തുകൊണ്ട്: [Lessons learned](/lessons-learned/).
+- കമ്പോണന്റുകൾ അടിസ്ഥാനങ്ങൾ ഉപയോഗിക്കുന്നത് എങ്ങനെ: [കമ്പോണന്റുകളും പാറ്റേണുകളും](/ml/ux/introduction/).
+
+## പോർട്ടബിൾ ടോക്കണുകളും ആക്സസിബിലിറ്റിയും
+
+[ടോക്കൺ ആർക്കിടെക്ചർ](/tokens/architecture/) · [റോളുകളും ഉപയോഗവും തിരയുക](/tokens/reference/#find-a-token-by-purpose) · [പൂർണ്ണ ഉപയോഗ പട്ടിക](/tokens/usage/) · [കോൺട്രാസ്റ്റ് മാട്രിക്സ്](/tokens/contrast-matrix/) · [പ്ലാറ്റ്ഫോം എക്സ്പോർട്ടുകളും ചെക്ക്സമ്മുകളും](/downloads/) · [ആക്സസിബിലിറ്റി](/foundations/accessibility/)
+
+ഈ പേജ് ഇംഗ്ലീഷിൽ നിന്ന് വിവർത്തനം ചെയ്തതാണ്. Space Works Design System ഡോക്യുമെന്റേഷന്റെ ബാക്കി ഭാഗം [ഇംഗ്ലീഷിലാണ്](/foundations/).

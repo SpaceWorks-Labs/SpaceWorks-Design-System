@@ -24,3 +24,15 @@ DS-11; there is no GitHub Pages copy). `CLAUDE.md` is an exact copy of this file
   `site/scripts/publication-map.mjs`) and a README changelog entry.
 - Colours only from `tokens/`; British English; "Space Works" in prose.
 - Pin new dependencies to releases at least 7 days old.
+- Languages (decision DS-14): English at the root plus es, pt, fr, de, it, ja, zh, hi, id, ml, listed once in
+  `site/scripts/locales.mjs`. The landing page is `site/src/components/Landing.astro` with strings in
+  `site/src/i18n/landing/<code>.json` (same shape as `en.json`); translated core pages live in
+  `site/src/content/docs/<code>/`. Change an English core page or landing string and update every language in the same
+  commit (`site/scripts/check-i18n.mjs`). Untranslated pages fall back to English, `noindex` with an English canonical
+  (`site/src/routeData.ts`); `hreflang` lists real translations only.
+- SEO, GEO and AEO match the website: the JSON-LD uses the website's `@id`s (`site/scripts/seo.mjs`); a page's FAQPage
+  is generated from the `### ` questions under a `<!-- faq -->` marker; every indexable page gets `<page>/index.md`
+  (`site/scripts/write-markdown.mjs`). Titles 30–60 and descriptions 120–160 characters. Everything about the Space
+  Works software (features, install, docs, comparisons, TinkerSpace usage) links to https://spaceworkslabs.tech/.
+- Facts about TinkerSpace and Space Works match the website: TinkerSpace uses Space Works for inventory, tool lending
+  and machine management, across TinkerHub Kochi and TinkerHub Calicut for more than 1,000 members.

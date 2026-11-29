@@ -28,7 +28,11 @@ const pages = [];
   if (statSync(p).isDirectory()) { if (n !== '_astro' && n !== 'pagefind') walk(p); }
   else if (n === 'index.html' && !rel.includes('/kit/examples/')) pages.push(rel.slice(0, -'index.html'.length));
   else if (/(^|\/)(demo|component-gallery)\.html$/.test(rel) && !rel.includes('/kit/examples/')) pages.push(rel); } })(dist);
-const targets = pages.filter(p => only.split('|').some(o => p.includes(o)));
+// English fallback pages under another language (decision DS-14) repeat the English page in the same layout; the
+// translated pages and every English page are swept.
+const { LOCALES, translatedSlugs } = await import(pathToFileURL(join(ROOT, 'site/scripts/locales.mjs')).href);
+const isFallback = (p) => LOCALES.some(({ code }) => { const m = p.slice(BASE.length).match(new RegExp(`^/${code}/(.*?)/?$`)); return m && !translatedSlugs(code).has(m[1]); });
+const targets = pages.filter(p => !isFallback(p) && only.split('|').some(o => p.includes(o)));
 mkdirSync(out, { recursive: true });
 
 // ---- in-page probes (serialised into the page) ----

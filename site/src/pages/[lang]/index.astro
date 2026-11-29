@@ -1,0 +1,10 @@
+---
+// The landing page in every other language (/es/, /de/, /ml/ …), from src/i18n/landing/<code>.json (decision DS-14).
+import Landing from '../../components/Landing.astro';
+import { LOCALES } from '../../../scripts/locales.mjs';
+
+export const getStaticPaths = () => LOCALES.map(({ code }) => ({ params: { lang: code } }));
+const { lang } = Astro.params;
+---
+
+<Landing code={lang} />

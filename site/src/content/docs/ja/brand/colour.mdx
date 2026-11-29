@@ -1,0 +1,64 @@
+---
+title: カラー
+description: Space Works の7つのブランドカラー、ライトとダークのテーマでのバランスのとり方、そして WCAG のコントラストを満たすテキストと背景のペア。
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## 7つの色。ひとつの明快なシステム。
+
+正確な sRGB 値：3つのコアカラー、3つのアクセント、そして温かみのあるキャンバス。値は
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json) から直接取っています。
+
+<ColorGrid />
+
+## ニュートラルが先、アクセントは後
+
+どのレイアウトも大部分は Warm Cream と Deep Ink です。ティールはアクション、オレンジは唯一のエネルギーの瞬間を担い、
+パステルは小さく使います。
+
+<div class="sw-balance not-content" role="img" aria-label="カラーバランス：大部分がクリーム、次にティール、インク、そして少量のオレンジ、シトロン、スカイ、イエロー">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** は主要なブランドカラーであり、アクションの色です。
+- **Workshop Orange** はエネルギーと強調の色です。注意を促すカウンター、在庫僅少のタグ、レイアウトごとに1つの大胆な瞬間に。
+- **Citron** はセクション全体を塗ることもできます。**Warm Yellow** は Deep Ink の文字と組み合わせる小さなアクセントです。
+
+## 読みやすさを設計に
+
+検証済みのテキストの組み合わせだけを使い、すべての状態に言葉かアイコンを添えます。
+
+<Pairings />
+
+- 通常のテキストには **4.5:1 以上**、大きなテキストには **3:1 以上**が必要です。大きなテキストとは 24 px の標準、または 18.7 px の太字です。
+- **クリームの上にオレンジの文字は避けてください。** 2.47:1 にしかなりません。
+- 比率は WCAG 2.2 の *Contrast (Minimum)* と *Use of Color* に従っています。
+
+## ライトとダークを並べて
+
+ダークは緑みのない、ソリッドブラックのニュートラルな1系統です（ページは `#000000`、レイヤーは `#0B0B0B`、`#141414`、`#1C1C1C`）。
+ティール、Citron、オレンジはアクセントにだけ使います。ライトは Warm Cream に白いカードです。ライブプレビューを切り替えて
+同じ UI を各テーマで見てから、下のすべてのトークンを確認してください。
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+アプリが使うライトとダークの完全なパレットと、算出したすべての比率は、
+[トークンリファレンス](/tokens/reference/)と [UI ブランド仕様](/specs/ui-brand-spec/)にあります。
+
+## 対になるモードとテナントの境界
+
+正確なライトとダークのペア、7色からなる公開テナントブランドファミリー、固定の除外項目については[トークンのアーキテクチャ](/tokens/architecture/)を、検証には[完全なコントラストマトリクス](/tokens/contrast-matrix/)をご覧ください。
+
+このページは英語から翻訳されています。Space Works デザインシステムのその他のドキュメントは[英語](/brand/colour/)です。

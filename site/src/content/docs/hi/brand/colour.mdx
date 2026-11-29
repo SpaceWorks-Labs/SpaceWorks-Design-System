@@ -1,0 +1,64 @@
+---
+title: रंग
+description: "Space Works ब्रैंड के सात रंग, लाइट और डार्क थीम में उन्हें कैसे संतुलित करें, और टेक्स्ट व पृष्ठभूमि की वे जोड़ियाँ जो WCAG कंट्रास्ट पास करती हैं।"
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## सात रंग। एक साफ़ सिस्टम।
+
+सटीक sRGB मान: तीन मुख्य रंग, तीन एक्सेंट और एक गर्म कैनवस। ये सीधे
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json) से आते हैं।
+
+<ColorGrid />
+
+## पहले न्यूट्रल, फिर एक्सेंट
+
+किसी भी लेआउट का ज़्यादातर हिस्सा Warm Cream और Deep Ink होता है। टील कार्रवाइयाँ उठाता है, ऑरेंज ऊर्जा का एक पल है,
+और पेस्टल छोटे रहते हैं।
+
+<div class="sw-balance not-content" role="img" aria-label="रंग संतुलन: ज़्यादातर क्रीम, फिर टील, फिर इंक, और थोड़ी मात्रा में ऑरेंज, सिट्रॉन, स्काई और येलो">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** मुख्य ब्रैंड रंग और कार्रवाई का रंग है।
+- **Workshop Orange** ऊर्जा और ज़ोर है: ध्यान खींचने वाले काउंटर, कम-स्टॉक टैग, हर लेआउट में एक दमदार पल।
+- **Citron** पूरे सेक्शन भर सकता है। **Warm Yellow** Deep Ink टेक्स्ट के साथ एक छोटा एक्सेंट है।
+
+## बनावट से ही पढ़ने लायक
+
+सिर्फ़ जाँची हुई टेक्स्ट जोड़ियाँ इस्तेमाल करें, और हर स्टेटस के साथ एक शब्द या आइकन जोड़ें।
+
+<Pairings />
+
+- सामान्य टेक्स्ट को **≥ 4.5:1** चाहिए; बड़े टेक्स्ट को **≥ 3:1**। बड़ा मतलब 24 px रेगुलर या 18.7 px बोल्ड।
+- **क्रीम पर ऑरेंज टेक्स्ट से बचें।** यह सिर्फ़ 2.47:1 तक पहुँचता है।
+- अनुपात WCAG 2.2 के *Contrast (Minimum)* और *Use of Color* का पालन करते हैं।
+
+## लाइट और डार्क, साथ-साथ
+
+डार्क एक ठोस काला न्यूट्रल परिवार है (`#000000` पेज, `#0B0B0B`, `#141414` और `#1C1C1C` लेयर), बिना किसी हरे रंग की झलक के;
+टील, Citron और ऑरेंज सिर्फ़ एक्सेंट हैं। लाइट में Warm Cream और सफ़ेद कार्ड हैं। हर थीम में एक ही UI देखने के लिए लाइव
+प्रीव्यू बदलें, फिर नीचे हर टोकन पढ़ें।
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+ऐप जो पूरे लाइट और डार्क पैलेट इस्तेमाल करता है, हर अनुपात की गणना के साथ, वे
+[टोकन संदर्भ](/tokens/reference/) और [UI ब्रैंड स्पेसिफ़िकेशन](/specs/ui-brand-spec/) में हैं।
+
+## जोड़ीदार मोड और टेनेंट सीमाएँ
+
+सटीक लाइट/डार्क जोड़ियों, सात सदस्यों वाले सार्वजनिक टेनेंट ब्रैंड परिवार और तय अपवादों के लिए [टोकन आर्किटेक्चर](/tokens/architecture/) देखें, और जाँच के लिए [पूरा कंट्रास्ट मैट्रिक्स](/tokens/contrast-matrix/) देखें।
+
+यह पेज अंग्रेज़ी से अनुवादित है। Space Works डिज़ाइन सिस्टम का बाक़ी डॉक्यूमेंटेशन अंग्रेज़ी में है: [English](/brand/colour/)।

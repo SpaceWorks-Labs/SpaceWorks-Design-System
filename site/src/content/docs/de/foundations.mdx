@@ -1,0 +1,43 @@
+---
+title: Grundlagen
+description: "Die Bausteine jedes Space Works Bildschirms: Farb-Tokens, Designs, Kontrast, Schrift, Formen, Abstände, Ebenen und Icons, und wo jeder davon festgelegt ist."
+tableOfContents: false
+sidebar: { label: Überblick }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Grundlagen sind die Werte, aus denen jeder Bildschirm gebaut ist. Sie liegen in [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)
+als CSS-Variablen und JSON und sind in der Web-App, den Schwester-Apps und den nativen Apps identisch. Nimm ein Token,
+nie einen eingetippten Wert: Nur so funktionieren Hell und Dunkel, Mandantenfarben und reduzierte Bewegung weiter.
+
+## Farbe und Designs
+
+<CardGrid>
+  <LinkCard title="Design-Tokens" description="Jedes Farb-Token in Hell und Dunkel, nebeneinander, generiert aus tokens.json." href="/tokens/reference/" />
+  <LinkCard title="Token-Werte und Kontrast" description="Woher jeder Wert stammt und der berechnete Kontrast jedes Text-Tokens auf jeder Fläche." href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="CSS zum Einfügen" description="Der vollständige Token-Block für index.css, hell und dunkel." href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="Designs" description="Hell, dunkel und System: die Token-Ebene, der Umschalter, das Pre-Paint-Skript und eine Live-Demo." href="/theming/" />
+</CardGrid>
+
+## Schrift, Formen und Icons
+
+<CardGrid>
+  <LinkCard title="Schrift im Produkt" description="Schriften und Rollen, das selbst gehostete CSS, die Schriftskala-Tokens und die Entscheidung zur Monospace-Schrift." href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="Formen, Abstände und Ebenen" description="Radien, Rahmen, Schatten, die Abstandsskala und die Bewegungswerte." href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="Ikonografie" description="Das Icon-Set, die Größen und die Regeln für seinen Einsatz." href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="Bewegung" description="Dauern, Easings und Distanzen sowie jede daraus gebaute Animation." href="/motion/tokens/" />
+</CardGrid>
+
+## Verwandte Seiten
+
+- Die Marke, aus der diese Werte stammen: [Farbe](/de/brand/colour/) und [Typografie](/de/brand/typography/).
+- Warum die dunkle Palette so aussieht, wie sie aussieht: [Lessons learned](/lessons-learned/).
+- Wie Komponenten die Grundlagen nutzen: [Komponenten und Muster](/de/ux/introduction/).
+
+## Portable Tokens und Barrierefreiheit
+
+[Token-Architektur](/tokens/architecture/) · [Rollen und Verwendung suchen](/tokens/reference/#find-a-token-by-purpose) · [Vollständige Verwendungstabelle](/tokens/usage/) · [Kontrastmatrix](/tokens/contrast-matrix/) · [Plattform-Exporte und Prüfsummen](/downloads/) · [Barrierefreiheit](/foundations/accessibility/)
+
+Diese Seite ist aus dem Englischen übersetzt. Die übrige Dokumentation des Space Works Design System ist auf
+[Englisch](/foundations/).

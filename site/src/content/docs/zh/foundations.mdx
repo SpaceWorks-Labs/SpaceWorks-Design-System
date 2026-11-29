@@ -1,0 +1,42 @@
+---
+title: 基础
+description: 每个 Space Works 界面的构建基础：颜色令牌、主题、对比度、字体、形状、间距、层级和图标，以及它们各自的规格所在。
+tableOfContents: false
+sidebar: { label: 概览 }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+基础是每个界面赖以构建的数值。它们以 CSS 变量和 JSON 的形式存放在 [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)
+中，在网页应用、配套应用和原生应用里完全一致。请使用令牌，而不是手写数值：正是这一点让浅色与深色、
+租户颜色和减弱动效得以正常工作。
+
+## 颜色与主题
+
+<CardGrid>
+  <LinkCard title="设计令牌" description="全部浅色与深色颜色令牌并排展示，由 tokens.json 生成。" href="/tokens/reference/" />
+  <LinkCard title="令牌数值与对比度" description="每个数值的来源，以及每个文字令牌在每种表面上计算得出的对比度。" href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="可直接粘贴的 CSS" description="用于 index.css 的完整令牌代码块，含浅色与深色。" href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="主题" description="浅色、深色和跟随系统：令牌层、切换开关、预绘制脚本和实时演示。" href="/theming/" />
+</CardGrid>
+
+## 字体、形状和图标
+
+<CardGrid>
+  <LinkCard title="产品中的字体" description="字体与角色、自托管 CSS、字号阶梯令牌以及等宽字体的决策。" href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="形状、间距和层级" description="圆角、边框、阴影、间距阶梯和动效数值。" href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="图标" description="图标集、尺寸和使用规范。" href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="动效" description="时长、缓动和距离，以及由它们构建的每一个动画。" href="/motion/tokens/" />
+</CardGrid>
+
+## 相关内容
+
+- 这些数值所依据的品牌：[颜色](/zh/brand/colour/) 和 [字体](/zh/brand/typography/)。
+- 深色调色板为何是现在这个样子：[经验总结](/lessons-learned/)。
+- 组件如何使用这些基础：[组件与设计模式](/zh/ux/introduction/)。
+
+## 可移植的令牌与无障碍
+
+[令牌架构](/tokens/architecture/) · [按用途查找角色](/tokens/reference/#find-a-token-by-purpose) · [完整用法表](/tokens/usage/) · [对比度矩阵](/tokens/contrast-matrix/) · [平台导出与校验和](/downloads/) · [无障碍](/foundations/accessibility/)
+
+本页译自英文。Space Works 设计系统的其余文档均为英文，请参阅 [English](/foundations/) 原文。
