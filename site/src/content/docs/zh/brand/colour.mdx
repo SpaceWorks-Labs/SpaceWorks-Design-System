@@ -1,0 +1,64 @@
+---
+title: 颜色
+description: Space Works 的七种品牌色、如何在浅色与深色主题中平衡使用，以及符合 WCAG 对比度要求的文字与背景配对。
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## 七种颜色，一套清晰的体系。
+
+精确的 sRGB 数值：三种核心色、三种强调色和一种温暖的底色。它们直接来自
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json)。
+
+<ColorGrid />
+
+## 中性色为主，强调色为辅
+
+任何版式的大部分都是 Warm Cream 和 Deep Ink。青色承载操作，橙色是唯一的活力瞬间，
+粉彩色只占小面积。
+
+<div class="sw-balance not-content" role="img" aria-label="颜色比例：以奶油色为主，其次是青色，再次是墨色，橙色、柠檬黄、天蓝和黄色只占少量">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** 是主品牌色，也是操作色。
+- **Workshop Orange** 代表活力和强调：提醒计数、低库存标签，每个版式一个醒目的瞬间。
+- **Citron** 可以铺满整个区块。**Warm Yellow** 是小面积强调色，搭配 Deep Ink 文字。
+
+## 天生易读
+
+只使用经过测试的文字配对，并为每种状态配上文字或图标。
+
+<Pairings />
+
+- 普通文字需要 **≥ 4.5:1**；大号文字需要 **≥ 3:1**。大号指 24 px 常规字重或 18.7 px 粗体。
+- **避免在奶油色上使用橙色文字。** 它只能达到 2.47:1。
+- 比值遵循 WCAG 2.2 的 *Contrast (Minimum)* 和 *Use of Color*。
+
+## 浅色与深色并排对照
+
+深色主题是一套纯黑的中性色系（页面 `#000000`，层级 `#0B0B0B`、`#141414` 和 `#1C1C1C`），不带绿色调；
+青色、Citron 和橙色仅作强调色。浅色主题是 Warm Cream 搭配白色卡片。切换实时预览，即可看到
+同一界面在两种主题中的样子，再往下阅读每一个令牌。
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+应用使用的完整浅色与深色调色板及每个计算得出的比值，见
+[令牌参考](/tokens/reference/) 和 [UI 品牌规格](/specs/ui-brand-spec/)。
+
+## 配对模式与租户边界
+
+精确的浅色/深色配对、由七种颜色组成的公开租户品牌色系和固定的排除项，见 [令牌架构](/tokens/architecture/)；验证请参阅 [完整对比度矩阵](/tokens/contrast-matrix/)。
+
+本页译自英文。Space Works 设计系统的其余文档均为英文，请参阅 [English](/brand/colour/) 原文。

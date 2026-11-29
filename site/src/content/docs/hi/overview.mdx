@@ -1,0 +1,115 @@
+---
+title: अवलोकन
+description: "मेकरस्पेस सॉफ़्टवेयर के लिए Space Works डिज़ाइन सिस्टम एक नज़र में: लोगो, रंग, टाइप, आवाज़, डिज़ाइन टोकन, मोशन, UX पैटर्न और एक जैसे नियम।"
+---
+
+import ReleaseInstall from '../../../components/ReleaseInstall.astro';
+import { tag as currentTag } from '../../../components/release';
+
+## मौजूदा रिलीज़: v2.6
+
+[v2.6 में नया क्या है](/whats-new-v2-6/) · [v2.5.1 में नया क्या है](/whats-new-v2-5-1/) · [v2.5 में नया क्या है](/whats-new-v2-5/) · [v2.1 में नया क्या है](/whats-new-v2-1/) · [मौजूदा नियम](/current-rules/) · [नाम वाले कंपोनेंट](/components/) · [प्लैटफ़ॉर्म चुनें](/adoption/) · [डाउनलोड](/downloads/)
+
+> **मौजूदा रिलीज़ (नोट 13 नवंबर 2026 को जोड़ा गया, v2.1.1):** अभी इस्तेमाल में रिलीज़ **{currentTag}** है, जो हर बिल्ड पर
+> `VERSION` से पढ़ी जाती है। ऊपर और नीचे दिया “Design System v2.0” बैज और “v2.0 में नया क्या है” v2 पीढ़ी और उसकी
+> पहली रिलीज़ का नाम है; उसके बाद क्या बदला, यह [v2.6 में नया क्या है](/whats-new-v2-6/), [v2.5 में नया क्या है](/whats-new-v2-5/), [v2.1 में नया क्या है](/whats-new-v2-1/) और
+> [रिलीज़](/releases/) में है।
+
+<ReleaseInstall />
+
+import { CardGrid, LinkCard, LinkButton } from '@astrojs/starlight/components';
+
+## एक खुला निमंत्रण
+
+एक जाना-पहचाना डिब्बा, संभावनाओं से भरे स्पेस के लिए बना। चार फ़्लैप अगले प्रोजेक्ट को बुलाते हैं, साफ़ ढाँचा हर
+हिस्से को उसकी जगह देता है, और बाक़ी काम रंग करते हैं: टील उसे ज़मीन देता है, ऑरेंज उसे गति देता है।
+
+## v2.0 में नया क्या है
+
+<div class="sw-home-split">
+<div>
+
+डिज़ाइन सिस्टम का वर्ज़न 2.0, SpaceWorks 0.12.0 के साथ आया है। मुख्य बदलाव:
+
+- **ठोस काला डार्क मोड।** एक ही न्यूट्रल काला परिवार, और ब्रैंड के चटख रंग दोनों थीम में बिना बदले।
+- **लोगो हिलता है।** होवर और फ़ोकस पर डिब्बा खुलता है, और यही डिब्बा हर जगह लोडर है।
+- **एक मोशन किट।** प्रोडक्ट का हर एनिमेशन दोबारा इस्तेमाल होने वाले टेम्पलेट के रूप में: CSS, React कॉपी, लाइव डेमो और एक README।
+- **ब्रैंड दिशानिर्देश v2।** 50 पेज की किताब, जिसमें लाइट और डार्क, मोशन और प्रोडक्ट शामिल हैं।
+- **प्रोडक्ट नियम।** वे एक जैसे नियम जिनका पालन हर Space Works प्रोडक्ट और रिपॉज़िटरी करती है।
+
+</div>
+<div class="sw-stack">
+  <LinkCard title="v2.0 में नया क्या है" description="ठोस काला डार्क मोड, खुलने वाले डिब्बे का लोगो, हर एनिमेशन और UX बदलाव।" href="/whats-new-v2/" />
+  <LinkCard title="डिज़ाइन निर्णय" description="v2.0 के पीछे का हर निर्णय, हर एक के कारण के साथ।" href="/decisions/" />
+</div>
+</div>
+
+## सिस्टम को जानें
+
+<CardGrid>
+  <LinkCard title="ब्रैंड" description="लोगो, रंग, टाइप, ग्राफ़िक्स, मैस्कॉट Patch और ब्रैंड दिशानिर्देश।" href="/hi/brand/introduction/" />
+  <LinkCard title="बुनियाद" description="डिज़ाइन टोकन, थीमिंग, कंट्रास्ट, टाइप स्केल, आकार, स्पेसिंग और आइकन।" href="/hi/foundations/" />
+  <LinkCard title="मोशन" description="एनिमेशन कैटलॉग, डिब्बा खुलने वाला लोडर और मोशन टोकन, लाइव।" href="/motion/principles/" />
+  <LinkCard title="कंपोनेंट और पैटर्न" description="Space Works UX: पैटर्न, लेआउट, स्टेट, स्टेटस पिल और हर स्क्रीन।" href="/hi/ux/introduction/" />
+  <LinkCard title="सामग्री" description="आवाज़, लहजा और माइक्रोकॉपी।" href="/hi/brand/voice/" />
+  <LinkCard title="नियम" description="प्रोडक्ट और इंजीनियरिंग के वे नियम जिनका पालन हर Space Works प्रोडक्ट करता है।" href="/rules/" />
+</CardGrid>
+
+## सीधे यहाँ जाएँ
+
+<CardGrid>
+  <LinkCard title="लोगो" description="दस मास्टर, खाली जगह, न्यूनतम आकार और कभी न करने वाली छह बातें।" href="/hi/brand/logo/" />
+  <LinkCard title="रंग" description="सात रंग, एक साफ़ सिस्टम, और कंट्रास्ट पास करने वाली टेक्स्ट जोड़ियाँ।" href="/hi/brand/colour/" />
+  <LinkCard title="टाइपोग्राफ़ी" description="Gilroy ExtraBold आगे रहता है, Outfit रोज़ का काम करता है, Unbounded एक दमदार पल लाता है।" href="/hi/brand/typography/" />
+  <LinkCard title="आवाज़" description="एक मददगार मेकर जैसी आवाज़: साफ़, आत्मीय और सटीक।" href="/hi/brand/voice/" />
+  <LinkCard title="डिज़ाइन टोकन" description="लाइट और डार्क का हर रंग टोकन, CSS या JSON के रूप में इम्पोर्ट के लिए तैयार।" href="/tokens/reference/" />
+  <LinkCard title="UI स्पेसिफ़िकेशन" description="ब्रैंड ऐप कैसे बनता है: स्टेट, पिल, टाइप स्केल और स्क्रीन पैटर्न।" href="/specs/ui-brand-spec/" />
+  <LinkCard title="Space Works UX" description="हमारा इंटरैक्शन सिस्टम: 30 पैटर्न, 10 लेआउट और वह गुणवत्ता मानक जिस पर हर स्क्रीन खरी उतरती है।" href="/hi/ux/introduction/" />
+  <LinkCard title="पाइपलाइन और रिलीज़" description="हर रिपॉज़िटरी अपना काम कैसे जाँचती, वर्ज़न करती और शिप करती है।" href="/delivery/" />
+</CardGrid>
+
+## डाउनलोड और लाइव डेमो
+
+<div class="sw-home-split">
+<div>
+
+### ब्रैंड दिशानिर्देश
+
+वर्ज़न 2 मौजूदा है; जहाँ दोनों किताबें अलग हों, वहाँ v2 मान्य है। वर्ज़न 1 संदर्भ के लिए रहता है, और दोनों किताबों
+का हर पेज [ब्रैंड दिशानिर्देश](/brand/guidelines/) पर है।
+
+<div class="sw-actions">
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v2.pdf" icon="download">ब्रैंड दिशानिर्देश v2 (PDF)</LinkButton>
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v1.pdf" variant="secondary">v1 (PDF)</LinkButton>
+</div>
+
+</div>
+<div>
+
+### होस्ट किए गए डेमो
+
+हर एनिमेशन अपने पेज पर, लाइट और डार्क में चलता है:
+[डिब्बा खुलने वाला लोडर](/kit/motion/box-open/demo.html),
+[थीम स्विच](/kit/motion/theme-reveal/demo.html),
+[सर्च फ़ील्ड](/kit/motion/search/demo.html),
+[रूट ट्रांज़िशन](/kit/motion/route-transition/demo.html),
+[ओवरले](/kit/motion/overlays/demo.html),
+[टोस्ट](/kit/motion/toast/demo.html),
+[फ़ीडबैक](/kit/motion/feedback/demo.html) और
+[डिलाइट](/kit/motion/delight/demo.html)।
+पूरी सूची, और हर एक कहाँ इस्तेमाल होता है, [हर एनिमेशन](/motion/kit/) पर है।
+
+</div>
+</div>
+
+## सच का एक ही स्रोत
+
+इस साइट की हर चीज़ सीधे
+[SpaceWorks-Design-System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System) रिपॉज़िटरी से प्रकाशित होती है। इसे किसी भी Space Works
+प्रोजेक्ट में git सबमॉड्यूल के रूप में जोड़ें और हर सतह एक ही किट से बनेगी:
+
+```bash
+git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+```
+
+यह पेज अंग्रेज़ी से अनुवादित है। Space Works डिज़ाइन सिस्टम का बाक़ी डॉक्यूमेंटेशन अंग्रेज़ी में है: [English](/overview/)।

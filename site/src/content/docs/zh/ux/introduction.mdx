@@ -1,0 +1,68 @@
+---
+title: Space Works UX
+description: Space Works UX 交互体系：每个 Space Works 界面都遵循的设计模式、布局和质量标准，从借还台到自助终端显示屏。
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import UxShot from '../../../../components/UxShot.astro';
+
+**Space Works UX** 规定了每个 Space Works 界面如何运作：东西放在哪里、如何在界面之间切换，以及
+操作后会发生什么。品牌决定界面的外观，Space Works UX 决定界面的行为。
+
+<UxShot name="workspace-dashboard" alt="基于 Space Works UX 构建的 Space Works 仪表盘" phone caption="基于 Space Works UX 构建的 Space Works Events：应用外壳、指明下一步的提示框，以及真实的数据。" />
+
+## 要记住的规则
+
+<CardGrid>
+  <Card title="一个清晰的下一步">
+    每个页面标题、吸顶卡片或提示框只有一个实心主要操作。其余都是描边胶囊按钮、
+    文字链接或行内菜单。
+  </Card>
+  <Card title="安静的工作区，温暖的公开门面">
+    工作人员和管理者界面保持安静：奶油色画布、白色面板、细线、无阴影。公开页面
+    拥有一个醒目的瞬间。
+  </Card>
+  <Card title="立即执行，提供撤销">
+    可撤销的操作立即执行，并就地提供撤销。不可撤销的操作放在危险
+    区域中，按钮以“…”结尾，并需要确认。
+  </Card>
+  <Card title="数字就在你目光所及之处">
+    数字显示在统计卡片、标签页名称和行内位置上，需要你处理的队列永远不会被藏起来。
+  </Card>
+  <Card title="空状态指明下一步">
+    “还没有添加零件。添加你的第一件物品吧。”空列表总会告诉你该做什么，当筛选条件隐藏了全部内容时，
+    提示也会不同。
+  </Card>
+  <Card title="人人可用">
+    44 px 点击区域、可见的焦点环、每页一个 `h1`、跳转链接，以及对应真实 URL 的标签页。
+  </Card>
+</CardGrid>
+
+## 涵盖内容
+
+- **30 个设计模式（P1–P30）：** 应用外壳和侧边栏、页面与详情标题、统计卡片、提示框、列表
+  行、标签页、胶囊标签、按钮、活动侧栏、设置行、危险区域、空状态、表单、登录认证、
+  公开页面、自助终端界面，以及撤销和确认行为。
+- **10 种布局（L1–L10）：** 一个封闭的集合。每个界面都是应用外壳加上以下其中一种：`AppShell`、
+  `DashboardLayout`、`ListLayout`、`DetailLayout`、`SettingsLayout`、`FormPageLayout`、`FlowLayout`、
+  `AuthLayout` / `CenteredCardLayout`、`PublicLayout` / `PublicDetailLayout` 和 `KioskLayout`。
+- **界面规格：** 先是核心界面，然后是长尾界面，每个界面都对应一种布局及其设计模式。
+- **质量标准**：每个界面上线前都必须通过。
+
+<CardGrid>
+  <LinkCard title="设计模式实践" description="每个核心设计模式在真实界面中的样子，包括浅色、深色和手机视图。" href="/ux/patterns/" />
+  <LinkCard title="界面图库" description="所有截取的界面，按所用布局分组。" href="/ux/gallery/" />
+  <LinkCard title="Space Works UX 规格" description="设计模式、布局、导航、核心界面和质量标准。" href="/specs/ux-patterns/" />
+  <LinkCard title="长尾界面" description="其余界面，每个都由相同的设计模式和布局组合而成。" href="/specs/ux-long-tail-screens/" />
+  <LinkCard title="UI 品牌规格" description="品牌如何落地为界面：令牌、状态、胶囊标签和字号阶梯。" href="/specs/ui-brand-spec/" />
+</CardGrid>
+
+## 来源
+
+Space Works UX 是我们自己的体系。它受 [Yuyu](https://github.com/twilighty-abhi/yuyu) 启发，我们把它的界面作为参考板
+研究（规格中的 R1–R28），然后为 Space Works 做了改编：更大的表格、引导式
+流程、支付、自助终端和多种角色。视觉识别只来自
+[Space Works 品牌指南](/brand/guidelines/)。参见 [受 Yuyu 启发](/ux/inspiration/) 和
+[致谢与许可证](/about/credits/)。
+
+本页译自英文。Space Works 设计系统的其余文档均为英文，请参阅 [English](/ux/introduction/) 原文。

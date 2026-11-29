@@ -7,6 +7,7 @@ import { syncThemeReveal } from './sync-theme-reveal.mjs';
 import { KIT_FAMILIES, syncMotionKit } from './sync-motion-kit.mjs';
 import { rewriteMovedAnchors, syncSplits } from './sync-split.mjs';
 import { PUBLICATIONS } from './publication-map.mjs';
+import { splitBoxCss } from './split-box-css.mjs';
 import { syncPublications, applyIndexingPolicy, appendPublicationLinks } from './sync-publications.mjs';
 
 export function syncExtra({ root, site, kit, assets }) {
@@ -43,7 +44,10 @@ export function syncExtra({ root, site, kit, assets }) {
   const scopeLight =
     `\n.sw-scope:not(.dark) .sw-box{${lightColours}}\n.sw-scope:not(.dark) .sw-box .w{${lightWall}}\n` +
     `.sw-scope:not(.dark) .sw-box .lt{display:block}\n.sw-scope:not(.dark) .sw-box .dk{display:none}\n`;
-  writeFileSync(join(generated, 'box-open.css'), boxCss.replaceAll('html.dark', '.dark') + scopeLight);
+  // Split so the loop/once/mono keyframes load only on the pages that render them (split-box-css.mjs).
+  const split = splitBoxCss(boxCss.replaceAll('html.dark', '.dark'));
+  writeFileSync(join(generated, 'box-open.css'), split.core + scopeLight);
+  writeFileSync(join(generated, 'box-open-variants.css'), split.variants);
   cpSync(join(box, 'box-open-markup.html'), join(assets, 'box-open-markup.html'));
 
   // Markdown from the repo becomes MDX: braces and bare angle brackets are neutralised, autolinks become links,

@@ -1,0 +1,99 @@
+---
+title: Cómo usar el kit de diseño
+description: Añade el kit de diseño de Space Works a un proyecto como submódulo de git fijado a una versión y usa sus propiedades personalizadas de CSS y tokens JSON.
+---
+
+import ReleaseInstall from '../../../../components/ReleaseInstall.astro';
+import { Steps } from '@astrojs/starlight/components';
+
+El kit está pensado para incorporarse a otros proyectos de Space Works, de modo que cada superficie tome de una sola fuente.
+
+## Fija una versión revisada
+
+<ReleaseInstall />
+
+> **Regla vigente (v2.1.0, 2026-11-13):** Fija la etiqueta de versión descargada o un commit inmutable revisado y anota el SHA del submódulo. La configuración que se mantiene abajo requiere el checkout mostrado arriba antes de importar los tokens. (3-N02) Consulta la [guía vigente sobre versiones](/current-rules/#cr-release-01).
+
+## Añádelo a un proyecto
+
+<Steps>
+
+1. Añade el repositorio como submódulo:
+
+   ```bash
+   git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+   ```
+
+2. Importa los tokens. Las URL de las fuentes en `tokens.css` son relativas a la carpeta `tokens/`, así que las fuentes
+   se cargan sin configuración adicional:
+
+   ```css
+   @import "design/tokens/tokens.css";
+   ```
+
+3. Usa las variables. Los colores son tripletes sRGB separados por espacios, así que envuélvelos en `rgb()`:
+
+   ```css
+   body {
+     background: rgb(var(--color-bg));
+     color: rgb(var(--color-ink));
+     font-family: var(--font-sans);
+   }
+   h1, h2, h3 { font-family: var(--font-display); font-weight: 600; }
+   .button-primary {
+     background: rgb(var(--color-accent));
+     color: rgb(var(--color-on-accent));
+   }
+   ```
+
+4. Para el modo oscuro, añade la clase `dark` a `<html>`. El claro es el predeterminado.
+
+5. Para recibir más adelante las actualizaciones del kit:
+
+   ```bash
+   git submodule update --remote design
+   ```
+
+   > **Regla vigente (v2.1.0, 2026-11-13):** El comando de arriba sigue la rama de desarrollo. Para actualizar en producción, descarga las etiquetas, haz checkout de la versión revisada en el submódulo, lee las notas de migración y confirma ese SHA en un PR de actualización. (3-N03) Consulta la [guía vigente sobre versiones](/current-rules/#cr-release-01).
+
+</Steps>
+
+## Solo colores sólidos
+
+Cada relleno suave se guarda como un color opaco, así que no hay `bg-teal/20` ni texto translúcido. El formato de
+triplete sigue permitiendo `rgb(var(--color-accent) / 0.5)` para decoración, pero nunca para texto, que debe mantener
+su contraste probado.
+
+## Usa el JSON en su lugar
+
+`tokens/tokens.json` contiene los mismos valores en hexadecimal, agrupados en `brand` (los siete colores), `fonts`,
+`light` y `dark`. Úsalo para apps nativas, plugins de Figma o cualquier cosa que no pueda leer CSS:
+
+```json
+{
+  "brand": { "maker-teal": "#006E63", "workshop-orange": "#FF7447" },
+  "light": { "bg": "#FFF4E8", "accent": "#006E63", "on-accent": "#FFF4E8" },
+  "dark": { "bg": "#000000", "accent": "#006E63", "on-accent": "#FFF4E8" }
+}
+```
+
+## Qué hay en el repositorio
+
+| Carpeta | Qué contiene |
+|---|---|
+| `brand/` | El PDF del manual de marca, sus 17 páginas en SVG y PNG, la hoja de logotipos y el registro de estilos de Figma |
+| `logo/` | Diez originales vectoriales con sus PNG a 4× |
+| `mascot/` | [Patch](/brand/mascot/): SVG vectoriales y PNG de la imagen principal, el bucle del estornudo y el ciclo de andar con cada fotograma, GIF de los bucles, los píxeles originales en `original/`, copias comprimidas en `compressed/`, cada pieza para superficies oscuras en `dark/` y las hojas de concepto |
+| `icons/` | El favicon, iconos de app en PNG (16, 32, 180, 192, 512) y la tarjeta social de 1200 × 630 |
+| `fonts/` | Fuentes web Gilroy (Light y ExtraBold gratuitas), Outfit y Unbounded, con sus licencias |
+| `tokens/` | `tokens.css` y `tokens.json` |
+| `docs/` | La especificación de marca de la UI y las especificaciones de patrones de UX |
+| `site/` | Este sitio web |
+
+La lista completa de tokens está en la [referencia de tokens](/tokens/reference/).
+
+## Exportaciones portables y nativas
+
+[Descarga portable.css junto a tokens.css, ambos modos DTCG, el preset de Tailwind, Android XML/Compose y Swift/catálogo de recursos](/downloads/). Los colores heredados son tripletes RGB; las nuevas variables de color portables son colores CSS completos. La [arquitectura](/tokens/architecture/) especifica px/dp/sp/pt, segundos, alias y las responsabilidades de cada plataforma nativa. [Elige un punto de partida por plataforma](/adoption/) para una primera pantalla.
+
+Esta página está traducida del inglés. El resto de la documentación del Space Works Design System está en [inglés](/tokens/using-the-kit/).

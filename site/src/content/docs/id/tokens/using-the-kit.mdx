@@ -1,0 +1,99 @@
+---
+title: Memakai kit Space Works Design System
+description: Tambahkan kit desain Space Works ke proyek sebagai git submodule yang dikunci ke sebuah rilis, lalu pakai CSS custom properties dan design token JSON-nya.
+---
+
+import ReleaseInstall from '../../../../components/ReleaseInstall.astro';
+import { Steps } from '@astrojs/starlight/components';
+
+Kit ini dibuat untuk ditarik ke proyek Space Works lain, sehingga setiap permukaan mengambil dari satu sumber.
+
+## Kunci rilis yang sudah ditinjau
+
+<ReleaseInstall />
+
+> **Aturan yang berlaku (v2.1.0, 2026-11-13):** Kunci tag rilis yang diambil atau commit immutable yang sudah ditinjau, lalu catat SHA submodule-nya. Penyiapan lama di bawah ini memerlukan checkout seperti di atas sebelum mengimpor token. (3-N02) Lihat [panduan rilis yang berlaku](/current-rules/#cr-release-01).
+
+## Tambahkan ke proyek
+
+<Steps>
+
+1. Tambahkan repositori sebagai submodule:
+
+   ```bash
+   git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+   ```
+
+2. Impor tokennya. URL font di `tokens.css` relatif terhadap folder `tokens/`, jadi font termuat
+   tanpa penyiapan tambahan:
+
+   ```css
+   @import "design/tokens/tokens.css";
+   ```
+
+3. Pakai variabelnya. Warna disimpan sebagai triplet sRGB yang dipisahkan spasi, jadi bungkus dengan `rgb()`:
+
+   ```css
+   body {
+     background: rgb(var(--color-bg));
+     color: rgb(var(--color-ink));
+     font-family: var(--font-sans);
+   }
+   h1, h2, h3 { font-family: var(--font-display); font-weight: 600; }
+   .button-primary {
+     background: rgb(var(--color-accent));
+     color: rgb(var(--color-on-accent));
+   }
+   ```
+
+4. Untuk mode gelap, tambahkan class `dark` ke `<html>`. Tema terang adalah bawaannya.
+
+5. Untuk mengambil pembaruan kit di kemudian hari:
+
+   ```bash
+   git submodule update --remote design
+   ```
+
+   > **Aturan yang berlaku (v2.1.0, 2026-11-13):** Perintah di atas mengikuti cabang pengembangan. Untuk pembaruan produksi, ambil tag, checkout rilis yang sudah ditinjau di submodule, baca catatan migrasi, lalu commit SHA tersebut dalam PR pembaruan. (3-N03) Lihat [panduan rilis yang berlaku](/current-rules/#cr-release-01).
+
+</Steps>
+
+## Hanya warna solid
+
+Setiap isian lembut disimpan sebagai warna buram, jadi tidak ada `bg-teal/20` dan tidak ada teks transparan. Format
+triplet tetap memungkinkan `rgb(var(--color-accent) / 0.5)` untuk dekorasi, tetapi tidak pernah untuk teks, yang harus
+mempertahankan kontras yang sudah diuji.
+
+## Pakai JSON sebagai gantinya
+
+`tokens/tokens.json` menyimpan nilai yang sama dalam hex, dikelompokkan sebagai `brand` (tujuh warna), `fonts`, `light`,
+dan `dark`. Pakai untuk aplikasi native, plugin Figma, atau apa pun yang tidak bisa membaca CSS:
+
+```json
+{
+  "brand": { "maker-teal": "#006E63", "workshop-orange": "#FF7447" },
+  "light": { "bg": "#FFF4E8", "accent": "#006E63", "on-accent": "#FFF4E8" },
+  "dark": { "bg": "#000000", "accent": "#006E63", "on-accent": "#FFF4E8" }
+}
+```
+
+## Isi repositori
+
+| Folder | Isinya |
+|---|---|
+| `brand/` | PDF panduan merek, ke-17 halamannya sebagai SVG dan PNG, lembar logo, dan catatan gaya Figma |
+| `logo/` | Sepuluh master vektor dengan PNG 4× yang sesuai |
+| `mascot/` | [Patch](/brand/mascot/): SVG vektor dan PNG untuk sosok utama, loop bersin, siklus berjalan, dan setiap frame-nya, GIF dari loop-loop tersebut, piksel asli di `original/`, salinan terkompresi di `compressed/`, setiap bagian untuk permukaan gelap di `dark/`, dan lembar konsep |
+| `icons/` | Favicon, ikon aplikasi PNG (16, 32, 180, 192, 512), dan kartu sosial 1200 × 630 |
+| `fonts/` | Font web Gilroy (Light dan ExtraBold gratis), Outfit, dan Unbounded, beserta lisensinya |
+| `tokens/` | `tokens.css` dan `tokens.json` |
+| `docs/` | Spesifikasi merek UI dan spesifikasi pola UX |
+| `site/` | Situs web ini |
+
+Daftar token lengkap ada di [referensi token](/tokens/reference/).
+
+## Ekspor portabel dan native
+
+[Unduh portable.css di samping tokens.css, kedua mode DTCG, preset Tailwind, Android XML/Compose, dan Swift/asset catalogue](/downloads/). Warna lama berupa triplet RGB; variabel warna portabel yang baru adalah warna CSS lengkap. [Arsitektur](/tokens/architecture/) menetapkan px/dp/sp/pt, detik, alias, dan tanggung jawab host native. [Pilih starter platform](/adoption/) untuk layar pertama.
+
+Halaman ini diterjemahkan dari bahasa Inggris. Dokumentasi Space Works Design System lainnya tersedia dalam bahasa [Inggris](/tokens/using-the-kit/).

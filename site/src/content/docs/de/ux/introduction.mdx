@@ -1,0 +1,71 @@
+---
+title: Space Works UX
+description: "Space Works UX, das Interaktionssystem: die Muster, Layouts und der Qualitätsmaßstab für jeden Space Works Bildschirm, von der Ausleihtheke bis zum Kiosk."
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import UxShot from '../../../../components/UxShot.astro';
+
+**Space Works UX** legt fest, wie jeder Space Works Bildschirm funktioniert: wo Dinge stehen, wie man zwischen ihnen
+wechselt und was passiert, wenn man handelt. Die Marke bestimmt, wie ein Bildschirm aussieht. Space Works UX bestimmt,
+wie er sich verhält.
+
+<UxShot name="workspace-dashboard" alt="Ein Space Works Dashboard, gebaut auf Space Works UX" phone caption="Space Works Events, gebaut auf Space Works UX: der App-Rahmen, ein Hinweis, der den nächsten Schritt nennt, und echte Zahlen." />
+
+## Die Regeln, die man sich merken sollte
+
+<CardGrid>
+  <Card title="Ein klarer nächster Schritt">
+    Eine gefüllte Hauptaktion pro Seitenkopf, Sticky Card oder Hinweis. Alles andere ist eine Outline-Pill, ein
+    Textlink oder ein Zeilenmenü.
+  </Card>
+  <Card title="Ruhiger Arbeitsbereich, herzliches öffentliches Gesicht">
+    Bildschirme für Team und Leitung bleiben ruhig: Creme-Grund, weiße Panels, Haarlinien, keine Schatten. Öffentliche
+    Seiten bekommen einen kräftigen Akzent.
+  </Card>
+  <Card title="Sofort ausführen, Rückgängig anbieten">
+    Umkehrbare Aktionen passieren sofort und bieten direkt vor Ort Rückgängig an. Unumkehrbare liegen in einer
+    Gefahrenzone, hinter einem Button, der auf „…“ endet, und einer Bestätigung.
+  </Card>
+  <Card title="Zahlen dort, wo man hinschaut">
+    Zahlen stehen auf Statistikkarten, Tab-Beschriftungen und in Zeilenfeldern, damit die Warteschlange, die dich
+    braucht, nie versteckt ist.
+  </Card>
+  <Card title="Leere Zustände nennen den nächsten Schritt">
+    „Noch keine Teile angelegt. Füge dein erstes Teil hinzu.“ Eine leere Liste sagt immer, was zu tun ist, und sagt
+    etwas anderes, wenn ein Filter alles ausblendet.
+  </Card>
+  <Card title="Alle können es nutzen">
+    44-px-Zielflächen, ein sichtbarer Fokusring, ein `h1` pro Seite, ein Skip-Link und Tabs, die echte URLs sind.
+  </Card>
+</CardGrid>
+
+## Was es abdeckt
+
+- **30 Muster (P1–P30):** der App-Rahmen und die Seitenleiste, Seiten- und Detailköpfe, Statistikkarten, Hinweise,
+  Listenzeilen, Tabs, Pills, Buttons, die Aktivitätsleiste, Einstellungszeilen, die Gefahrenzone, leere Zustände,
+  Formulare, Anmeldung, öffentliche Seiten, Kiosk-Bildschirme sowie das Verhalten von Rückgängig und Bestätigung.
+- **10 Layouts (L1–L10):** eine geschlossene Menge. Jeder Bildschirm ist der App-Rahmen plus genau eines von `AppShell`,
+  `DashboardLayout`, `ListLayout`, `DetailLayout`, `SettingsLayout`, `FormPageLayout`, `FlowLayout`,
+  `AuthLayout` / `CenteredCardLayout`, `PublicLayout` / `PublicDetailLayout` und `KioskLayout`.
+- **Bildschirmspezifikationen:** zuerst die Kernbildschirme, dann die übrigen, jeweils einem Layout und seinen Mustern zugeordnet.
+- **Ein Qualitätsmaßstab**, den jeder Bildschirm erfüllen muss, bevor er ausgeliefert wird.
+
+<CardGrid>
+  <LinkCard title="Muster in der Praxis" description="Jedes Kernmuster in einem echten Bildschirm, in heller, dunkler und Smartphone-Ansicht." href="/ux/patterns/" />
+  <LinkCard title="Bildschirmgalerie" description="Jeder erfasste Bildschirm, gruppiert nach dem verwendeten Layout." href="/ux/gallery/" />
+  <LinkCard title="Space Works UX Spezifikation" description="Muster, Layouts, Navigation, Kernbildschirme und der Qualitätsmaßstab." href="/specs/ux-patterns/" />
+  <LinkCard title="Weitere Bildschirme" description="Die übrigen Bildschirme, jeweils aus denselben Mustern und Layouts zusammengesetzt." href="/specs/ux-long-tail-screens/" />
+  <LinkCard title="UI-Markenspezifikation" description="Wie die Marke zur Oberfläche wird: Tokens, Zustände, Pills und die Schriftskala." href="/specs/ui-brand-spec/" />
+</CardGrid>
+
+## Woher es stammt
+
+Space Works UX ist unser eigenes System. Inspiriert wurde es von [Yuyu](https://github.com/twilighty-abhi/yuyu), dessen
+Bildschirme wir als Referenz-Boards studiert haben (R1–R28 in der Spezifikation) und dann für Space Works angepasst
+haben: größere Tabellen, geführte Abläufe, Zahlungen, Kiosks und viele Rollen. Die visuelle Identität stammt
+ausschließlich aus den [Space Works Markenrichtlinien](/brand/guidelines/). Siehe [Inspiriert von Yuyu](/ux/inspiration/)
+und [Danksagungen und Lizenzen](/about/credits/).
+
+Diese Seite ist aus dem Englischen übersetzt. Die übrige Dokumentation des Space Works Design System ist auf
+[Englisch](/ux/introduction/).

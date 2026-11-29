@@ -1,0 +1,115 @@
+---
+title: Visão geral
+description: "O Design System Space Works em resumo: logotipo, cor, tipografia, voz, design tokens, movimento, padrões de UX e as regras de software para makerspace."
+---
+
+import ReleaseInstall from '../../../components/ReleaseInstall.astro';
+import { tag as currentTag } from '../../../components/release';
+
+## Release atual: v2.6
+
+[Novidades da v2.6](/whats-new-v2-6/) · [Novidades da v2.5.1](/whats-new-v2-5-1/) · [Novidades da v2.5](/whats-new-v2-5/) · [Novidades da v2.1](/whats-new-v2-1/) · [Regras atuais](/current-rules/) · [Componentes com nome](/components/) · [Escolha uma plataforma](/adoption/) · [Downloads](/downloads/)
+
+> **Release atual (nota adicionada em 13 de novembro de 2026, v2.1.1):** a release em uso agora é a **{currentTag}**, lida de
+> `VERSION` a cada build. O selo “Design System v2.0” e “Novidades da v2.0” acima e abaixo nomeiam a geração v2
+> e sua primeira release; o que mudou desde então está em [Novidades da v2.6](/whats-new-v2-6/), [Novidades da v2.5](/whats-new-v2-5/), [Novidades da v2.1](/whats-new-v2-1/) e
+> [Releases](/releases/).
+
+<ReleaseInstall />
+
+import { CardGrid, LinkCard, LinkButton } from '@astrojs/starlight/components';
+
+## Um convite aberto
+
+Uma caixa conhecida, feita para um espaço cheio de possibilidades. Quatro abas convidam para o próximo projeto, uma
+estrutura clara dá lugar a cada peça e as cores fazem o resto: o teal dá base, o laranja põe tudo em movimento.
+
+## Novidades da v2.0
+
+<div class="sw-home-split">
+<div>
+
+A versão 2.0 do design system chega junto com o SpaceWorks 0.12.0. As principais mudanças:
+
+- **Um modo escuro em preto sólido.** Uma única família de preto neutro, com as cores vivas da marca iguais nos dois temas.
+- **O logotipo se move.** A caixa abre ao passar o cursor e ao receber foco, e a mesma caixa é o loader em todo lugar.
+- **Um kit de movimento.** Cada animação do produto como modelo reutilizável: CSS, cópias em React, uma demonstração ao vivo e um README.
+- **Manual da marca v2.** Um livro de 50 páginas sobre claro e escuro, movimento e o produto.
+- **Regras de produto.** As regras uniformes que todo produto e repositório Space Works segue.
+
+</div>
+<div class="sw-stack">
+  <LinkCard title="Novidades da v2.0" description="O modo escuro em preto sólido, o logotipo da caixa que abre, cada animação e as mudanças de UX." href="/whats-new-v2/" />
+  <LinkCard title="Decisões de design" description="Cada decisão por trás da v2.0, com o motivo de cada uma." href="/decisions/" />
+</div>
+</div>
+
+## Explore o sistema
+
+<CardGrid>
+  <LinkCard title="Marca" description="Logotipo, cor, tipografia, gráficos, o mascote Patch e o manual da marca." href="/pt/brand/introduction/" />
+  <LinkCard title="Fundamentos" description="Design tokens, temas, contraste, escala tipográfica, forma, espaçamento e ícones." href="/pt/foundations/" />
+  <LinkCard title="Movimento" description="O catálogo de animações, o loader da caixa que abre e os tokens de movimento, ao vivo." href="/motion/principles/" />
+  <LinkCard title="Componentes e padrões" description="Space Works UX: padrões, layouts, estados, pills de status e todas as telas." href="/pt/ux/introduction/" />
+  <LinkCard title="Conteúdo" description="Voz, tom e microtexto." href="/pt/brand/voice/" />
+  <LinkCard title="Regras" description="As regras de produto e engenharia que todo produto Space Works segue." href="/rules/" />
+</CardGrid>
+
+## Vá direto para
+
+<CardGrid>
+  <LinkCard title="Logotipo" description="Dez matrizes, área de proteção, tamanhos mínimos e as seis coisas que nunca se deve fazer." href="/pt/brand/logo/" />
+  <LinkCard title="Cor" description="Sete cores, um sistema claro e os pares de texto que passam no teste de contraste." href="/pt/brand/colour/" />
+  <LinkCard title="Tipografia" description="Gilroy ExtraBold lidera, Outfit faz o trabalho do dia a dia e Unbounded traz um momento de destaque." href="/pt/brand/typography/" />
+  <LinkCard title="Voz" description="Soe como um maker prestativo: claro, caloroso e específico." href="/pt/brand/voice/" />
+  <LinkCard title="Design tokens" description="Todos os tokens de cor claros e escuros, prontos para importar como CSS ou JSON." href="/tokens/reference/" />
+  <LinkCard title="Especificações de UI" description="Como a marca vira o app: estados, pills, escala tipográfica e padrões de tela." href="/specs/ui-brand-spec/" />
+  <LinkCard title="Space Works UX" description="Nosso sistema de interação: 30 padrões, 10 layouts e o padrão de qualidade que toda tela cumpre." href="/pt/ux/introduction/" />
+  <LinkCard title="Pipelines e releases" description="Como cada repositório verifica, versiona e entrega seu trabalho." href="/delivery/" />
+</CardGrid>
+
+## Downloads e demonstrações ao vivo
+
+<div class="sw-home-split">
+<div>
+
+### Manual da marca
+
+A versão 2 é a atual; onde os dois livros divergem, vale a v2. A versão 1 fica como referência, e todas as páginas
+dos dois livros estão em [Manual da marca](/brand/guidelines/).
+
+<div class="sw-actions">
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v2.pdf" icon="download">Manual da marca v2 (PDF)</LinkButton>
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v1.pdf" variant="secondary">v1 (PDF)</LinkButton>
+</div>
+
+</div>
+<div>
+
+### Demonstrações hospedadas
+
+Cada animação roda em sua própria página, no tema claro e no escuro:
+[loader da caixa que abre](/kit/motion/box-open/demo.html),
+[troca de tema](/kit/motion/theme-reveal/demo.html),
+[campo de busca](/kit/motion/search/demo.html),
+[transição de rota](/kit/motion/route-transition/demo.html),
+[sobreposições](/kit/motion/overlays/demo.html),
+[toast](/kit/motion/toast/demo.html),
+[feedback](/kit/motion/feedback/demo.html) e
+[encanto](/kit/motion/delight/demo.html).
+A lista completa, com onde cada uma é usada, está em [Todas as animações](/motion/kit/).
+
+</div>
+</div>
+
+## Uma única fonte da verdade
+
+Tudo neste site é publicado diretamente do repositório
+[SpaceWorks-Design-System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System). Adicione-o a qualquer projeto
+Space Works como submódulo git e todas as superfícies passam a usar o mesmo kit:
+
+```bash
+git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+```
+
+Esta página foi traduzida do inglês. O restante da documentação do Design System Space Works está em [inglês](/overview/).

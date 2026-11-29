@@ -1,0 +1,117 @@
+---
+title: "Vue d’ensemble du design system"
+description: "Le Space Works Design System en un coup d’œil : logo, couleur, typo, voix, tokens, animation, patterns UX et les règles communes du logiciel makerspace."
+---
+
+import ReleaseInstall from '../../../components/ReleaseInstall.astro';
+import { tag as currentTag } from '../../../components/release';
+
+## Version actuelle : v2.6
+
+[Nouveautés de la v2.6](/whats-new-v2-6/) · [Nouveautés de la v2.5.1](/whats-new-v2-5-1/) · [Nouveautés de la v2.5](/whats-new-v2-5/) · [Nouveautés de la v2.1](/whats-new-v2-1/) · [Règles en vigueur](/current-rules/) · [Composants nommés](/components/) · [Choisir une plateforme](/adoption/) · [Téléchargements](/downloads/)
+
+> **Version actuelle (note ajoutée le 13 novembre 2026, v2.1.1) :** la version utilisée aujourd’hui est **{currentTag}**,
+> lue dans `VERSION` à chaque build. Le badge « Design System v2.0 » et « Nouveautés de la v2.0 » ci-dessus et
+> ci-dessous désignent la génération v2 et sa première version ; ce qui a changé depuis se trouve dans
+> [Nouveautés de la v2.6](/whats-new-v2-6/), [Nouveautés de la v2.5](/whats-new-v2-5/), [Nouveautés de la v2.1](/whats-new-v2-1/) et
+> [Versions](/releases/).
+
+<ReleaseInstall />
+
+import { CardGrid, LinkCard, LinkButton } from '@astrojs/starlight/components';
+
+## Une invitation ouverte
+
+Une boîte familière, conçue pour un lieu plein de possibilités. Quatre rabats invitent au prochain projet, une
+structure claire donne une place à chaque pièce, et les couleurs font le reste : le teal ancre, l’orange met en
+mouvement.
+
+## Nouveautés de la v2.0
+
+<div class="sw-home-split">
+<div>
+
+La version 2.0 du design system sort en même temps que SpaceWorks 0.12.0. Les principaux changements :
+
+- **Un mode sombre en noir pur.** Une seule famille de noirs neutres, avec les couleurs vives de la marque inchangées dans les deux thèmes.
+- **Le logo bouge.** La boîte s’ouvre au survol et au focus, et cette même boîte sert de loader partout.
+- **Un kit d’animation.** Chaque animation du produit sous forme de modèle réutilisable : CSS, copies React, une démo en direct et un README.
+- **Charte de marque v2.** Un livre de 50 pages couvrant le clair et le sombre, l’animation et le produit.
+- **Règles produit.** Les règles communes que suivent chaque produit et chaque dépôt Space Works.
+
+</div>
+<div class="sw-stack">
+  <LinkCard title="Nouveautés de la v2.0" description="Le mode sombre en noir pur, le logo-boîte qui s’ouvre, chaque animation et les changements UX." href="/whats-new-v2/" />
+  <LinkCard title="Décisions de design" description="Chaque décision derrière la v2.0, avec sa raison." href="/decisions/" />
+</div>
+</div>
+
+## Explorer le système
+
+<CardGrid>
+  <LinkCard title="Marque" description="Logo, couleur, typographie, graphismes, Patch la mascotte et la charte de marque." href="/fr/brand/introduction/" />
+  <LinkCard title="Fondations" description="Tokens de design, thèmes, contraste, échelle typographique, formes, espacement et icônes." href="/fr/foundations/" />
+  <LinkCard title="Animation" description="Le catalogue d’animations, le loader de la boîte qui s’ouvre et les tokens d’animation, en direct." href="/motion/principles/" />
+  <LinkCard title="Composants et patterns" description="Space Works UX : patterns, mises en page, états, pastilles de statut et chaque écran." href="/fr/ux/introduction/" />
+  <LinkCard title="Contenu" description="Voix, ton et microcopie." href="/fr/brand/voice/" />
+  <LinkCard title="Règles" description="Les règles produit et d’ingénierie que suit chaque produit Space Works." href="/rules/" />
+</CardGrid>
+
+## Accès direct
+
+<CardGrid>
+  <LinkCard title="Logo" description="Dix masters, zone de protection, tailles minimales et les six choses à ne jamais faire." href="/fr/brand/logo/" />
+  <LinkCard title="Couleur" description="Sept couleurs, un système clair, et les paires de texte qui passent le contraste." href="/fr/brand/colour/" />
+  <LinkCard title="Typographie" description="Gilroy ExtraBold mène, Outfit fait le travail de tous les jours, Unbounded apporte un seul temps fort." href="/fr/brand/typography/" />
+  <LinkCard title="Voix" description="Parler comme un maker serviable : clair, chaleureux et précis." href="/fr/brand/voice/" />
+  <LinkCard title="Tokens de design" description="Chaque token de couleur clair et sombre, prêt à importer en CSS ou en JSON." href="/tokens/reference/" />
+  <LinkCard title="Spécifications UI" description="Comment la marque devient l’application : états, pastilles, échelle typographique et patterns d’écran." href="/specs/ui-brand-spec/" />
+  <LinkCard title="Space Works UX" description="Notre système d’interaction : 30 patterns, 10 mises en page et le niveau d’exigence que chaque écran respecte." href="/fr/ux/introduction/" />
+  <LinkCard title="Pipelines et versions" description="Comment chaque dépôt vérifie, versionne et livre son travail." href="/delivery/" />
+</CardGrid>
+
+## Téléchargements et démos en direct
+
+<div class="sw-home-split">
+<div>
+
+### Charte de marque
+
+La version 2 est la version en vigueur ; là où les deux livres diffèrent, la v2 l’emporte. La version 1 reste
+disponible pour référence, et chaque page des deux livres se trouve dans [Charte de marque](/brand/guidelines/).
+
+<div class="sw-actions">
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v2.pdf" icon="download">Charte de marque v2 (PDF)</LinkButton>
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v1.pdf" variant="secondary">v1 (PDF)</LinkButton>
+</div>
+
+</div>
+<div>
+
+### Démos hébergées
+
+Chaque animation tourne sur sa propre page, en clair et en sombre :
+[loader de la boîte qui s’ouvre](/kit/motion/box-open/demo.html),
+[changement de thème](/kit/motion/theme-reveal/demo.html),
+[champ de recherche](/kit/motion/search/demo.html),
+[transition de page](/kit/motion/route-transition/demo.html),
+[surcouches](/kit/motion/overlays/demo.html),
+[toast](/kit/motion/toast/demo.html),
+[retour visuel](/kit/motion/feedback/demo.html) et
+[petits plaisirs](/kit/motion/delight/demo.html).
+La liste complète, avec l’endroit où chacune est utilisée, se trouve dans [Toutes les animations](/motion/kit/).
+
+</div>
+</div>
+
+## Une seule source de vérité
+
+Tout ce qui figure sur ce site est publié directement depuis le dépôt
+[SpaceWorks-Design-System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System). Ajoutez-le à n’importe quel
+projet Space Works comme sous-module git, et chaque surface puise dans le même kit :
+
+```bash
+git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+```
+
+Cette page est traduite de l’anglais. Le reste de la documentation du Space Works Design System est en [anglais](/overview/).

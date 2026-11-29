@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Space Works Design System: token, componenti e brand",
+    "description": "Il design system open source del software Space Works per makerspace e hackerspace: design token, 19 componenti, brand, motion e regole UX.",
+    "og_alt": "Il logo a scatola aperta di Space Works su fondo crema caldo"
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "menu": "Menu",
+    "home": "Space Works Design System, home",
+    "theme": "Tema scuro",
+    "nav": ["Fondamenti", "Componenti", "Brand", "Regole", "Download"],
+    "lang": "Lingua",
+    "docs_note": "Il resto della documentazione è in inglese."
+  },
+  "hero": {
+    "badge": "Design System v{short}",
+    "title": "Nato dalla scatola.",
+    "lede": "Il design system di Space Works: i token, i componenti, il brand e le regole che danno a ogni prodotto Space Works lo stesso aspetto, lo stesso movimento e la stessa voce, come una sola famiglia. È pensato per i designer e gli sviluppatori che li costruiscono.",
+    "cta_primary": "Inizia dai fondamenti",
+    "cta_secondary": "Usalo in un prodotto",
+    "whats_new": "Novità della v{short}",
+    "facts": ["Open source con licenza AGPL-3.0", "Token in chiaro e in scuro", "Curato da SpaceWorks Labs"]
+  },
+  "preview": {
+    "label": "Un esempio dei token in uso",
+    "title": "I token, nel tema che stai guardando",
+    "body": "Testo, superfici, linee e stati attingono tutti allo stesso insieme di token, quindi questo pannello cambia con il selettore del tema qui sopra.",
+    "pills": ["Contrasto superato", "Serve una coppia", "Documentato"],
+    "button": "Azione principale"
+  },
+  "what": {
+    "title": "Un solo sistema per l’aspetto, il movimento e la voce di Space Works.",
+    "lede": "I designer trovano il brand, le coppie di colori e i pattern. Gli sviluppatori trovano token da importare, componenti da seguire e regole su cui fare test. Chi scrive trova la voce.",
+    "promises": [
+      { "title": "Un’unica fonte di token", "body": "Colore, caratteri, spaziature, forme e motion vivono nei token, come variabili CSS e JSON. Un prodotto li importa e non scrive mai un valore a mano." },
+      { "title": "Chiaro e scuro alla pari", "body": "Warm Cream e il nero pieno sono due temi completi con coppie di testo verificate, non un tema chiaro con uno scuro aggiunto all’ultimo." },
+      { "title": "Regole, non opinioni", "body": "Le stesse regole comuni valgono per ogni prodotto e repository Space Works: accessibilità, release, analytics, lingua e test." }
+    ]
+  },
+  "who": {
+    "title": "Fatto per makerspace, hackerspace e fab lab.",
+    "lede": "Space Works è un software gratuito e open source per laboratori condivisi, e questo design system è la base di ogni schermata Space Works. Contiene già i pattern su cui questi spazi si reggono: check-out con QR, stato delle macchine, kiosk e console dello staff.",
+    "items": ["Makerspace", "Hackerspace", "Fab lab", "Biblioteche degli attrezzi", "Laboratori di scuole e università", "Startup hardware", "Laboratori personali"],
+    "cta": "Scopri il software Space Works"
+  },
+  "themes": {
+    "title": "In entrambi i temi.",
+    "lede": "Questo sito è costruito con gli stessi token che documenta. Eccolo nel tema chiaro Warm Cream e nel tema scuro in nero pieno, fianco a fianco, su desktop e su telefono.",
+    "light": "Chiaro",
+    "dark": "Scuro",
+    "desktop": "desktop",
+    "phone": "telefono",
+    "pages": { "components": "Componenti", "colour": "Colore", "tokens": "Riferimento dei token" },
+    "alt": "Pagina {page} del sito del design system, {size}, tema {theme}",
+    "caption": "{page}, {size}"
+  },
+  "foundations": {
+    "title": "Fondamenti.",
+    "lede": "Token di colore, tipografia, spaziature, motion e temi: i valori con cui è costruita ogni schermata.",
+    "cards": [
+      { "title": "Token di colore", "body": "Sette colori del brand e ogni token semantico, abbinati per chiaro e scuro con il contrasto calcolato." },
+      { "title": "Tipografia", "body": "Gilroy ExtraBold guida, Outfit fa il lavoro di tutti i giorni, Unbounded regala un momento audace." },
+      { "title": "Spaziature, forme e icone", "body": "I passi di spaziatura, i raggi, l’elevazione e le regole sulle icone che tengono ogni schermata su un’unica griglia." },
+      { "title": "Motion", "body": "Durate, curve, il loader a scatola e un catalogo di animazioni riutilizzabili, dal vivo." },
+      { "title": "Temi chiaro e scuro", "body": "Il livello dei token, lo script di pre-paint e il selettore con rivelazione circolare, con una demo dal vivo." }
+    ]
+  },
+  "components": {
+    "title": "Componenti e pattern.",
+    "lede": "Parti con un nome e i pattern che le combinano, ciascuno con stati, note di accessibilità ed esempi.",
+    "cards": [
+      { "title": "19 componenti con nome", "body": "Dai pulsanti ai toast: ciascuno con stati, note di accessibilità ed esempi eseguibili." },
+      { "title": "30 pattern e 10 layout", "body": "Space Works UX: shell, moduli, tabelle, autenticazione e kiosk, con il livello di qualità che ogni schermata rispetta." },
+      { "title": "Stati, pill e microcopy", "body": "Stati di interazione, pill di stato e la voce in linguaggio semplice che li accompagna." }
+    ]
+  },
+  "brand": {
+    "title": "Brand e logo.",
+    "lede": "La scatola aperta è il marchio e il loader. Area di rispetto, dimensioni minime e le sei cose da non fare mai sono messe per iscritto, con master chiari, in negativo e a un colore.",
+    "logo": "Uso del logo",
+    "guidelines": "Linee guida del brand"
+  },
+  "tinkerspace": {
+    "title": "Nato a TinkerSpace.",
+    "lede": "TinkerSpace, l’hackerspace gratuito aperto 24/7 gestito da TinkerHub a Kochi, in Kerala, usa Space Works per inventario, prestito attrezzi e gestione delle macchine. Space Works è stato costruito e messo in funzione lì per la prima volta, e ogni schermata che vedono i suoi soci viene da questo design system.",
+    "cta": "Scopri TinkerSpace",
+    "cta2": "Space Works a TinkerSpace"
+  },
+  "rules": {
+    "title": "Le stesse regole per ogni prodotto.",
+    "lede": "Regole comuni, scritte una volta sola. Valgono per ogni prodotto e repository Space Works, senza versioni private.",
+    "items": [
+      { "title": "Le release seguono le versioni", "body": "Ogni release ha una versione semantica e una voce nel changelog. Le persone fissano, segnalano e tornano indietro in base al numero." },
+      { "title": "Le app mobili non hanno landing page", "body": "Un’app nativa si apre sull’accesso o sulla home del socio. Le landing page appartengono al web." },
+      { "title": "Gli analytics sono su consenso", "body": "Una sola regola per ogni prodotto, web e nativo: disattivati finché un operatore non imposta un token, caricati solo dopo il consenso, mai dati personali." },
+      { "title": "L’accessibilità è il minimo", "body": "Contrasto, focus, tastiera, movimento ridotto e linguaggio semplice sono obbligatori in entrambi i temi, non rifiniture." }
+    ],
+    "cta": "Leggi tutte le regole"
+  },
+  "use": {
+    "title": "Usalo in un prodotto.",
+    "lede": "Aggiungi il kit come submodule git fissato a un tag di release, importa i token e prendi da lì colori, caratteri e motion.",
+    "caption": "Aggiungi il kit e importa i token",
+    "guide": "Leggi la guida",
+    "platform": "Scegli una piattaforma",
+    "download": "Scarica la v{version} (zip)"
+  },
+  "downloads": {
+    "title": "Download.",
+    "lede": "Linee guida del brand, loghi, font e token, con le stesse versioni del kit.",
+    "cards": [
+      { "title": "Linee guida del brand v2", "body": "Il PDF di 50 pagine: logo, colore, caratteri, motion, chiaro e scuro." },
+      { "title": "Loghi", "body": "Dieci master in SVG e PNG, chiari, in negativo e a un colore." },
+      { "title": "Font", "body": "I pesi gratuiti di Gilroy, Outfit e Unbounded, con le rispettive licenze." },
+      { "title": "Token", "body": "CSS, JSON, preset Tailwind ed esportazioni native con checksum." }
+    ]
+  },
+  "releases": {
+    "title": "Release e versioni.",
+    "lede": "La release attuale è la v{version}. Ogni release ha le sue note, e le modifiche incompatibili fanno salire la versione principale.",
+    "notes": "Novità della v{short}",
+    "versioning": "Release e versionamento",
+    "current": "Regole in vigore"
+  },
+  "faq": {
+    "title": "Domande e risposte.",
+    "items": [
+      { "q": "Che cos’è il Space Works Design System?", "a": "Il Space Works Design System è l’insieme open source di design token, componenti, brand, motion e regole UX con cui è costruito ogni prodotto Space Works sul web, su Android e su iOS, con temi chiaro e scuro di pari livello." },
+      { "q": "Che cos’è Space Works?", "a": "Space Works è un gestionale gratuito, open source e self-hosted per makerspace, hackerspace, fab lab e biblioteche degli attrezzi: inventario e prestito attrezzi con QR, macchine e stampa 3D, eventi, prenotazioni e iscrizioni in un’unica installazione. Si trova su spaceworkslabs.tech." },
+      { "q": "Chi usa Space Works?", "a": "TinkerSpace, l’hackerspace gratuito aperto 24/7 gestito dall’organizzazione non profit TinkerHub a Kochi, in Kerala, usa Space Works per inventario, prestito attrezzi e gestione delle macchine, presso TinkerHub Kochi e TinkerHub Calicut, per oltre 1.000 soci." },
+      { "q": "Il design system è gratuito?", "a": "Sì. Il Space Works Design System è open source con licenza AGPL-3.0-or-later. Token, componenti, font, loghi e file di motion si scaricano gratuitamente da GitHub e da questo sito." },
+      { "q": "In cosa si differenzia da Material Design o Carbon?", "a": "Material Design e Carbon sono sistemi generici per grandi ecosistemi. Il Space Works Design System è fatto per il software di makerspace, hackerspace e fab lab, con pattern per check-out con QR, stato delle macchine, kiosk e console dello staff, ed esportazioni dei token per web, Android e iOS." }
+    ],
+    "more": "Confronta i design system"
+  },
+  "footer": {
+    "note": "Space Works Design System v{version}. Open source con licenza GNU AGPL v3 o successiva. Curato da SpaceWorks Labs.",
+    "software": "Software Space Works",
+    "makerspace": "Gestionale per makerspace",
+    "tinkerspace": "TinkerSpace",
+    "compare": "A confronto",
+    "credits": "Crediti e licenze"
+  }
+}

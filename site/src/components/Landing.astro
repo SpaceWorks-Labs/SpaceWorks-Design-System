@@ -1,0 +1,471 @@
+---
+// The design system's landing page, in every language: src/pages/index.astro (English, at the root) and
+// src/pages/[lang]/index.astro (/es/, /de/ …) both render this component. Its LOOK follows the Space Works product
+// landing page (the hero, the section rhythm, the quiet symbol pattern, the Deep Ink island, the reveal on scroll, the
+// box-open logo on hover); its CONTENT is the design system, plus who it is for and where it runs (TinkerSpace), with
+// everything about the software linked to spaceworkslabs.tech. Every string comes from src/i18n/landing/<code>.json
+// (identical shape in every language, scripts/check-i18n.mjs); every colour is a token.
+import '../styles/fonts.css';
+import '../styles/generated/tokens.css';
+import '../styles/generated/box-open.css';
+import '../styles/generated/box-open-variants.css';
+import '../styles/generated/theme-reveal.css';
+import '../styles/landing.css';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import BoxMark from './BoxMark.astro';
+import Wordmark from './Wordmark.astro';
+import ThemeSelect from './ThemeSelect.astro';
+import PauseOffscreen from './PauseOffscreen.astro';
+import { kitUrl } from './kit-url';
+import { archiveUrl } from './release';
+import { siteName, structuredData, faqLd, keywords, ids } from '../../scripts/seo.mjs';
+import { cloudflareWebAnalyticsToken } from '../../scripts/analytics.mjs';
+import { ALL, byCode, versionsOf, productUrl } from '../../scripts/locales.mjs';
+
+interface Props { code?: string }
+const { code = '' } = Astro.props;
+const locale = byCode(code);
+const t = JSON.parse(readFileSync(join(process.cwd(), 'src/i18n/landing', `${code || 'en'}.json`), 'utf8'));
+const root = import.meta.env.BASE_URL.replace(/\/$/, '');
+const u = (path: string) => `${root}${path}`;
+// A docs link in this page's language when that page is translated, otherwise the English page.
+const d = (path: string) => {
+  const [slug, hash = ''] = path.split('#');
+  const local = versionsOf(slug).find((v) => v.locale.code === code);
+  return u(local ? local.path : slug) + (hash && !(local && code) ? `#${hash}` : '');
+};
+const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim();
+const [major, minor] = version.split('.');
+const short = `${major}.${minor}`;
+const fill = (s: string, vars: Record<string, string> = {}) => s.replace(/\{(\w+)\}/g, (m, k) => ({ short, version, ...vars })[k] ?? m);
+const notes = u(`/whats-new-v${major}-${minor}/`);
+const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
+const home = new URL(u('/'), Astro.site).href;
+const url = new URL(u(code ? `/${code}/` : '/'), Astro.site).href;
+const product = productUrl('', code);
+const ogImage = new URL(kitUrl('icons/og-1200x630.png'), Astro.site).href;
+const alternates = versionsOf('').map((v) => ({ hreflang: v.locale.hreflang, lang: v.locale.lang, code: v.locale.code, label: v.locale.label, path: u(v.path), href: new URL(u(v.path), Astro.site).href }));
+const pageLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${url}#webpage`,
+  url,
+  name: t.meta.title,
+  description: t.meta.description,
+  inLanguage: locale.hreflang,
+  isPartOf: { '@id': `${home}#website` },
+  about: [{ '@id': `${home}#design-system` }, { '@id': ids.product }],
+  mentions: { '@id': ids.tinkerspace },
+  keywords: keywords.join(', '),
+  publisher: { '@id': ids.organization },
+});
+
+const nav = t.ui.nav.map((label: string, i: number) => [label, d(['/foundations/', '/components/', '/brand/introduction/', '/rules/', '/downloads/'][i])]);
+const icons = ['M4 7h16M4 12h16M4 17h10', 'M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z', 'M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z'];
+const promises = t.what.promises.map((p: any, i: number) => ({ ...p, icon: icons[i] }));
+const foundations = t.foundations.cards.map((c: any, i: number) => ({ ...c, href: d(['/tokens/reference/', '/brand/typography/', '/specs/ui-brand-spec/', '/motion/principles/', '/theming/'][i]), swatch: i === 0 }));
+const parts = t.components.cards.map((c: any, i: number) => ({ ...c, href: d(['/components/', '/ux/introduction/', '/brand/voice/'][i]) }));
+const rules = t.rules.items.map((r: any, i: number) => ({ ...r, href: d(['/rules/testing-and-release/', '/rules/testing-and-release/', '/rules/audit-and-analytics/', '/foundations/accessibility/'][i]) }));
+const downloads = t.downloads.cards.map((c: any, i: number) => ({ ...c, href: [kitUrl('brand/space-works-brand-guidelines-v2.pdf'), d('/brand/logo/'), kitUrl('fonts/README.md'), d('/downloads/')][i] }));
+
+// Captures of this site from screenshots/site/ (scripts/capture-site-screenshots.mjs), always as a light/dark pair.
+const shot = (name: string, size: string, theme: string) => kitUrl(`screenshots/site/${name}-${size}-${theme}.webp`);
+const pair = (name: string) => (['light', 'dark'] as const).map((theme) => ({ name, label: t.themes.pages[name], theme }));
+const shotsDesktop = pair('components');
+const shotsPhone = [...pair('colour'), ...pair('tokens')];
+const alt = (s: { label: string; theme: string }, size: string) => fill(t.themes.alt, { page: s.label, size: t.themes[size], theme: t.themes[s.theme] });
+const caption = (s: { label: string }, size: string) => fill(t.themes.caption, { page: s.label, size: t.themes[size] });
+
+const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-orange', '--brand-citron', '--brand-sky-blue', '--brand-warm-yellow', '--brand-warm-cream'];
+---
+
+<!doctype html>
+<html lang={locale.lang} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.meta.title}</title>
+    <meta name="description" content={t.meta.description} />
+    <link rel="canonical" href={url} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    <link rel="alternate" hreflang="x-default" href={home} />
+    <link rel="alternate" type="text/markdown" title="This page as Markdown" href={`${url}index.md`} />
+    <link rel="alternate" type="text/plain" title="Space Works Design System for AI answer engines" href={u('/llms.txt')} />
+    <link rel="sitemap" href={u('/sitemap.xml')} />
+    <link rel="icon" href={`${root}/favicon.ico`} sizes="16x16 32x32 192x192" />
+    <link rel="icon" href={kitUrl('icons/favicon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={kitUrl('icons/icon-192.png')} sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href={kitUrl('icons/icon-180.png')} />
+    <link rel="manifest" href={u('/site.webmanifest')} />
+    <link rel="preload" href={kitUrl('fonts/Outfit-Variable.woff2')} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={kitUrl('fonts/Gilroy-ExtraBold.woff2')} as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#FFF4E8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    {cloudflareWebAnalyticsToken && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: cloudflareWebAnalyticsToken })}></script>}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={t.meta.title} />
+    <meta property="og:description" content={t.meta.description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content={locale.og} />
+    {alternates.filter((a) => a.code !== code).map((a) => <meta property="og:locale:alternate" content={byCode(a.code).og} />)}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.meta.og_alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={t.meta.title} />
+    <meta name="twitter:description" content={t.meta.description} />
+    <meta name="twitter:image" content={ogImage} />
+    <script type="application/ld+json" is:inline set:html={structuredData(home)} />
+    <script type="application/ld+json" is:inline set:html={pageLd} />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd(url, t.faq.items, locale.hreflang))} />
+    {/* Light is the default; dark only after a reader chooses it, remembered under the docs' own key. */}
+    <script is:inline>
+      (() => {
+        let stored = null;
+        try { stored = localStorage.getItem('starlight-theme'); } catch {}
+        const root = document.documentElement;
+        root.dataset.theme = stored === 'dark' ? 'dark' : 'light';
+        const mirror = () => root.classList.toggle('dark', root.dataset.theme === 'dark');
+        mirror();
+        new MutationObserver(mirror).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+      })();
+    </script>
+    {/* Box-open splash: the first landing visit of a browser session opens the box (the kit's 1600 ms cold-start
+        opening), then fades to the page. Set before first paint; skipped without JavaScript, under reduced motion and on
+        repeat visits. The fade is pure CSS, so the overlay clears even if nothing else runs. */}
+    <script is:inline>
+      (() => {
+        try {
+          if (matchMedia('(prefers-reduced-motion: reduce)').matches || sessionStorage.getItem('sw-splash')) return;
+          sessionStorage.setItem('sw-splash', '1');
+        } catch { return; }
+        const root = document.documentElement;
+        root.classList.add('sw-splash');
+        setTimeout(() => { root.classList.remove('sw-splash'); document.querySelector('.sw-land-splash')?.remove(); }, 2200);
+      })();
+    </script>
+    <script is:inline src={kitUrl('motion/theme-reveal/theme-reveal.js')}></script>
+    <PauseOffscreen />
+  </head>
+  <body class="sw-land">
+    <div class="sw-land-splash" aria-hidden="true"><BoxMark height={96} variant="open" /></div>
+    <a href="#land-main" class="sw-land-skip">{t.ui.skip}</a>
+    <header class="sw-land-header">
+      <div class="sw-land-bar">
+        <a href={u(code ? `/${code}/` : '/')} class="sw-land-logo" aria-label={t.ui.home}>
+          <BoxMark height={30} variant="once" />
+          <Wordmark />
+        </a>
+        <nav aria-label="Main" class="sw-land-nav">
+          {nav.map(([label, href]) => <a href={href} class="sw-land-nav-link">{label}</a>)}
+          <a href={repo} class="sw-land-nav-link" rel="noreferrer noopener">GitHub</a>
+        </nav>
+        <div class="sw-land-tools">
+          <ThemeSelect label={t.ui.theme} />
+          <details class="sw-land-menu">
+            <summary aria-label={t.ui.menu}><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg></summary>
+            <div class="sw-land-menu-panel">
+              {nav.map(([label, href]) => <a href={href} class="sw-land-nav-link">{label}</a>)}
+              <a href={repo} class="sw-land-nav-link" rel="noreferrer noopener">GitHub</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    <main id="land-main" tabindex="-1">
+      <section aria-labelledby="land-title" class="sw-land-hero">
+        <div class="sw-land-pattern" aria-hidden="true"></div>
+        <div class="sw-land-wrap sw-land-hero-copy">
+          <BoxMark height={96} variant="loop" />
+          <p class="sw-land-badge">{fill(t.hero.badge)}</p>
+          <h1 id="land-title" class="sw-land-title">{t.hero.title}</h1>
+          <p class="sw-land-hero-lede">{t.hero.lede}</p>
+          <div class="sw-land-actions">
+            <a href={d('/foundations/')} class="sw-land-cta-primary">{t.hero.cta_primary}<span aria-hidden="true">→</span></a>
+            <a href={d('/tokens/using-the-kit/')} class="sw-land-cta-outline">{t.hero.cta_secondary}</a>
+            <a href={notes} class="sw-land-more">{fill(t.hero.whats_new)} <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="sw-land-facts"><a href={repo} class="sw-land-source" rel="noreferrer noopener">{t.hero.facts[0]}</a><span aria-hidden="true">·</span><span>{t.hero.facts[1]}</span><span aria-hidden="true">·</span><span>{t.hero.facts[2]}</span></p>
+        </div>
+        <div class="sw-land-wrap">
+          <figure class="sw-land-preview" aria-label={t.preview.label}>
+            <div class="sw-land-swatches">
+              {swatches.map((token) => <span class="sw-land-swatch" style={`background:var(${token})`} title={token}></span>)}
+            </div>
+            <div class="sw-land-sample">
+              <p class="sw-land-sample-title">{t.preview.title}</p>
+              <p class="sw-land-sample-body">{t.preview.body}</p>
+              <div class="sw-land-sample-row">
+                <span class="sw-land-pill sw-land-pill-ok">{t.preview.pills[0]}</span>
+                <span class="sw-land-pill sw-land-pill-warn">{t.preview.pills[1]}</span>
+                <span class="sw-land-pill sw-land-pill-info">{t.preview.pills[2]}</span>
+                <span class="sw-land-sample-btn">{t.preview.button}</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <div data-reveal>
+        <section id="what" aria-labelledby="what-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="what-title" class="sw-land-h2">{t.what.title}</h2>
+              <p class="sw-land-lede">{t.what.lede}</p>
+            </div>
+            <ul class="sw-land-promises">
+              {promises.map((p) => (
+                <li>
+                  <span class="sw-land-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d={p.icon} /></svg></span>
+                  <h3>{p.title}</h3>
+                  <p>{p.body}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="who" aria-labelledby="who-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="who-title" class="sw-land-h2">{t.who.title}</h2>
+              <p class="sw-land-lede">{t.who.lede}</p>
+            </div>
+            <ul class="sw-land-tags">
+              {t.who.items.map((item: string) => <li class="sw-land-tag">{item}</li>)}
+            </ul>
+            <div class="sw-land-actions">
+              <a href={product} class="sw-land-cta-outline" hreflang={code ? locale.hreflang : 'en'}>{t.who.cta}<span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="themes" aria-labelledby="themes-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="themes-title" class="sw-land-h2">{t.themes.title}</h2>
+              <p class="sw-land-lede">{t.themes.lede}</p>
+            </div>
+            <ul class="sw-land-shots">
+              {shotsDesktop.map((s) => (
+                <li class="sw-land-shot">
+                  <a href={shot(s.name, 'desktop', s.theme)} class="sw-land-shot-frame">
+                    <img src={shot(s.name, 'desktop', s.theme)} alt={alt(s, 'desktop')} width="1440" height="1000" loading="lazy" decoding="async" />
+                  </a>
+                  <p class="sw-land-shot-caption"><span class="sw-land-shot-theme">{t.themes[s.theme]}</span>{caption(s, 'desktop')}</p>
+                </li>
+              ))}
+            </ul>
+            <ul class="sw-land-shots sw-land-shots-phone">
+              {shotsPhone.map((s) => (
+                <li class="sw-land-shot">
+                  <a href={shot(s.name, 'phone', s.theme)} class="sw-land-shot-frame">
+                    <img src={shot(s.name, 'phone', s.theme)} alt={alt(s, 'phone')} width="390" height="1000" loading="lazy" decoding="async" />
+                  </a>
+                  <p class="sw-land-shot-caption"><span class="sw-land-shot-theme">{t.themes[s.theme]}</span>{caption(s, 'phone')}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="foundations" aria-labelledby="foundations-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="foundations-title" class="sw-land-h2">{t.foundations.title}</h2>
+              <p class="sw-land-lede">{t.foundations.lede}</p>
+            </div>
+            <ul class="sw-land-cards">
+              {foundations.map((f) => (
+                <li><a href={f.href} class="sw-land-card"><h3>{f.title}</h3><p>{f.body}</p><span class="sw-land-card-go" aria-hidden="true">→</span></a></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="components" aria-labelledby="components-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="components-title" class="sw-land-h2">{t.components.title}</h2>
+              <p class="sw-land-lede">{t.components.lede}</p>
+            </div>
+            <ul class="sw-land-cards sw-land-cards-3">
+              {parts.map((f) => (
+                <li><a href={f.href} class="sw-land-card"><h3>{f.title}</h3><p>{f.body}</p><span class="sw-land-card-go" aria-hidden="true">→</span></a></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="brand" aria-labelledby="brand-title" class="sw-land-section">
+          <div class="sw-land-wrap sw-land-brand">
+            <div class="sw-land-brand-copy">
+              <h2 id="brand-title" class="sw-land-h2">{t.brand.title}</h2>
+              <p class="sw-land-lede">{t.brand.lede}</p>
+              <div class="sw-land-actions">
+                <a href={d('/brand/logo/')} class="sw-land-cta-outline">{t.brand.logo}</a>
+                <a href={d('/brand/guidelines/')} class="sw-land-cta-outline">{t.brand.guidelines}</a>
+              </div>
+            </div>
+            <div class="sw-land-logo-tile"><BoxMark height={120} variant="loop" /></div>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="tinkerspace" aria-labelledby="tinkerspace-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="tinkerspace-title" class="sw-land-h2">{t.tinkerspace.title}</h2>
+              <p class="sw-land-lede">{t.tinkerspace.lede}</p>
+            </div>
+            <div class="sw-land-actions">
+              <a href={d('/tinkerspace/')} class="sw-land-cta-primary">{t.tinkerspace.cta}<span aria-hidden="true">→</span></a>
+              <a href={productUrl('tinkerspace/')} class="sw-land-cta-outline" hreflang="en">{t.tinkerspace.cta2}<span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="rules" aria-labelledby="rules-title" class="sw-land-wrap sw-land-island-wrap">
+          <div class="sw-land-island">
+            <div class="sw-land-island-head">
+              <h2 id="rules-title" class="sw-land-h2">{t.rules.title}</h2>
+              <p class="sw-land-lede">{t.rules.lede}</p>
+            </div>
+            <ul class="sw-land-rules">
+              {rules.map((r) => (
+                <li><a href={r.href} class="sw-land-rule"><h3>{r.title}</h3><p>{r.body}</p></a></li>
+              ))}
+            </ul>
+            <a href={d('/rules/')} class="sw-land-cta-primary sw-land-island-cta">{t.rules.cta}<span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="use" aria-labelledby="use-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="use-title" class="sw-land-h2">{t.use.title}</h2>
+              <p class="sw-land-lede">{t.use.lede}</p>
+            </div>
+            <figure class="sw-land-terminal">
+              <figcaption>{t.use.caption}</figcaption>
+              <pre tabindex="0"><code><span aria-hidden="true">$ </span>git submodule add {repo}.git design
+<span aria-hidden="true">$ </span>git -C design checkout v{version}
+
+/* index.css */
+@import "design/tokens/tokens.css";</code></pre>
+            </figure>
+            <div class="sw-land-actions">
+              <a href={d('/tokens/using-the-kit/')} class="sw-land-cta-primary">{t.use.guide}<span aria-hidden="true">→</span></a>
+              <a href={d('/adoption/')} class="sw-land-cta-outline">{t.use.platform}</a>
+              <a href={archiveUrl} class="sw-land-cta-outline" rel="noreferrer noopener">{fill(t.use.download)}</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="downloads" aria-labelledby="downloads-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="downloads-title" class="sw-land-h2">{t.downloads.title}</h2>
+              <p class="sw-land-lede">{t.downloads.lede}</p>
+            </div>
+            <ul class="sw-land-cards">
+              {downloads.map((d) => (
+                <li><a href={d.href} class="sw-land-card"><h3>{d.title}</h3><p>{d.body}</p><span class="sw-land-card-go" aria-hidden="true">↓</span></a></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div data-reveal>
+        <section id="releases" aria-labelledby="releases-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <div class="sw-land-split">
+              <h2 id="releases-title" class="sw-land-h2">{t.releases.title}</h2>
+              <p class="sw-land-lede">{fill(t.releases.lede)}</p>
+            </div>
+            <div class="sw-land-actions">
+              <a href={notes} class="sw-land-cta-outline">{fill(t.releases.notes)}</a>
+              <a href={d('/releases/')} class="sw-land-cta-outline">{t.releases.versioning}</a>
+              <a href={d('/current-rules/')} class="sw-land-cta-outline">{t.releases.current}</a>
+            </div>
+          </div>
+        </section>
+      </div>
+  <div data-reveal>
+        <section id="faq" aria-labelledby="faq-title" class="sw-land-section">
+          <div class="sw-land-wrap">
+            <h2 id="faq-title" class="sw-land-h2">{t.faq.title}</h2>
+            <div class="sw-land-faq">
+              {t.faq.items.map((item: { q: string; a: string }) => (
+                <div class="sw-land-faq-item"><h3>{item.q}</h3><p>{item.a}</p></div>
+              ))}
+            </div>
+            <div class="sw-land-actions">
+              <a href={d('/compare/')} class="sw-land-cta-outline">{t.faq.more}</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="sw-land-footer">
+      <div class="sw-land-wrap sw-land-footer-grid">
+        <p class="sw-land-footer-note">{fill(t.footer.note)}{t.ui.docs_note && <> {t.ui.docs_note}</>}</p>
+        <nav aria-label="Footer" class="sw-land-footer-links">
+          {nav.map(([label, href]) => <a href={href} class="sw-land-footer-link">{label}</a>)}
+          <a href={product} class="sw-land-footer-link" hreflang={code ? locale.hreflang : 'en'}>{t.footer.software}</a>
+          <a href={d('/makerspace-management/')} class="sw-land-footer-link">{t.footer.makerspace}</a>
+          <a href={d('/tinkerspace/')} class="sw-land-footer-link">{t.footer.tinkerspace}</a>
+          <a href={d('/compare/')} class="sw-land-footer-link">{t.footer.compare}</a>
+          <a href={d('/about/credits/')} class="sw-land-footer-link">{t.footer.credits}</a>
+          <a href={repo} class="sw-land-footer-link" rel="noreferrer noopener">GitHub</a>
+        </nav>
+      </div>
+      <nav aria-label={t.ui.lang} class="sw-land-wrap sw-land-langs">
+        <span class="sw-land-langs-title">{t.ui.lang}</span>
+        {alternates.map((a) => <a href={a.path} hreflang={a.hreflang} lang={a.lang} class="sw-land-footer-link" aria-current={a.code === code ? 'page' : undefined}>{a.label}</a>)}
+      </nav>
+    </footer>
+
+    <script>
+      import { bindLogoHover } from './logoHover';
+      document.querySelectorAll<HTMLElement>('.sw-land-logo').forEach((link) => {
+        const mark = link.querySelector<HTMLElement>('.sw-box');
+        if (mark) bindLogoHover(link, mark);
+      });
+      // Reveal each section once as it arrives. The hiding CSS applies only after this marks the page ready, so without
+      // JavaScript or under reduced motion everything is simply visible.
+      const main = document.getElementById('land-main');
+      if (main && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver((entries) => {
+          for (const e of entries) if (e.isIntersecting) { e.target.setAttribute('data-revealed', ''); io.unobserve(e.target); }
+        }, { rootMargin: '0px 0px -12% 0px' });
+        main.querySelectorAll('[data-reveal]').forEach((n) => io.observe(n));
+        main.setAttribute('data-reveal-ready', '');
+      }
+    </script>
+  </body>
+</html>

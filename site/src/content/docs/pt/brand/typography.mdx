@@ -1,0 +1,83 @@
+---
+title: Tipografia
+description: "As fontes do Space Works, Gilroy ExtraBold, Outfit e Unbounded: para que serve cada uma, a escala tipográfica, as entrelinhas e os downloads gratuitos."
+---
+
+## Duas fontes. Funções claras.
+
+Gilroy ExtraBold lidera os títulos de destaque. Outfit faz o trabalho do dia a dia. Unbounded traz o toque geométrico marcante.
+
+<div class="sw-specimen not-content">
+  <span class="sw-specimen__name">Principal</span>
+  <p class="sw-specimen__big sw-gilroy" style="font-weight:800">Pronto para criar.</p>
+  <p>Gilroy compõe os títulos de destaque: ExtraBold para títulos, Light para textos de destaque leves. Só esses dois pesos gratuitos são distribuídos.</p>
+  <div class="sw-specimen__weights sw-gilroy">
+    <span style="font-weight:300">Light</span>
+    <span style="font-weight:800">ExtraBold</span>
+  </div>
+</div>
+
+<div class="sw-specimen not-content">
+  <span class="sw-specimen__name">Texto do dia a dia</span>
+  <p class="sw-specimen__big sw-outfit" style="font-weight:600">Cada coisa em seu lugar.</p>
+  <p>Outfit (OFL) compõe o corpo de texto, rótulos, controles e IDs.</p>
+  <div class="sw-specimen__weights sw-outfit">
+    <span style="font-weight:400">Regular</span>
+    <span style="font-weight:500">Medium</span>
+    <span style="font-weight:600">Semibold</span>
+    <span style="font-weight:700">Bold</span>
+  </div>
+</div>
+
+<div class="sw-specimen not-content">
+  <span class="sw-specimen__name">Secundária / destaque</span>
+  <p class="sw-specimen__big sw-unbounded" style="font-weight:600;color:var(--sl-color-text-accent)">Abra espaço.</p>
+  <p>Unbounded é para títulos curtos e destaques de campanha: um por layout.</p>
+  <div class="sw-specimen__weights sw-unbounded">
+    <span style="font-weight:500">Medium</span>
+    <span style="font-weight:600">Semibold</span>
+  </div>
+</div>
+
+## Uma escala tipográfica enxuta
+
+Outfit faz o trabalho do dia a dia. Unbounded acrescenta um único momento de ênfase.
+
+<table class="sw-scale">
+  <thead>
+    <tr><th scope="col">Função</th><th scope="col">Tamanho / entrelinha</th><th scope="col">Exemplo</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Destaque</td><td>72 / 76</td><td><span class="sw-scale__sample sw-gilroy" style="font-size:clamp(1.75rem,5vw,3rem);font-weight:800">Pronto para criar.</span></td></tr>
+    <tr><td>Título</td><td>48 / 52</td><td><span class="sw-scale__sample sw-gilroy" style="font-size:clamp(1.5rem,4vw,2.25rem);font-weight:800">Cada coisa em seu lugar.</span></td></tr>
+    <tr><td>Subtítulo</td><td>32 / 38</td><td><span class="sw-scale__sample sw-outfit" style="font-size:1.5rem;font-weight:600">Encontre a peça certa.</span></td></tr>
+    <tr><td>Corpo</td><td>16 / 24</td><td><span class="sw-scale__sample sw-outfit" style="font-size:1rem">Gerencie as peças, ferramentas e materiais do seu espaço.</span></td></tr>
+    <tr><td>Rótulo</td><td>14 / 20</td><td><span class="sw-scale__sample sw-outfit" style="font-size:0.875rem;font-weight:600">Ver inventário</span></td></tr>
+    <tr><td>Destaque de campanha</td><td>48 / 56</td><td><span class="sw-scale__sample sw-unbounded" style="font-size:clamp(1.5rem,4vw,2.25rem);font-weight:600">Abra espaço.</span></td></tr>
+  </tbody>
+</table>
+
+Mantenha textos longos e textos de interface em Outfit. Use Unbounded apenas para frases curtas. Os exemplos acima
+foram reduzidos para caber nesta página; os números são os tamanhos reais.
+
+## Arquivos de fonte
+
+As fontes web ficam em [`fonts/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/fonts) e
+são ligadas por `tokens/tokens.css`:
+
+| Arquivo | Fonte |
+|---|---|
+| `Gilroy-Light.woff2`, `Gilroy-ExtraBold.woff2` | Gilroy 300, 800 (os pesos gratuitos, EULA de fonte gratuita da Gilroy) |
+| `Outfit-Variable.woff2` | Outfit 400-700 (SIL Open Font License) |
+| `Unbounded-Variable.woff2` | Unbounded 500-600 (SIL Open Font License) |
+
+:::note[Só os pesos gratuitos da Gilroy são distribuídos]
+Gilroy Regular, Medium, SemiBold e Bold são pesos pagos e não são distribuídos. Use Outfit para
+tudo o que não for título de destaque. Veja os [créditos](/about/credits/) para as licenças.
+:::
+
+## Métricas tipográficas portáveis
+
+O [uso dos tokens](/tokens/usage/) inclui as métricas tipográficas completas e as funções no celular: Gilroy 300/800, Outfit na interface 400–700 e Unbounded para uma frase curta. [Arquitetura e unidades nativas](/tokens/architecture/) explica o dimensionamento nativo controlado pelo host.
+
+Esta página foi traduzida do inglês. O restante da documentação do Design System Space Works está em [inglês](/brand/typography/).

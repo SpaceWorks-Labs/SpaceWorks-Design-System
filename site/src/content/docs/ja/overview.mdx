@@ -1,0 +1,115 @@
+---
+title: 概要
+description: "Space Works デザインシステムのすべてを一望に。ロゴ、カラー、文字、ボイス、デザイントークン、モーション、UX パターン、そしてメイカースペース管理ソフトのための統一ルール。"
+---
+
+import ReleaseInstall from '../../../components/ReleaseInstall.astro';
+import { tag as currentTag } from '../../../components/release';
+
+## 現在のリリース：v2.6
+
+[v2.6 の新機能](/whats-new-v2-6/) · [v2.5.1 の新機能](/whats-new-v2-5-1/) · [v2.5 の新機能](/whats-new-v2-5/) · [v2.1 の新機能](/whats-new-v2-1/) · [現行のルール](/current-rules/) · [名前付きコンポーネント](/components/) · [プラットフォームを選ぶ](/adoption/) · [ダウンロード](/downloads/)
+
+> **現在のリリース（2026年11月13日、v2.1.1 で追記）：** 現在使われているリリースは **{currentTag}** で、ビルドのたびに
+> `VERSION` から読み込まれます。上下にある「Design System v2.0」のバッジと「v2.0 の新機能」は、v2 世代とその最初のリリースを指しています。
+> その後の変更は [v2.6 の新機能](/whats-new-v2-6/)、[v2.5 の新機能](/whats-new-v2-5/)、[v2.1 の新機能](/whats-new-v2-1/)、
+> [リリース](/releases/) にあります。
+
+<ReleaseInstall />
+
+import { CardGrid, LinkCard, LinkButton } from '@astrojs/starlight/components';
+
+## 開かれた招待
+
+可能性に満ちた場所のためにつくられた、見慣れた箱。4枚のフラップが次のプロジェクトを招き入れ、明快な構造がすべての部品に居場所を与え、
+あとは色が引き受けます。ティールが土台をつくり、オレンジが動きを生みます。
+
+## v2.0 の新機能
+
+<div class="sw-home-split">
+<div>
+
+デザインシステムのバージョン 2.0 は SpaceWorks 0.12.0 とともにリリースされました。主な変更点：
+
+- **ソリッドブラックのダークモード。** ニュートラルなブラックをひとつの系統にまとめ、ブランドの鮮やかな色は両方のテーマで変わりません。
+- **ロゴが動く。** ホバーとフォーカスで箱が開き、同じ箱があらゆる場所でローダーになります。
+- **モーションキット。** 製品のすべてのアニメーションを再利用できるテンプレートに。CSS、React 版、ライブデモ、README 付き。
+- **ブランドガイドライン v2。** ライトとダーク、モーション、製品を網羅した50ページの冊子。
+- **製品ルール。** すべての Space Works 製品とリポジトリが従う統一ルール。
+
+</div>
+<div class="sw-stack">
+  <LinkCard title="v2.0 の新機能" description="ソリッドブラックのダークモード、箱が開くロゴ、すべてのアニメーション、UX の変更。" href="/whats-new-v2/" />
+  <LinkCard title="デザインの決定事項" description="v2.0 の背景にあるすべての決定と、それぞれの理由。" href="/decisions/" />
+</div>
+</div>
+
+## システムを見て回る
+
+<CardGrid>
+  <LinkCard title="ブランド" description="ロゴ、カラー、文字、グラフィック、マスコットの Patch、ブランドガイドライン。" href="/ja/brand/introduction/" />
+  <LinkCard title="基礎" description="デザイントークン、テーマ、コントラスト、文字サイズの体系、形、余白、アイコン。" href="/ja/foundations/" />
+  <LinkCard title="モーション" description="アニメーションのカタログ、箱が開くローダー、モーショントークンをライブで。" href="/motion/principles/" />
+  <LinkCard title="コンポーネントとパターン" description="Space Works の UX：パターン、レイアウト、状態、ステータスピル、すべての画面。" href="/ja/ux/introduction/" />
+  <LinkCard title="コンテンツ" description="ボイス、トーン、マイクロコピー。" href="/ja/brand/voice/" />
+  <LinkCard title="ルール" description="すべての Space Works 製品が従う製品とエンジニアリングのルール。" href="/rules/" />
+</CardGrid>
+
+## すぐに見る
+
+<CardGrid>
+  <LinkCard title="ロゴ" description="10種類のマスター、余白、最小サイズ、やってはいけない6つのこと。" href="/ja/brand/logo/" />
+  <LinkCard title="カラー" description="7つの色、ひとつの明快なシステム、コントラストを満たすテキストペア。" href="/ja/brand/colour/" />
+  <LinkCard title="タイポグラフィ" description="見出しは Gilroy ExtraBold、日常の文字は Outfit、ここぞという場面には Unbounded。" href="/ja/brand/typography/" />
+  <LinkCard title="ボイス" description="頼れるメイカーのように話す：明快に、温かく、具体的に。" href="/ja/brand/voice/" />
+  <LinkCard title="デザイントークン" description="ライトとダークのすべてのカラートークンを、CSS または JSON ですぐにインポート。" href="/tokens/reference/" />
+  <LinkCard title="UI 仕様" description="ブランドがアプリになるまで：状態、ピル、文字サイズの体系、画面パターン。" href="/specs/ui-brand-spec/" />
+  <LinkCard title="Space Works UX" description="私たちのインタラクションシステム：30のパターン、10のレイアウト、すべての画面が満たす品質基準。" href="/ja/ux/introduction/" />
+  <LinkCard title="パイプラインとリリース" description="各リポジトリが作業をチェックし、バージョンを付け、出荷する方法。" href="/delivery/" />
+</CardGrid>
+
+## ダウンロードとライブデモ
+
+<div class="sw-home-split">
+<div>
+
+### ブランドガイドライン
+
+現行はバージョン 2 です。2冊の内容が異なる場合は v2 が優先されます。バージョン 1 は参照用に残しており、
+両方の冊子の全ページは [ブランドガイドライン](/brand/guidelines/) で見られます。
+
+<div class="sw-actions">
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v2.pdf" icon="download">ブランドガイドライン v2（PDF）</LinkButton>
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v1.pdf" variant="secondary">v1（PDF）</LinkButton>
+</div>
+
+</div>
+<div>
+
+### ホスト済みデモ
+
+すべてのアニメーションが、ライトとダークでそれぞれ専用のページで動きます：
+[箱が開くローダー](/kit/motion/box-open/demo.html)、
+[テーマ切り替え](/kit/motion/theme-reveal/demo.html)、
+[検索フィールド](/kit/motion/search/demo.html)、
+[ページ遷移](/kit/motion/route-transition/demo.html)、
+[オーバーレイ](/kit/motion/overlays/demo.html)、
+[トースト](/kit/motion/toast/demo.html)、
+[フィードバック](/kit/motion/feedback/demo.html)、
+[ディライト](/kit/motion/delight/demo.html)。
+それぞれの使用箇所を含む完全な一覧は [すべてのアニメーション](/motion/kit/) にあります。
+
+</div>
+</div>
+
+## 唯一の信頼できる情報源
+
+このサイトのすべては
+[SpaceWorks-Design-System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System) リポジトリから直接公開されています。git サブモジュールとして
+どの Space Works プロジェクトにも追加でき、すべての画面が同じキットから描かれます：
+
+```bash
+git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+```
+
+このページは英語から翻訳されています。Space Works デザインシステムのその他のドキュメントは[英語](/overview/)です。

@@ -1,0 +1,43 @@
+---
+title: Fondasi Space Works Design System
+description: Fondasi setiap layar Space Works, yaitu token warna, tema, kontras, tipografi, bentuk, jarak, elevasi, dan ikon, beserta tempat masing-masing dispesifikasikan.
+tableOfContents: false
+sidebar: { label: Ikhtisar }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+Fondasi adalah nilai-nilai yang menjadi dasar setiap layar. Semuanya tersimpan di [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)
+sebagai variabel CSS dan JSON, dan sama di aplikasi web, aplikasi saudaranya, maupun aplikasi native. Pakai token,
+jangan pernah mengetik nilai secara manual: itulah yang menjaga tema terang dan gelap, warna tenant, dan gerak yang
+dikurangi tetap berfungsi.
+
+## Warna dan tema
+
+<CardGrid>
+  <LinkCard title="Design token" description="Setiap token warna dalam tema terang dan gelap, berdampingan, dihasilkan dari tokens.json." href="/tokens/reference/" />
+  <LinkCard title="Nilai token dan kontras" description="Asal setiap nilai, dan kontras terhitung setiap token teks di setiap permukaan." href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="CSS siap tempel" description="Blok token lengkap untuk index.css, terang dan gelap." href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="Tema" description="Terang, gelap, dan sistem: lapisan token, pengalih, skrip pre-paint, dan demo langsung." href="/theming/" />
+</CardGrid>
+
+## Tipografi, bentuk, dan ikon
+
+<CardGrid>
+  <LinkCard title="Tipografi di produk" description="Jenis huruf dan perannya, CSS yang di-host sendiri, token skala tipografi, dan keputusan font mono." href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="Bentuk, jarak, dan elevasi" description="Radius, garis tepi, bayangan, skala jarak, dan nilai gerak." href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="Ikonografi" description="Set ikon, ukurannya, dan aturan pemakaiannya." href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="Gerak" description="Durasi, easing, dan jarak, serta setiap animasi yang dibangun darinya." href="/motion/tokens/" />
+</CardGrid>
+
+## Terkait
+
+- Merek asal nilai-nilai ini: [Warna](/id/brand/colour/) dan [Tipografi](/id/brand/typography/).
+- Mengapa palet gelap tampak seperti ini: [Pelajaran yang dipetik](/lessons-learned/).
+- Bagaimana komponen memakai fondasi: [Komponen dan pola](/id/ux/introduction/).
+
+## Token portabel dan aksesibilitas
+
+[Arsitektur token](/tokens/architecture/) · [Cari peran dan pemakaian](/tokens/reference/#find-a-token-by-purpose) · [Tabel pemakaian lengkap](/tokens/usage/) · [Matriks kontras](/tokens/contrast-matrix/) · [Ekspor platform dan checksum](/downloads/) · [Aksesibilitas](/foundations/accessibility/)
+
+Halaman ini diterjemahkan dari bahasa Inggris. Dokumentasi Space Works Design System lainnya tersedia dalam bahasa [Inggris](/foundations/).

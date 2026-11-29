@@ -1,0 +1,42 @@
+---
+title: Fondamenti
+description: "Le basi di ogni schermata Space Works: token di colore, temi, contrasto, caratteri, forme, spaziature, elevazione e icone, e dove è specificato ciascuno."
+tableOfContents: false
+sidebar: { label: Panoramica }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+I fondamenti sono i valori con cui è costruita ogni schermata. Vivono in [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)
+come variabili CSS e JSON, e sono identici nella web app, nelle app sorelle e nelle app native. Usa un token, mai un
+valore scritto a mano: è questo che fa funzionare chiaro e scuro, i colori dei tenant e il movimento ridotto.
+
+## Colore e temi
+
+<CardGrid>
+  <LinkCard title="Design token" description="Ogni token di colore in chiaro e in scuro, affiancati, generati da tokens.json." href="/tokens/reference/" />
+  <LinkCard title="Valori dei token e contrasto" description="Da dove viene ogni valore e il contrasto calcolato di ogni token di testo su ogni superficie." href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="CSS pronto da incollare" description="Il blocco completo di token per index.css, chiaro e scuro." href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="Temi" description="Chiaro, scuro e di sistema: il livello dei token, il selettore, lo script di pre-paint e una demo dal vivo." href="/theming/" />
+</CardGrid>
+
+## Caratteri, forme e icone
+
+<CardGrid>
+  <LinkCard title="I caratteri nel prodotto" description="Font e ruoli, il CSS self-hosted, i token della scala tipografica e la scelta sul monospaziato." href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="Forme, spaziature ed elevazione" description="Raggi, bordi, ombre, la scala delle spaziature e i valori di motion." href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="Iconografia" description="Il set di icone, le dimensioni e le regole per usarlo." href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="Motion" description="Durate, curve di easing e distanze, e ogni animazione costruita con esse." href="/motion/tokens/" />
+</CardGrid>
+
+## Correlati
+
+- Il brand da cui vengono questi valori: [Colore](/it/brand/colour/) e [Tipografia](/it/brand/typography/).
+- Perché la palette scura è fatta così: [Lezioni apprese](/lessons-learned/).
+- Come i componenti usano i fondamenti: [Componenti e pattern](/it/ux/introduction/).
+
+## Token portabili e accessibilità
+
+[Architettura dei token](/tokens/architecture/) · [Cerca per ruolo e uso](/tokens/reference/#find-a-token-by-purpose) · [Tabella d’uso completa](/tokens/usage/) · [Matrice di contrasto](/tokens/contrast-matrix/) · [Esportazioni per piattaforma e checksum](/downloads/) · [Accessibilità](/foundations/accessibility/)
+
+Questa pagina è tradotta dall’inglese. Il resto della documentazione del Space Works Design System è in [inglese](/foundations/).

@@ -1,0 +1,68 @@
+---
+title: Space Works UX
+description: インタラクションシステム Space Works UX。貸し出しカウンターからキオスク表示まで、すべての Space Works の画面が従うパターン、レイアウト、品質基準。
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import UxShot from '../../../../components/UxShot.astro';
+
+**Space Works UX** は、すべての Space Works の画面がどう機能するかを定めます。何をどこに置くか、画面の間をどう移動するか、
+操作したときに何が起きるか。画面の見た目はブランドが決め、ふるまいは Space Works UX が決めます。
+
+<UxShot name="workspace-dashboard" alt="Space Works UX でつくられた Space Works のダッシュボード" phone caption="Space Works UX でつくられた Space Works Events：アプリシェル、次の一歩を示すコールアウト、そして実際の数字。" />
+
+## 覚えておきたいルール
+
+<CardGrid>
+  <Card title="明快な次の一歩はひとつ">
+    塗りつぶしの主要アクションは、ページヘッダー、スティッキーカード、コールアウトごとに1つ。それ以外はアウトラインのピル、
+    テキストリンク、行メニューにします。
+  </Card>
+  <Card title="落ち着いた作業画面、温かい公開ページ">
+    スタッフと管理者の画面は静かに保ちます：クリームのキャンバス、白いパネル、細い罫線、影なし。公開ページには
+    大胆な瞬間を1つ。
+  </Card>
+  <Card title="すぐ実行して、元に戻せるように">
+    取り消せる操作はすぐに実行し、その場で「元に戻す」を提示します。取り消せない操作は危険ゾーンに置き、
+    「…」で終わるボタンと確認の後ろに配置します。
+  </Card>
+  <Card title="数は目に入る場所に">
+    数字はスタットカード、タブのラベル、行のスロットに置くので、あなたを待っているキューが隠れることはありません。
+  </Card>
+  <Card title="空の状態は次の一歩を示す">
+    「まだ部品がありません。最初のアイテムを追加しましょう。」空のリストは必ず何をすべきかを伝え、フィルターで
+    すべてが隠れているときは別のことを伝えます。
+  </Card>
+  <Card title="誰もが使える">
+    44 px のタップ領域、見えるフォーカスリング、ページごとに1つの `h1`、スキップリンク、そして本物の URL を持つタブ。
+  </Card>
+</CardGrid>
+
+## 対象範囲
+
+- **30のパターン（P1–P30）：** アプリシェルとサイドバー、ページと詳細のヘッダー、スタットカード、コールアウト、リストの行、
+  タブ、ピル、ボタン、アクティビティレール、設定の行、危険ゾーン、空の状態、フォーム、認証、公開ページ、
+  キオスク画面、そして「元に戻す」と確認のふるまい。
+- **10のレイアウト（L1–L10）：** 閉じたセットです。すべての画面は、アプリシェルに次のうちちょうど1つを加えたものです：`AppShell`、
+  `DashboardLayout`、`ListLayout`、`DetailLayout`、`SettingsLayout`、`FormPageLayout`、`FlowLayout`、
+  `AuthLayout` / `CenteredCardLayout`、`PublicLayout` / `PublicDetailLayout`、`KioskLayout`。
+- **画面仕様：** 中核の画面と、その他の多くの画面。それぞれがレイアウトとパターンに対応付けられています。
+- **品質基準：** すべての画面がリリース前に満たさなければならない基準。
+
+<CardGrid>
+  <LinkCard title="実践のパターン" description="中核の各パターンを、実際の画面でライト、ダーク、スマートフォン表示で。" href="/ux/patterns/" />
+  <LinkCard title="画面ギャラリー" description="キャプチャしたすべての画面を、使っているレイアウトごとに。" href="/ux/gallery/" />
+  <LinkCard title="Space Works UX 仕様" description="パターン、レイアウト、ナビゲーション、中核の画面、品質基準。" href="/specs/ux-patterns/" />
+  <LinkCard title="その他の画面" description="残りの画面。それぞれ同じパターンとレイアウトで構成。" href="/specs/ux-long-tail-screens/" />
+  <LinkCard title="UI ブランド仕様" description="ブランドがインターフェースになるまで：トークン、状態、ピル、文字サイズの体系。" href="/specs/ui-brand-spec/" />
+</CardGrid>
+
+## 出どころ
+
+Space Works UX は私たち独自のものです。[Yuyu](https://github.com/twilighty-abhi/yuyu) に着想を得ており、その画面を
+参考ボード（仕様の R1–R28）として研究し、Space Works 向けに作り変えました：より大きなテーブル、ガイド付きのフロー、
+支払い、キオスク、多くの役割。ビジュアルアイデンティティは
+[Space Works ブランドガイドライン](/brand/guidelines/)だけに基づいています。[Inspired by Yuyu](/ux/inspiration/) と
+[クレジットとライセンス](/about/credits/)をご覧ください。
+
+このページは英語から翻訳されています。Space Works デザインシステムのその他のドキュメントは[英語](/ux/introduction/)です。

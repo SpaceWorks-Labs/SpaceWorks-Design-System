@@ -1,0 +1,115 @@
+---
+title: Ikhtisar Space Works Design System
+description: Space Works Design System sekilas pandang untuk software makerspace, yaitu logo, warna, tipografi, gaya bahasa, design token, gerak, pola UX, dan aturan.
+---
+
+import ReleaseInstall from '../../../components/ReleaseInstall.astro';
+import { tag as currentTag } from '../../../components/release';
+
+## Rilis saat ini: v2.6
+
+[Yang baru di v2.6](/whats-new-v2-6/) · [Yang baru di v2.5.1](/whats-new-v2-5-1/) · [Yang baru di v2.5](/whats-new-v2-5/) · [Yang baru di v2.1](/whats-new-v2-1/) · [Aturan yang berlaku](/current-rules/) · [Komponen bernama](/components/) · [Pilih platform](/adoption/) · [Unduhan](/downloads/)
+
+> **Rilis saat ini (catatan ditambahkan 13 November 2026, v2.1.1):** rilis yang dipakai sekarang adalah **{currentTag}**, dibaca dari
+> `VERSION` pada setiap build. Lencana “Design System v2.0” dan “Yang baru di v2.0” di atas dan di bawah merujuk pada generasi v2
+> dan rilis pertamanya; perubahan setelahnya ada di [Yang baru di v2.6](/whats-new-v2-6/), [Yang baru di v2.5](/whats-new-v2-5/), [Yang baru di v2.1](/whats-new-v2-1/) dan
+> [Rilis](/releases/).
+
+<ReleaseInstall />
+
+import { CardGrid, LinkCard, LinkButton } from '@astrojs/starlight/components';
+
+## Undangan yang terbuka
+
+Sebuah kotak yang akrab, dibuat untuk ruang yang penuh kemungkinan. Empat tutupnya mengundang proyek berikutnya, struktur
+yang jelas memberi setiap bagian tempatnya, dan warnanya melakukan sisanya: teal memberi pijakan, oranye membuatnya bergerak.
+
+## Yang baru di v2.0
+
+<div class="sw-home-split">
+<div>
+
+Versi 2.0 design system ini dirilis bersama SpaceWorks 0.12.0. Perubahan utamanya:
+
+- **Mode gelap hitam pekat.** Satu keluarga hitam netral, dengan warna-warna cerah merek tetap sama di kedua tema.
+- **Logonya bergerak.** Kotaknya terbuka saat hover dan fokus, dan kotak yang sama menjadi loader di mana pun.
+- **Kit gerak.** Setiap animasi di produk tersedia sebagai templat yang bisa dipakai ulang: CSS, salinan React, demo langsung, dan README.
+- **Panduan merek v2.** Buku 50 halaman yang membahas terang dan gelap, gerak, dan produk.
+- **Aturan produk.** Aturan seragam yang diikuti setiap produk dan repositori Space Works.
+
+</div>
+<div class="sw-stack">
+  <LinkCard title="Yang baru di v2.0" description="Mode gelap hitam pekat, logo kotak yang terbuka, setiap animasi, dan perubahan UX." href="/whats-new-v2/" />
+  <LinkCard title="Keputusan desain" description="Setiap keputusan di balik v2.0, beserta alasannya." href="/decisions/" />
+</div>
+</div>
+
+## Jelajahi sistemnya
+
+<CardGrid>
+  <LinkCard title="Merek" description="Logo, warna, tipografi, grafis, maskot Patch, dan panduan merek." href="/id/brand/introduction/" />
+  <LinkCard title="Fondasi" description="Design token, tema, kontras, skala tipografi, bentuk, jarak, dan ikon." href="/id/foundations/" />
+  <LinkCard title="Gerak" description="Katalog animasi, loader kotak terbuka, dan token gerak, langsung bisa dicoba." href="/motion/principles/" />
+  <LinkCard title="Komponen dan pola" description="Space Works UX: pola, tata letak, status, pill status, dan setiap layar." href="/id/ux/introduction/" />
+  <LinkCard title="Konten" description="Gaya bahasa, nada, dan microcopy." href="/id/brand/voice/" />
+  <LinkCard title="Aturan" description="Aturan produk dan engineering yang diikuti setiap produk Space Works." href="/rules/" />
+</CardGrid>
+
+## Langsung ke
+
+<CardGrid>
+  <LinkCard title="Logo" description="Sepuluh master, ruang kosong, ukuran minimum, dan enam hal yang tidak boleh dilakukan." href="/id/brand/logo/" />
+  <LinkCard title="Warna" description="Tujuh warna, satu sistem yang jelas, dan pasangan teks yang lolos uji kontras." href="/id/brand/colour/" />
+  <LinkCard title="Tipografi" description="Gilroy ExtraBold memimpin, Outfit mengerjakan tugas sehari-hari, Unbounded menghadirkan satu momen yang berani." href="/id/brand/typography/" />
+  <LinkCard title="Gaya bahasa" description="Terdengar seperti maker yang suka membantu: jelas, hangat, dan spesifik." href="/id/brand/voice/" />
+  <LinkCard title="Design token" description="Setiap token warna terang dan gelap, siap diimpor sebagai CSS atau JSON." href="/tokens/reference/" />
+  <LinkCard title="Spesifikasi UI" description="Bagaimana merek menjadi aplikasi: status, pill, skala tipografi, dan pola layar." href="/specs/ui-brand-spec/" />
+  <LinkCard title="Space Works UX" description="Sistem interaksi kami: 30 pola, 10 tata letak, dan standar kualitas yang dipenuhi setiap layar." href="/id/ux/introduction/" />
+  <LinkCard title="Pipeline dan rilis" description="Bagaimana setiap repositori memeriksa, memberi versi, dan merilis pekerjaannya." href="/delivery/" />
+</CardGrid>
+
+## Unduhan dan demo langsung
+
+<div class="sw-home-split">
+<div>
+
+### Panduan merek
+
+Versi 2 adalah yang berlaku; jika kedua buku berbeda, v2 yang menang. Versi 1 tetap tersedia sebagai rujukan, dan setiap halaman
+kedua buku ada di [Panduan merek](/brand/guidelines/).
+
+<div class="sw-actions">
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v2.pdf" icon="download">Panduan merek v2 (PDF)</LinkButton>
+  <LinkButton href="/kit/brand/space-works-brand-guidelines-v1.pdf" variant="secondary">v1 (PDF)</LinkButton>
+</div>
+
+</div>
+<div>
+
+### Demo yang di-host
+
+Setiap animasi berjalan di halamannya sendiri, dalam tema terang dan gelap:
+[loader kotak terbuka](/kit/motion/box-open/demo.html),
+[pengalih tema](/kit/motion/theme-reveal/demo.html),
+[kolom pencarian](/kit/motion/search/demo.html),
+[transisi rute](/kit/motion/route-transition/demo.html),
+[overlay](/kit/motion/overlays/demo.html),
+[toast](/kit/motion/toast/demo.html),
+[umpan balik](/kit/motion/feedback/demo.html) dan
+[kejutan kecil](/kit/motion/delight/demo.html).
+Daftar lengkapnya, beserta tempat setiap animasi dipakai, ada di [Semua animasi](/motion/kit/).
+
+</div>
+</div>
+
+## Satu sumber kebenaran
+
+Semua isi situs ini diterbitkan langsung dari repositori
+[SpaceWorks-Design-System](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System). Tambahkan ke proyek Space Works
+mana pun sebagai git submodule, dan setiap permukaan akan mengambil dari kit yang sama:
+
+```bash
+git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
+```
+
+Halaman ini diterjemahkan dari bahasa Inggris. Dokumentasi Space Works Design System lainnya tersedia dalam bahasa [Inggris](/overview/).

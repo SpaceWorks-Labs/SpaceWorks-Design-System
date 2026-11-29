@@ -1,0 +1,84 @@
+---
+title: "Typographie de la marque Space Works"
+description: "Les polices Space Works Gilroy ExtraBold, Outfit et Unbounded : le rôle de chacune, l’échelle typographique, les interlignes et les polices gratuites."
+---
+
+## Deux polices. Des rôles clairs.
+
+Gilroy ExtraBold mène les titres d’affichage. Outfit fait le travail de tous les jours. Unbounded apporte l’accent
+géométrique affirmé.
+
+<div class="sw-specimen not-content">
+  <span class="sw-specimen__name">Principale</span>
+  <p class="sw-specimen__big sw-gilroy" style="font-weight:800">Prêt à fabriquer.</p>
+  <p>Gilroy compose les titres d’affichage : ExtraBold pour les titres, Light pour l’affichage léger. Seules ces deux graisses gratuites sont fournies.</p>
+  <div class="sw-specimen__weights sw-gilroy">
+    <span style="font-weight:300">Light</span>
+    <span style="font-weight:800">ExtraBold</span>
+  </div>
+</div>
+
+<div class="sw-specimen not-content">
+  <span class="sw-specimen__name">Texte courant</span>
+  <p class="sw-specimen__big sw-outfit" style="font-weight:600">Chaque chose à sa place.</p>
+  <p>Outfit (OFL) compose le corps de texte, les libellés, les contrôles et les identifiants.</p>
+  <div class="sw-specimen__weights sw-outfit">
+    <span style="font-weight:400">Regular</span>
+    <span style="font-weight:500">Medium</span>
+    <span style="font-weight:600">Semibold</span>
+    <span style="font-weight:700">Bold</span>
+  </div>
+</div>
+
+<div class="sw-specimen not-content">
+  <span class="sw-specimen__name">Secondaire / accent</span>
+  <p class="sw-specimen__big sw-unbounded" style="font-weight:600;color:var(--sl-color-text-accent)">Faites de la place.</p>
+  <p>Unbounded sert aux titres courts et aux accents de campagne : un par mise en page.</p>
+  <div class="sw-specimen__weights sw-unbounded">
+    <span style="font-weight:500">Medium</span>
+    <span style="font-weight:600">Semibold</span>
+  </div>
+</div>
+
+## Une échelle typographique sobre
+
+Outfit fait le travail de tous les jours. Unbounded ajoute un seul moment d’emphase.
+
+<table class="sw-scale">
+  <thead>
+    <tr><th scope="col">Rôle</th><th scope="col">Taille / interligne</th><th scope="col">Exemple</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Affichage</td><td>72 / 76</td><td><span class="sw-scale__sample sw-gilroy" style="font-size:clamp(1.75rem,5vw,3rem);font-weight:800">Prêt à fabriquer.</span></td></tr>
+    <tr><td>Titre</td><td>48 / 52</td><td><span class="sw-scale__sample sw-gilroy" style="font-size:clamp(1.5rem,4vw,2.25rem);font-weight:800">Chaque chose à sa place.</span></td></tr>
+    <tr><td>Sous-titre</td><td>32 / 38</td><td><span class="sw-scale__sample sw-outfit" style="font-size:1.5rem;font-weight:600">Trouvez la bonne pièce.</span></td></tr>
+    <tr><td>Corps</td><td>16 / 24</td><td><span class="sw-scale__sample sw-outfit" style="font-size:1rem">Gérez les pièces, outils et matériaux de votre lieu.</span></td></tr>
+    <tr><td>Libellé</td><td>14 / 20</td><td><span class="sw-scale__sample sw-outfit" style="font-size:0.875rem;font-weight:600">Voir l’inventaire</span></td></tr>
+    <tr><td>Accent</td><td>48 / 56</td><td><span class="sw-scale__sample sw-unbounded" style="font-size:clamp(1.5rem,4vw,2.25rem);font-weight:600">Faites de la place.</span></td></tr>
+  </tbody>
+</table>
+
+Gardez les textes longs et l’interface en Outfit. N’utilisez Unbounded que pour des phrases courtes. Les exemples
+ci-dessus sont réduits pour tenir dans cette page ; les chiffres indiquent les tailles réelles.
+
+## Fichiers de polices
+
+Les polices web se trouvent dans [`fonts/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/fonts)
+et sont branchées par `tokens/tokens.css` :
+
+| Fichier | Police |
+|---|---|
+| `Gilroy-Light.woff2`, `Gilroy-ExtraBold.woff2` | Gilroy 300, 800 (les graisses gratuites, EULA Gilroy free-font) |
+| `Outfit-Variable.woff2` | Outfit 400-700 (SIL Open Font License) |
+| `Unbounded-Variable.woff2` | Unbounded 500-600 (SIL Open Font License) |
+
+:::note[Seules les graisses gratuites de Gilroy sont fournies]
+Gilroy Regular, Medium, SemiBold et Bold sont des graisses payantes et ne sont pas distribuées. Utilisez Outfit pour
+tout ce qui n’est pas un titre d’affichage. Voir les [crédits](/about/credits/) pour les licences.
+:::
+
+## Métriques typographiques portables
+
+L’[usage des tokens](/tokens/usage/) comprend les métriques typographiques complètes et les rôles mobiles : Gilroy 300/800, Outfit UI 400–700 et Unbounded pour une phrase courte. [Architecture et unités natives](/tokens/architecture/) explique la mise à l’échelle native gérée par l’hôte.
+
+Cette page est traduite de l’anglais. Le reste de la documentation du Space Works Design System est en [anglais](/brand/typography/).

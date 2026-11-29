@@ -1,0 +1,64 @@
+---
+title: Colore
+description: I sette colori del brand Space Works, come bilanciarli nei temi chiaro e scuro e le coppie di testo e sfondo che superano il contrasto WCAG.
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## Sette colori. Un sistema chiaro.
+
+Valori sRGB esatti: tre colori principali, tre accenti e uno sfondo caldo. Vengono direttamente da
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json).
+
+<ColorGrid />
+
+## Prima i neutri, poi gli accenti
+
+La maggior parte di ogni layout è Warm Cream e Deep Ink. Il teal porta le azioni, l’arancione è l’unico momento di
+energia e i pastelli restano piccoli.
+
+<div class="sw-balance not-content" role="img" aria-label="Equilibrio dei colori: soprattutto crema, poi teal, poi inchiostro, con piccole quantità di arancione, citron, azzurro e giallo">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** è il colore principale del brand e il colore delle azioni.
+- **Workshop Orange** è energia ed enfasi: contatori di attenzione, etichette di scorte basse, un solo momento audace per layout.
+- **Citron** può riempire intere sezioni. **Warm Yellow** è un piccolo accento con testo in Deep Ink.
+
+## Leggibile per progetto
+
+Usa solo coppie di testo verificate e aggiungi una parola o un’icona a ogni stato.
+
+<Pairings />
+
+- Il testo normale richiede **≥ 4.5:1**; il testo grande **≥ 3:1**. Grande significa 24 px regular o 18.7 px bold.
+- **Evita il testo arancione su crema.** Arriva solo a 2.47:1.
+- I rapporti seguono i criteri WCAG 2.2 *Contrast (Minimum)* e *Use of Color*.
+
+## Chiaro e scuro, fianco a fianco
+
+Lo scuro è un’unica famiglia di neutri in nero pieno (pagina `#000000`, livelli `#0B0B0B`, `#141414` e `#1C1C1C`) senza
+dominante verde; teal, Citron e arancione sono solo accenti. Il chiaro è Warm Cream con schede bianche. Cambia
+l’anteprima dal vivo per vedere la stessa interfaccia in ciascun tema, poi leggi tutti i token qui sotto.
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+Le palette chiara e scura complete usate dall’app, con ogni rapporto calcolato, sono nel
+[riferimento dei token](/tokens/reference/) e nella [specifica UI del brand](/specs/ui-brand-spec/).
+
+## Modalità abbinate e confini dei tenant
+
+Vedi l’[architettura dei token](/tokens/architecture/) per le coppie esatte chiaro/scuro, la famiglia di sette colori del brand pubblico dei tenant e le esclusioni fisse, e la [matrice di contrasto completa](/tokens/contrast-matrix/) per la verifica.
+
+Questa pagina è tradotta dall’inglese. Il resto della documentazione del Space Works Design System è in [inglese](/brand/colour/).

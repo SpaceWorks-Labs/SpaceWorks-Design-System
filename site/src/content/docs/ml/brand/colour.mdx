@@ -1,0 +1,64 @@
+---
+title: നിറം
+description: "ഏഴ് Space Works ബ്രാൻഡ് നിറങ്ങൾ, ലൈറ്റ്, ഡാർക്ക് തീമുകളിൽ അവ എങ്ങനെ സന്തുലിതമാക്കാം, WCAG കോൺട്രാസ്റ്റ് പാസാകുന്ന ടെക്സ്റ്റ്, പശ്ചാത്തല ജോഡികൾ."
+---
+
+import ColorGrid from '../../../../components/ColorGrid.astro';
+import Pairings from '../../../../components/Pairings.astro';
+import ThemeDemo from '../../../../components/ThemeDemo.astro';
+import ThemePalettes from '../../../../components/ThemePalettes.astro';
+
+## ഏഴ് നിറങ്ങൾ. വ്യക്തമായ ഒരു സിസ്റ്റം.
+
+കൃത്യമായ sRGB മൂല്യങ്ങൾ: മൂന്ന് പ്രധാന നിറങ്ങൾ, മൂന്ന് ആക്സന്റുകൾ, ഒരു warm ക്യാൻവാസ്. ഇവ നേരിട്ട്
+[`tokens/tokens.json`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/blob/main/tokens/tokens.json)-ൽ നിന്ന് വരുന്നു.
+
+<ColorGrid />
+
+## ആദ്യം ന്യൂട്രൽ, പിന്നെ ആക്സന്റ്
+
+ഏത് ലേഔട്ടിന്റെയും ഭൂരിഭാഗവും Warm Cream-ഉം Deep Ink-ഉം ആണ്. Teal ആക്ഷനുകൾ വഹിക്കുന്നു, orange ഊർജ്ജത്തിന്റെ ഒരൊറ്റ നിമിഷമാണ്,
+പേസ്റ്റലുകൾ ചെറുതായി നിൽക്കുന്നു.
+
+<div class="sw-balance not-content" role="img" aria-label="നിറങ്ങളുടെ സന്തുലനം: കൂടുതലും ക്രീം, പിന്നെ teal, പിന്നെ ink, ചെറിയ അളവിൽ orange, citron, sky, yellow">
+  <span style="flex:43;background:#FFF4E8"></span>
+  <span style="flex:20;background:#006E63"></span>
+  <span style="flex:15;background:#142C2A"></span>
+  <span style="flex:10;background:#FF7447"></span>
+  <span style="flex:4;background:#DFFF8F"></span>
+  <span style="flex:4;background:#B5CDFF"></span>
+  <span style="flex:4;background:#FFD447"></span>
+</div>
+
+- **Maker Teal** ആണ് പ്രാഥമിക ബ്രാൻഡ് നിറവും ആക്ഷൻ നിറവും.
+- **Workshop Orange** ഊർജ്ജവും ഊന്നലുമാണ്: അറ്റൻഷൻ കൗണ്ടറുകൾ, ലോ-സ്റ്റോക്ക് ടാഗുകൾ, ഓരോ ലേഔട്ടിലും ഒരു ബോൾഡ് നിമിഷം.
+- **Citron** മുഴുവൻ സെക്ഷനുകളിലും നിറയ്ക്കാം. **Warm Yellow** Deep Ink ടെക്സ്റ്റോടെയുള്ള ഒരു ചെറിയ ആക്സന്റാണ്.
+
+## രൂപകൽപ്പനയാൽ തന്നെ വായിക്കാവുന്നത്
+
+പരിശോധിച്ച ടെക്സ്റ്റ് ജോഡികൾ മാത്രം ഉപയോഗിക്കുക, ഓരോ സ്റ്റാറ്റസിനും ഒരു വാക്കോ ഐക്കണോ ചേർക്കുക.
+
+<Pairings />
+
+- സാധാരണ ടെക്സ്റ്റിന് **≥ 4.5:1** വേണം; വലിയ ടെക്സ്റ്റിന് **≥ 3:1**. വലിയത് എന്നാൽ 24 px regular അല്ലെങ്കിൽ 18.7 px bold.
+- **ക്രീമിൽ ഓറഞ്ച് ടെക്സ്റ്റ് ഒഴിവാക്കുക.** അത് 2.47:1 വരെ മാത്രമേ എത്തൂ.
+- അനുപാതങ്ങൾ WCAG 2.2 *Contrast (Minimum)*, *Use of Color* എന്നിവ പിന്തുടരുന്നു.
+
+## ലൈറ്റും ഡാർക്കും, അടുത്തടുത്ത്
+
+ഡാർക്ക് എന്നത് പച്ച നിറഭേദമില്ലാത്ത ഒരൊറ്റ കട്ടക്കറുപ്പ് ന്യൂട്രൽ കുടുംബമാണ് (`#000000` പേജ്, `#0B0B0B`, `#141414`, `#1C1C1C` ലെയറുകൾ);
+teal, Citron, orange എന്നിവ ആക്സന്റുകൾ മാത്രം. ലൈറ്റ് എന്നത് വെള്ള കാർഡുകളോടെയുള്ള Warm Cream ആണ്. ഓരോ തീമിലും ഒരേ UI കാണാൻ ലൈവ് പ്രിവ്യൂ
+സ്വിച്ച് ചെയ്യുക, എന്നിട്ട് താഴെയുള്ള ഓരോ ടോക്കണും വായിക്കുക.
+
+<ThemeDemo />
+
+<ThemePalettes />
+
+ആപ്പ് ഉപയോഗിക്കുന്ന പൂർണ്ണ ലൈറ്റ്, ഡാർക്ക് പാലറ്റുകൾ, കണക്കാക്കിയ ഓരോ അനുപാതവും സഹിതം,
+[ടോക്കൺ റഫറൻസിലും](/tokens/reference/) [UI brand spec](/specs/ui-brand-spec/)-ലും ഉണ്ട്.
+
+## ജോഡി മോഡുകളും ടെനന്റ് അതിരുകളും
+
+കൃത്യമായ ലൈറ്റ്/ഡാർക്ക് ജോഡികൾക്കും ഏഴ് അംഗങ്ങളുള്ള പൊതു ടെനന്റ് ബ്രാൻഡ് കുടുംബത്തിനും സ്ഥിരമായ ഒഴിവാക്കലുകൾക്കും [ടോക്കൺ ആർക്കിടെക്ചർ](/tokens/architecture/) കാണുക; വാലിഡേഷന് [പൂർണ്ണ കോൺട്രാസ്റ്റ് മാട്രിക്സ്](/tokens/contrast-matrix/) കാണുക.
+
+ഈ പേജ് ഇംഗ്ലീഷിൽ നിന്ന് വിവർത്തനം ചെയ്തതാണ്. Space Works Design System ഡോക്യുമെന്റേഷന്റെ ബാക്കി ഭാഗം [ഇംഗ്ലീഷിലാണ്](/brand/colour/).

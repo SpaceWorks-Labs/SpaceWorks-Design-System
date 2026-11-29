@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Space Works Design System: token, komponen, dan merek",
+    "description": "Design system open source di balik software makerspace dan hackerspace Space Works: design token, 19 komponen, merek, gerak, dan aturan UX.",
+    "og_alt": "Logo kotak terbuka Space Works di atas warna Warm Cream"
+  },
+  "ui": {
+    "skip": "Langsung ke konten",
+    "menu": "Menu",
+    "home": "Space Works Design System, beranda",
+    "theme": "Tema gelap",
+    "nav": ["Fondasi", "Komponen", "Merek", "Aturan", "Unduhan"],
+    "lang": "Bahasa",
+    "docs_note": "Dokumentasi lainnya tersedia dalam bahasa Inggris."
+  },
+  "hero": {
+    "badge": "Design System v{short}",
+    "title": "Dibangun dari sebuah kotak.",
+    "lede": "Design system Space Works: token, komponen, merek, dan aturan yang membuat setiap produk Space Works tampil, bergerak, dan berbicara sebagai satu keluarga. Dibuat untuk para desainer dan engineer yang membangunnya.",
+    "cta_primary": "Mulai dari fondasinya",
+    "cta_secondary": "Pakai di produk Anda",
+    "whats_new": "Yang baru di v{short}",
+    "facts": ["Open source dengan lisensi AGPL-3.0", "Token untuk tema terang dan gelap", "Dikelola oleh SpaceWorks Labs"]
+  },
+  "preview": {
+    "label": "Contoh token yang sedang dipakai",
+    "title": "Token, dalam tema yang sedang Anda lihat",
+    "body": "Teks, permukaan, garis, dan status semuanya membaca dari set token yang sama, jadi panel ini ikut berubah saat Anda mengganti tema di atas.",
+    "pills": ["Lolos uji kontras", "Perlu pasangan", "Terdokumentasi"],
+    "button": "Aksi utama"
+  },
+  "what": {
+    "title": "Satu sistem untuk semua tampilan, gerak, dan suara Space Works.",
+    "lede": "Desainer mendapatkan merek, pasangan warna, dan pola. Engineer mendapatkan token yang bisa diimpor, komponen yang bisa diikuti, dan aturan yang bisa diuji. Penulis mendapatkan gaya bahasanya.",
+    "promises": [
+      { "title": "Satu sumber token", "body": "Warna, tipografi, jarak, bentuk, dan gerak tersimpan sebagai token, dalam bentuk variabel CSS dan JSON. Produk cukup mengimpornya, tanpa pernah mengetik nilai secara manual." },
+      { "title": "Terang dan gelap setara", "body": "Warm Cream dan hitam pekat adalah dua tema lengkap dengan pasangan teks yang sudah diperiksa, bukan tema terang yang ditambah tema gelap belakangan." },
+      { "title": "Aturan, bukan selera", "body": "Aturan seragam yang sama berlaku untuk setiap produk dan repositori Space Works: aksesibilitas, rilis, analitik, bahasa, dan pengujian." }
+    ]
+  },
+  "who": {
+    "title": "Dibuat untuk makerspace, hackerspace, dan fab lab.",
+    "lede": "Space Works adalah software gratis dan open source untuk bengkel bersama, dan design system ini adalah bahan dasar setiap layar Space Works. Di dalamnya sudah ada pola yang dipakai ruang-ruang tersebut: peminjaman dengan QR, status mesin, kios, dan konsol staf.",
+    "items": ["Makerspace", "Hackerspace", "Fab lab", "Perpustakaan alat", "Lab sekolah dan kampus", "Startup perangkat keras", "Bengkel pribadi"],
+    "cta": "Lihat software Space Works"
+  },
+  "themes": {
+    "title": "Dalam kedua tema.",
+    "lede": "Situs ini dibangun dari token yang sama dengan yang didokumentasikannya. Inilah tampilannya dalam tema terang Warm Cream dan tema gelap hitam pekat, berdampingan, di lebar desktop dan ponsel.",
+    "light": "Terang",
+    "dark": "Gelap",
+    "desktop": "desktop",
+    "phone": "ponsel",
+    "pages": { "components": "Komponen", "colour": "Warna", "tokens": "Referensi token" },
+    "alt": "Halaman {page} di situs design system, {size}, tema {theme}",
+    "caption": "{page}, {size}"
+  },
+  "foundations": {
+    "title": "Fondasi.",
+    "lede": "Token warna, tipografi, jarak, gerak, dan tema: nilai-nilai yang menjadi dasar setiap layar.",
+    "cards": [
+      { "title": "Token warna", "body": "Tujuh warna merek dan setiap token semantik, dipasangkan untuk terang dan gelap dengan kontras yang sudah dihitung." },
+      { "title": "Tipografi", "body": "Gilroy ExtraBold memimpin, Outfit mengerjakan tugas sehari-hari, Unbounded menghadirkan satu momen yang berani." },
+      { "title": "Jarak, bentuk, dan ikon", "body": "Langkah jarak, radius, elevasi, dan aturan ikon yang menjaga setiap layar tetap pada satu grid." },
+      { "title": "Gerak", "body": "Durasi, kurva, loader kotak terbuka, dan katalog animasi yang bisa dipakai ulang, langsung bisa dicoba." },
+      { "title": "Tema terang dan gelap", "body": "Lapisan token, skrip pre-paint, dan pengalih tema dengan efek lingkaran, lengkap dengan demo langsung." }
+    ]
+  },
+  "components": {
+    "title": "Komponen dan pola.",
+    "lede": "Bagian-bagian bernama dan pola yang menggabungkannya, masing-masing dengan status, catatan aksesibilitas, dan contoh.",
+    "cards": [
+      { "title": "19 komponen bernama", "body": "Dari tombol sampai toast: masing-masing dengan status, catatan aksesibilitas, dan contoh yang bisa dijalankan." },
+      { "title": "30 pola dan 10 tata letak", "body": "Space Works UX: shell, formulir, tabel, autentikasi, dan kios, dengan standar kualitas yang dipenuhi setiap layar." },
+      { "title": "Status, pill, dan microcopy", "body": "Status interaksi, pill status, dan gaya bahasa sederhana yang menyertainya." }
+    ]
+  },
+  "brand": {
+    "title": "Merek dan logo.",
+    "lede": "Kotak terbuka adalah logo sekaligus loader. Ruang kosong, ukuran minimum, dan enam hal yang tidak boleh dilakukan sudah dituliskan, lengkap dengan master versi terang, terbalik, dan satu warna.",
+    "logo": "Penggunaan logo",
+    "guidelines": "Panduan merek"
+  },
+  "tinkerspace": {
+    "title": "Dibangun di TinkerSpace.",
+    "lede": "TinkerSpace, hackerspace gratis 24/7 yang dikelola TinkerHub di Kochi, Kerala, memakai Space Works untuk inventaris, peminjaman alat, dan manajemen mesinnya. Space Works pertama kali dibangun dan dijalankan di sana, dan setiap layar yang dilihat anggotanya berasal dari design system ini.",
+    "cta": "Tentang TinkerSpace",
+    "cta2": "Space Works di TinkerSpace"
+  },
+  "rules": {
+    "title": "Aturan yang sama untuk setiap produk.",
+    "lede": "Aturan seragam, ditulis sekali. Berlaku untuk setiap produk dan repositori Space Works, tanpa versi privat.",
+    "items": [
+      { "title": "Rilis berbasis versi", "body": "Setiap rilis punya versi semantik dan entri changelog. Orang mengunci, melaporkan, dan kembali ke versi lama berdasarkan nomornya." },
+      { "title": "Aplikasi seluler tanpa landing page", "body": "Aplikasi native langsung terbuka ke halaman masuk, atau ke beranda anggota. Landing page milik web." },
+      { "title": "Analitik bersifat opt-in", "body": "Satu aturan untuk setiap produk, web maupun native: mati kecuali operator memasang token, dimuat hanya setelah ada persetujuan, dan tidak pernah memuat data pribadi." },
+      { "title": "Aksesibilitas adalah standar minimum", "body": "Kontras, fokus, keyboard, gerak yang dikurangi, dan bahasa sederhana wajib ada di kedua tema, bukan sekadar pemanis." }
+    ],
+    "cta": "Baca semua aturan"
+  },
+  "use": {
+    "title": "Pakai di produk Anda.",
+    "lede": "Tambahkan kit sebagai git submodule yang dikunci ke tag rilis, impor tokennya, lalu ambil warna, tipografi, dan gerak dari sana.",
+    "caption": "Tambahkan kit dan impor tokennya",
+    "guide": "Baca panduannya",
+    "platform": "Pilih platform",
+    "download": "Unduh v{version} (zip)"
+  },
+  "downloads": {
+    "title": "Unduhan.",
+    "lede": "Panduan merek, logo, font, dan token, diberi versi bersama kit.",
+    "cards": [
+      { "title": "Panduan merek v2", "body": "PDF 50 halaman: logo, warna, tipografi, gerak, serta terang dan gelap." },
+      { "title": "Logo", "body": "Sepuluh master dalam SVG dan PNG, versi terang, terbalik, dan satu warna." },
+      { "title": "Font", "body": "Ketebalan Gilroy yang gratis, Outfit, dan Unbounded, beserta lisensinya." },
+      { "title": "Token", "body": "CSS, JSON, preset Tailwind, dan ekspor native dengan checksum." }
+    ]
+  },
+  "releases": {
+    "title": "Rilis dan versi.",
+    "lede": "Rilis saat ini adalah v{version}. Setiap rilis punya catatan rilis, dan perubahan yang tidak kompatibel menaikkan versi mayor.",
+    "notes": "Yang baru di v{short}",
+    "versioning": "Rilis dan pemberian versi",
+    "current": "Aturan yang berlaku"
+  },
+  "faq": {
+    "title": "Tanya jawab.",
+    "items": [
+      { "q": "Apa itu Space Works Design System?", "a": "Space Works Design System adalah kumpulan open source berisi design token, komponen, merek, gerak, dan aturan UX yang dipakai untuk membangun setiap produk Space Works di web, Android, dan iOS, dengan tema terang dan gelap yang setara." },
+      { "q": "Apa itu Space Works?", "a": "Space Works adalah software manajemen gratis, open source, dan self-hosted untuk makerspace, hackerspace, fab lab, dan perpustakaan alat: inventaris dan peminjaman alat dengan QR, mesin dan cetak 3D, acara, pemesanan, dan keanggotaan dalam satu instalasi. Situsnya ada di spaceworkslabs.tech." },
+      { "q": "Siapa yang memakai Space Works?", "a": "TinkerSpace, hackerspace gratis 24/7 yang dikelola organisasi nirlaba TinkerHub di Kochi, Kerala, memakai Space Works untuk inventaris, peminjaman alat, dan manajemen mesinnya, di TinkerHub Kochi dan TinkerHub Calicut untuk lebih dari 1.000 anggota." },
+      { "q": "Apakah design system ini gratis?", "a": "Ya. Space Works Design System bersifat open source dengan lisensi AGPL-3.0-or-later. Token, komponen, font, logo, dan file gerak bebas diunduh dari GitHub dan dari situs ini." },
+      { "q": "Apa bedanya dengan Material Design atau Carbon?", "a": "Material Design dan Carbon adalah sistem serbaguna untuk ekosistem besar. Space Works Design System dibuat untuk software makerspace, hackerspace, dan fab lab, dengan pola untuk peminjaman dengan QR, status mesin, kios, dan konsol staf, serta ekspor token untuk web, Android, dan iOS." }
+    ],
+    "more": "Bandingkan design system"
+  },
+  "footer": {
+    "note": "Space Works Design System v{version}. Open source dengan lisensi GNU AGPL v3 atau yang lebih baru. Dikelola oleh SpaceWorks Labs.",
+    "software": "Software Space Works",
+    "makerspace": "Software makerspace",
+    "tinkerspace": "TinkerSpace",
+    "compare": "Perbandingan",
+    "credits": "Kredit dan lisensi"
+  }
+}

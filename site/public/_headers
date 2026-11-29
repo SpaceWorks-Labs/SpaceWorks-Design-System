@@ -9,11 +9,34 @@ https://:worker.:account.workers.dev/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+
+# Markdown copies of every page (scripts/write-markdown.mjs) and the llms.txt files, for AI answer engines and agents.
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms-small.txt
+  Content-Type: text/plain; charset=utf-8
 
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Kit files (images, previews, scripts) keep their names across releases, so they get a short cache that refreshes
+# in the background instead of a revalidation on every view. Fonts follow and replace it with their own week (a
+# matching rule's header is joined, not replaced, unless it is detached first).
+/kit/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /kit/fonts/*
+  ! Cache-Control
   Cache-Control: public, max-age=604800
 
 /*.svgz

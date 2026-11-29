@@ -3,6 +3,7 @@
 // and the choice is remembered. The OS colour scheme is deliberately ignored.
 import { kitUrl } from './kit-url';
 import MediaEnhancements from './MediaEnhancements.astro';
+import PauseOffscreen from './PauseOffscreen.astro';
 import { SPLITS } from '../../scripts/split-docs.mjs';
 
 // Long docs are split into an overview plus parts. An old deep link to a section of the overview is forwarded to the
@@ -13,6 +14,7 @@ const movedUrl = kitUrl('moved-anchors.json');
 ---
 
 <MediaEnhancements />
+<PauseOffscreen />
 
 <script is:inline define:vars={{ splitRoutes, base, movedUrl }}>
 	(() => {

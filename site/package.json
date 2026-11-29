@@ -1,15 +1,15 @@
 {
   "name": "spaceworks-design-site",
   "type": "module",
-  "version": "2.6.3",
+  "version": "2.7.0",
   "private": true,
   "description": "The Space Works design system site: brand, logo, colour, type, tokens and UI specs.",
   "license": "AGPL-3.0-or-later",
   "scripts": {
     "sync": "node ../scripts/make-thumbs.mjs && node scripts/sync-kit.mjs",
     "dev": "npm run sync && astro dev",
-    "build": "npm run sync && node scripts/check-tokens.mjs && astro build && node scripts/write-sitemap.mjs && npm run check:integration",
-    "check:integration": "node scripts/check-publication.mjs && node scripts/check-integration.mjs && node scripts/check-seo.mjs && node ../scripts/check-encoding.mjs",
+    "build": "npm run sync && node scripts/check-tokens.mjs && astro build && node scripts/write-sitemap.mjs && node scripts/write-markdown.mjs && npm run check:integration",
+    "check:integration": "node scripts/check-publication.mjs && node scripts/check-integration.mjs && node scripts/check-i18n.mjs && node scripts/check-seo.mjs && node ../scripts/check-encoding.mjs",
     "preview": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy",
     "indexnow": "node scripts/indexnow.mjs",
@@ -19,9 +19,16 @@
     "@astrojs/markdown-satteri": "0.4.4",
     "@astrojs/starlight": "0.42.4",
     "astro": "7.3.5",
+    "hast-util-select": "6.0.4",
+    "rehype-parse": "9.0.1",
+    "rehype-remark": "10.0.1",
+    "remark-gfm": "4.0.1",
+    "remark-stringify": "11.0.0",
     "sharp": "0.34.4",
     "starlight-links-validator": "0.26.0",
-    "starlight-llms-txt": "0.12.0"
+    "starlight-llms-txt": "0.12.0",
+    "unified": "11.0.5",
+    "unist-util-remove": "4.0.0"
   },
   "devDependencies": {
     "@neplex/vectorizer": "^0.1.0",

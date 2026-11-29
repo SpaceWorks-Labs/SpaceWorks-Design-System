@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Space Works 设计系统：创客空间软件的令牌、组件与品牌",
+    "description": "Space Works 创客空间管理软件背后的开源设计系统：设计令牌、19 个组件、品牌、动效和 UX 规范，适用于创客空间、黑客空间和 Fab Lab。",
+    "og_alt": "暖奶油色背景上的 Space Works 开盒标志"
+  },
+  "ui": {
+    "skip": "跳到正文",
+    "menu": "菜单",
+    "home": "Space Works 设计系统，首页",
+    "theme": "深色主题",
+    "nav": ["基础", "组件", "品牌", "规范", "下载"],
+    "lang": "语言",
+    "docs_note": "其余文档为英文。"
+  },
+  "hero": {
+    "badge": "设计系统 v{short}",
+    "title": "从一个盒子开始。",
+    "lede": "Space Works 设计系统：让每一款 Space Works 产品在外观、动效和语气上都属于同一家族的令牌、组件、品牌和规范。它为构建这些产品的设计师和工程师而写。",
+    "cta_primary": "从基础开始",
+    "cta_secondary": "在产品中使用",
+    "whats_new": "v{short} 新内容",
+    "facts": ["基于 AGPL-3.0 开源", "浅色与深色令牌", "由 SpaceWorks Labs 维护"]
+  },
+  "preview": {
+    "label": "令牌实际使用示例",
+    "title": "令牌，跟随你当前的主题",
+    "body": "文字、表面、线条和状态都读取同一套令牌，所以切换上方的主题时，这个面板也会随之变化。",
+    "pills": ["对比度达标", "需要配对", "已有文档"],
+    "button": "主要操作"
+  },
+  "what": {
+    "title": "一套系统，统一 Space Works 的外观、动效和表达。",
+    "lede": "设计师拿到品牌、颜色配对和设计模式。工程师拿到可以直接导入的令牌、可以照着实现的组件，以及可以用来测试的规范。写作者拿到统一的语气。",
+    "promises": [
+      { "title": "令牌只有一个来源", "body": "颜色、字体、间距、形状和动效都存放在令牌中，以 CSS 变量和 JSON 提供。产品直接导入，从不手写数值。" },
+      { "title": "浅色与深色同等重要", "body": "Warm Cream 与纯黑是两套完整的主题，文字配对都经过检查，而不是先做浅色、深色事后补上。" },
+      { "title": "是规范，不是个人偏好", "body": "同一套统一规范适用于每一款 Space Works 产品和代码仓库：无障碍、发布、数据分析、语言和测试。" }
+    ]
+  },
+  "who": {
+    "title": "为创客空间、黑客空间和 Fab Lab 而生。",
+    "lede": "Space Works 是面向共享工坊的免费开源软件，而这套设计系统是每一个 Space Works 界面的构建基础。它已经包含这些空间日常运转所需的设计模式：扫码借出、设备状态、自助终端和工作人员控制台。",
+    "items": ["创客空间", "黑客空间", "Fab Lab", "工具图书馆", "中小学和高校实验室", "硬件初创公司", "个人工作室"],
+    "cta": "了解 Space Works 软件"
+  },
+  "themes": {
+    "title": "两种主题。",
+    "lede": "本站正是用它所记录的令牌构建的。下面并排展示 Warm Cream 浅色与纯黑深色主题，分别在桌面和手机宽度下的效果。",
+    "light": "浅色",
+    "dark": "深色",
+    "desktop": "桌面",
+    "phone": "手机",
+    "pages": { "components": "组件", "colour": "颜色", "tokens": "令牌参考" },
+    "alt": "设计系统网站的{page}页面，{size}，{theme}主题",
+    "caption": "{page}，{size}"
+  },
+  "foundations": {
+    "title": "基础。",
+    "lede": "颜色令牌、字体、间距、动效和主题：每个界面赖以构建的数值。",
+    "cards": [
+      { "title": "颜色令牌", "body": "七种品牌色和全部语义令牌，按浅色与深色配对，并附有计算得出的对比度。" },
+      { "title": "字体", "body": "Gilroy ExtraBold 担当主角，Outfit 负责日常排版，Unbounded 带来一个醒目的瞬间。" },
+      { "title": "间距、形状和图标", "body": "间距阶梯、圆角、层级和图标规范，让每个界面都落在同一套网格上。" },
+      { "title": "动效", "body": "时长、曲线、开盒加载动画，以及一套可复用动画的实时目录。" },
+      { "title": "浅色与深色主题", "body": "令牌层、预绘制脚本和圆形展开切换效果，附实时演示。" }
+    ]
+  },
+  "components": {
+    "title": "组件与设计模式。",
+    "lede": "命名组件以及组合它们的设计模式，每一项都附有状态、无障碍说明和示例。",
+    "cards": [
+      { "title": "19 个命名组件", "body": "从按钮到提示消息：每一个都附有状态、无障碍说明和可运行的示例。" },
+      { "title": "30 个设计模式和 10 种布局", "body": "Space Works UX：外壳、表单、表格、登录和自助终端，以及每个界面都要达到的质量标准。" },
+      { "title": "状态、标签和界面文案", "body": "交互状态、状态标签，以及与之配套的通俗易懂的语气。" }
+    ]
+  },
+  "brand": {
+    "title": "品牌与标志。",
+    "lede": "打开的盒子既是标志，也是加载动画。安全间距、最小尺寸和六条禁忌都已写明，并提供浅色、反白和单色母版。",
+    "logo": "标志使用",
+    "guidelines": "品牌指南"
+  },
+  "tinkerspace": {
+    "title": "诞生于 TinkerSpace。",
+    "lede": "TinkerSpace 是 TinkerHub 在 Kerala 的 Kochi 运营的免费 24/7 黑客空间，使用 Space Works 管理库存、工具借还和设备。Space Works 最早就是在这里构建和部署的，成员看到的每一个界面都来自这套设计系统。",
+    "cta": "关于 TinkerSpace",
+    "cta2": "TinkerSpace 中的 Space Works"
+  },
+  "rules": {
+    "title": "每款产品，同一套规范。",
+    "lede": "统一的规范，只写一次。它们适用于每一款 Space Works 产品和代码仓库，没有私有版本。",
+    "items": [
+      { "title": "按版本号发布", "body": "每次发布都有语义化版本号和更新日志条目。大家按版本号锁定、反馈问题和回滚。" },
+      { "title": "移动应用没有落地页", "body": "原生应用打开即是登录页或成员首页。落地页属于网页。" },
+      { "title": "数据分析需主动开启", "body": "网页和原生产品适用同一条规则：除非运营方设置了令牌，否则默认关闭；仅在获得同意后加载；绝不收集个人数据。" },
+      { "title": "无障碍是底线", "body": "对比度、焦点、键盘操作、减弱动效和通俗语言在两种主题下都是必需项，而不是锦上添花。" }
+    ],
+    "cta": "阅读全部规范"
+  },
+  "use": {
+    "title": "在产品中使用。",
+    "lede": "将这套工具包作为 git 子模块添加并锁定到某个发布标签，导入令牌，颜色、字体和动效都从令牌中取用。",
+    "caption": "添加工具包并导入令牌",
+    "guide": "阅读指南",
+    "platform": "选择平台",
+    "download": "下载 v{version}（zip）"
+  },
+  "downloads": {
+    "title": "下载。",
+    "lede": "品牌指南、标志、字体和令牌，与工具包同步版本管理。",
+    "cards": [
+      { "title": "品牌指南 v2", "body": "50 页 PDF：标志、颜色、字体、动效以及浅色与深色主题。" },
+      { "title": "标志", "body": "十个 SVG 和 PNG 母版，包括浅色、反白和单色版本。" },
+      { "title": "字体", "body": "免费的 Gilroy 字重、Outfit 和 Unbounded，附各自的许可证。" },
+      { "title": "令牌", "body": "CSS、JSON、Tailwind 预设和原生平台导出文件，附校验和。" }
+    ]
+  },
+  "releases": {
+    "title": "发布与版本。",
+    "lede": "当前版本是 v{version}。每次发布都有发布说明，破坏性变更会提升主版本号。",
+    "notes": "v{short} 新内容",
+    "versioning": "发布与版本管理",
+    "current": "现行规范"
+  },
+  "faq": {
+    "title": "常见问题。",
+    "items": [
+      { "q": "什么是 Space Works 设计系统？", "a": "Space Works 设计系统是一套开源的设计令牌、组件、品牌、动效和 UX 规范，每一款 Space Works 产品都基于它构建，覆盖网页、Android 和 iOS，浅色与深色主题同等对待。" },
+      { "q": "什么是 Space Works？", "a": "Space Works 是免费、开源、可自托管的创客空间管理软件，适用于创客空间、黑客空间、Fab Lab 和工具图书馆：库存与扫码工具借还、设备与 3D 打印、活动、预约和会员管理，一次安装全部具备。官网是 spaceworkslabs.tech。" },
+      { "q": "谁在使用 Space Works？", "a": "TinkerSpace 是非营利组织 TinkerHub 在 Kerala 的 Kochi 运营的免费 24/7 黑客空间，使用 Space Works 管理库存、工具借还和设备，覆盖 TinkerHub Kochi 和 TinkerHub Calicut 的 1,000 多名成员。" },
+      { "q": "这套设计系统免费吗？", "a": "是的。Space Works 设计系统基于 AGPL-3.0-or-later 开源。令牌、组件、字体、标志和动效文件都可以从 GitHub 和本站免费下载。" },
+      { "q": "它和 Material Design 或 Carbon 有什么不同？", "a": "Material Design 和 Carbon 是面向大型生态的通用设计系统。Space Works 设计系统专为创客空间、黑客空间和 Fab Lab 软件打造，提供扫码借出、设备状态、自助终端和工作人员控制台等设计模式，并为网页、Android 和 iOS 导出令牌。" }
+    ],
+    "more": "比较各设计系统"
+  },
+  "footer": {
+    "note": "Space Works 设计系统 v{version}。基于 GNU AGPL v3 或更高版本开源。由 SpaceWorks Labs 维护。",
+    "software": "Space Works 软件",
+    "makerspace": "创客空间管理软件",
+    "tinkerspace": "TinkerSpace",
+    "compare": "对比",
+    "credits": "致谢与许可证"
+  }
+}

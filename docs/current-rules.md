@@ -147,4 +147,17 @@ Microsoft Clarity on the website without a consent banner: "no need for the cons
 
 **Occurrences:** [product rules, hosting of this design system](product-rules.md), [delivery general rules](delivery.md#1-rules-every-product-follows), [static sites](delivery.md#6-stack-5-static-sites-website-docs-design-system), [DS-11](decisions.md#ds-11--the-design-system-is-hosted-only-on-cloudflare), [DS-3](decisions.md#ds-3--starlight-design-site-on-github-pages).
 
+## CR-I18N-01
+
+**The design-system site is in eleven languages; only real translations are indexed.** The landing page and the core
+pages are translated in every language the Space Works website uses. A change to an English core page or to
+`site/src/i18n/landing/en.json` updates every language in the same commit (`site/scripts/check-i18n.mjs` checks the
+landing strings). English fallback pages under another language are `noindex` with an English canonical. Everything
+about the Space Works software links to spaceworkslabs.tech.
+
+**Deciding authority:** DS-14, **2026-11-29** (the owner asked for the website's SEO, GEO and AEO work and localisation
+on the design system, and chose the core set).
+
+**Occurrences:** [DS-14](decisions.md#ds-14--the-design-system-site-in-eleven-languages-with-the-websites-search-and-answer-engine-work), [What's new in v2.7](whats-new-v2.7.md).
+
 **UX rules (added 2026-11-19, decision 937):** [SpaceWorks UX rules](ux-rules.md) set behaviour (access, input, feedback, navigation, motion behaviour, layout, data) and the pre-delivery UX checklist; they never override the visual rules in this register.

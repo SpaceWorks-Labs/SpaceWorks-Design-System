@@ -1,0 +1,42 @@
+---
+title: बुनियाद
+description: "Space Works की हर स्क्रीन के मूल तत्व: रंग टोकन, थीमिंग, कंट्रास्ट, टाइप, आकार, स्पेसिंग, एलिवेशन और आइकन, और हर एक का स्पेसिफ़िकेशन कहाँ है।"
+tableOfContents: false
+sidebar: { label: अवलोकन }
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+बुनियाद वे मान हैं जिनसे हर स्क्रीन बनती है। ये [`tokens/`](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System/tree/main/tokens)
+में CSS वेरिएबल और JSON के रूप में रहते हैं, और वेब ऐप, सहयोगी ऐप और नेटिव ऐप में एक जैसे हैं। हमेशा टोकन इस्तेमाल करें,
+कभी हाथ से लिखा मान नहीं: इसी से लाइट और डार्क, टेनेंट रंग और कम मोशन सही चलते हैं।
+
+## रंग और थीमिंग
+
+<CardGrid>
+  <LinkCard title="डिज़ाइन टोकन" description="लाइट और डार्क का हर रंग टोकन, साथ-साथ, tokens.json से बनाया गया।" href="/tokens/reference/" />
+  <LinkCard title="टोकन मान और कंट्रास्ट" description="हर मान कहाँ से आता है, और हर सतह पर हर टेक्स्ट टोकन का गणना किया गया कंट्रास्ट।" href="/specs/ui-brand-spec/tokens/" />
+  <LinkCard title="पेस्ट के लिए तैयार CSS" description="index.css के लिए पूरा टोकन ब्लॉक, लाइट और डार्क।" href="/specs/ui-brand-spec/index-css/" />
+  <LinkCard title="थीमिंग" description="लाइट, डार्क और सिस्टम: टोकन लेयर, स्विच, प्री-पेंट स्क्रिप्ट और लाइव डेमो।" href="/theming/" />
+</CardGrid>
+
+## टाइप, आकार और आइकन
+
+<CardGrid>
+  <LinkCard title="प्रोडक्ट में टाइप" description="फ़ेस और भूमिकाएँ, सेल्फ़-होस्टेड CSS, टाइप-स्केल टोकन और मोनो से जुड़ा निर्णय।" href="/specs/ui-brand-spec/typography/" />
+  <LinkCard title="आकार, स्पेसिंग और एलिवेशन" description="रेडियस, बॉर्डर, शैडो, स्पेसिंग स्केल और मोशन के मान।" href="/specs/ui-brand-spec/shape-and-spacing/" />
+  <LinkCard title="आइकनोग्राफ़ी" description="आइकन सेट, आकार और उसे इस्तेमाल करने के नियम।" href="/specs/ui-brand-spec/icons/" />
+  <LinkCard title="मोशन" description="अवधियाँ, ईज़िंग और दूरियाँ, और उनसे बना हर एनिमेशन।" href="/motion/tokens/" />
+</CardGrid>
+
+## संबंधित
+
+- ये मान जिस ब्रैंड से आते हैं: [रंग](/hi/brand/colour/) और [टाइपोग्राफ़ी](/hi/brand/typography/)।
+- डार्क पैलेट ऐसा क्यों दिखता है: [सीखे गए सबक](/lessons-learned/)।
+- कंपोनेंट बुनियाद का इस्तेमाल कैसे करते हैं: [कंपोनेंट और पैटर्न](/hi/ux/introduction/)।
+
+## पोर्टेबल टोकन और एक्सेसिबिलिटी
+
+[टोकन आर्किटेक्चर](/tokens/architecture/) · [भूमिका और इस्तेमाल से खोजें](/tokens/reference/#find-a-token-by-purpose) · [इस्तेमाल की पूरी तालिका](/tokens/usage/) · [कंट्रास्ट मैट्रिक्स](/tokens/contrast-matrix/) · [प्लैटफ़ॉर्म एक्सपोर्ट और चेकसम](/downloads/) · [एक्सेसिबिलिटी](/foundations/accessibility/)
+
+यह पेज अंग्रेज़ी से अनुवादित है। Space Works डिज़ाइन सिस्टम का बाक़ी डॉक्यूमेंटेशन अंग्रेज़ी में है: [English](/foundations/)।
