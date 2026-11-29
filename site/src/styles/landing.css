@@ -26,13 +26,14 @@
 .sw-land-logo { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; flex-shrink: 0; color: rgb(var(--color-ink)); }
 .sw-land-logo svg[role='img'] { max-width: 7.5rem; }
 .sw-land-nav { display: none; align-items: center; gap: 4px; margin-left: 8px; }
-@media (min-width: 900px) { .sw-land-nav { display: flex; } }
-.sw-land-nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 10px; font-weight: 600;
+/* From 1024 px: below that the longest translated labels (Malayalam) push the theme toggle off the bar. */
+@media (min-width: 1024px) { .sw-land-nav { display: flex; } }
+.sw-land-nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; border-radius: 10px; font-weight: 600;
   color: rgb(var(--color-muted)); transition: color var(--sw-dur-fast), background-color var(--sw-dur-fast); }
 .sw-land-nav-link:hover { color: rgb(var(--color-ink)); background: rgb(var(--color-hover)); }
 .sw-land-tools { margin-left: auto; display: flex; align-items: center; gap: 8px; }
 .sw-land-menu { position: relative; }
-@media (min-width: 900px) { .sw-land-menu { display: none; } }
+@media (min-width: 1024px) { .sw-land-menu { display: none; } }
 .sw-land-menu summary { list-style: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; cursor: pointer;
   border: 1px solid rgb(var(--color-outline)); border-radius: 999px; background: rgb(var(--color-panel)); color: rgb(var(--color-ink)); }
 .sw-land-menu summary::-webkit-details-marker { display: none; }
@@ -58,7 +59,7 @@
   mask-image: url('/kit/logo/symbol-one-colour-ink.svg'), linear-gradient(90deg, #000, transparent 30%, transparent 70%, #000);
   -webkit-mask-size: 172px 160px, 100% 100%; mask-size: 172px 160px, 100% 100%;
   -webkit-mask-repeat: repeat, no-repeat; mask-repeat: repeat, no-repeat; -webkit-mask-composite: source-in; mask-composite: intersect; }
-:root.dark .sw-land-pattern { background-color: rgb(var(--color-muted)); opacity: 0.06; }
+:root.dark .sw-land-pattern { background-color: rgb(var(--color-ink)); opacity: 0.09; } /* the same as spaceworkslabs.tech */
 @media (max-width: 767px) { .sw-land-pattern { -webkit-mask-size: 120px 112px, 100% 100%; mask-size: 120px 112px, 100% 100%; opacity: 0.035; } }
 .sw-land-hero-copy { display: grid; justify-items: center; gap: 24px; text-align: center; }
 .sw-land-badge { display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; font-size: 0.8125rem; font-weight: 600;
@@ -164,8 +165,9 @@
 /* Footer. */
 .sw-land-footer { margin-top: 24px; padding-block: 48px; border-top: 1px solid rgb(var(--color-line)); }
 .sw-land-footer-grid { display: grid; gap: 24px; }
-@media (min-width: 768px) { .sw-land-footer-grid { grid-template-columns: minmax(0, 1fr) auto; align-items: start; } }
-.sw-land-footer-note { max-width: 32rem; line-height: 1.7; color: rgb(var(--color-muted)); font-size: 0.9375rem; }
+/* The note keeps a readable column of its own; the links wrap in the rest of the row (one column below 1024 px). */
+@media (min-width: 1024px) { .sw-land-footer-grid { grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr); gap: 24px 64px; align-items: start; } }
+.sw-land-footer-note { max-width: 40rem; line-height: 1.7; color: rgb(var(--color-muted)); font-size: 0.9375rem; text-wrap: pretty; overflow-wrap: break-word; }
 .sw-land-footer-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 .sw-land-footer-link { display: inline-flex; align-items: center; min-height: 36px; color: rgb(var(--color-muted)); transition: color var(--sw-dur-fast); }
 .sw-land-footer-link:hover { color: rgb(var(--color-ink)); }
@@ -203,7 +205,10 @@
 .sw-land-faq + .sw-land-actions { margin-top: 32px; }
 
 /* Language switcher: every landing page, each named in its own language; never an automatic redirect. */
-.sw-land-langs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-top: 32px; padding-top: 24px; border-top: 1px solid rgb(var(--color-line)); }
-.sw-land-langs-title { font-weight: 700; margin-right: 8px; }
+/* The rule sits on the inner row so it lines up with the content edge, not the wrap's padding. */
+.sw-land-langs-wrap { margin-top: 32px; }
+.sw-land-langs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; padding-top: 24px; border-top: 1px solid rgb(var(--color-line)); }
+.sw-land-langs-title { flex-basis: 100%; font-weight: 700; color: rgb(var(--color-ink)); }
+@media (min-width: 768px) { .sw-land-langs-title { flex-basis: auto; margin-right: 12px; } }
 .sw-land-langs [aria-current='page'] { color: rgb(var(--color-ink)); font-weight: 700; }
 .sw-land :is(#who, #tinkerspace, #faq) .sw-land-actions { justify-content: flex-start; }
