@@ -207,6 +207,14 @@ site-search > button[data-open-modal] kbd {
   box-shadow: inset -1px 0 0 var(--sl-color-hairline);
 }
 
+/* Phones (DS-14 QA): a table of four to six columns (the comparisons on /compare/) squeezed every cell to a
+   word or two per line; its cells keep a readable width and the table scrolls sideways inside itself instead. */
+@media (max-width: 49.99rem) {
+  .sl-markdown-content table:has(tr > :nth-child(4)):not(:has(tr > :nth-child(7))) :is(th, td) {
+    min-width: 8rem;
+  }
+}
+
 .sl-markdown-content th {
   color: var(--sl-color-text-accent);
   font-size: 0.8125rem;
@@ -580,4 +588,11 @@ footer a, .sw-page-text > a { min-height: 24px; }
   .sl-menu-button { padding: 8px; }
   .sl-menu-button svg { width: 24px; height: 24px; flex: none; }
   .sl-link-button { flex-wrap: wrap; padding-inline: 0.75rem; }
+}
+
+/* Language picker (DS-14 QA): Starlight fixes the select at 7em, which cut "简体中文" and "Bahasa Indonesia" to an
+   ellipsis. The select sizes to the chosen language instead (to its longest option where field-sizing is unsupported). */
+starlight-lang-select select {
+  width: auto;
+  field-sizing: content;
 }

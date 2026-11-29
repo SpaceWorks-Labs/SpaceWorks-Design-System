@@ -444,10 +444,10 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
           <a href={repo} class="sw-land-footer-link" rel="noreferrer noopener">GitHub</a>
         </nav>
       </div>
-      <nav aria-label={t.ui.lang} class="sw-land-wrap sw-land-langs">
+      <div class="sw-land-wrap sw-land-langs-wrap"><nav aria-label={t.ui.lang} class="sw-land-langs">
         <span class="sw-land-langs-title">{t.ui.lang}</span>
         {alternates.map((a) => <a href={a.path} hreflang={a.hreflang} lang={a.lang} class="sw-land-footer-link" aria-current={a.code === code ? 'page' : undefined}>{a.label}</a>)}
-      </nav>
+      </nav></div>
     </footer>
 
     <script>
