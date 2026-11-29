@@ -16,6 +16,7 @@ export const PAGES = [
   ['tokens', '/tokens/reference/'], ['colour', '/brand/colour/'], ['logo', '/brand/logo/'],
   ['motion', '/motion/principles/'], ['overlays', '/motion/overlays/'], ['accessibility', '/foundations/accessibility/'],
   ['adoption', '/adoption/'], ['current-rules', '/current-rules/'], ['decisions', '/decisions/'],
+  ['tinkerspace', '/tinkerspace/'], ['compare', '/compare/'], ['home-ml', '/ml/'],
 ];
 const SIZES = [['desktop', 1440], ['phone', 390]];
 const out = join(ROOT, 'screenshots/site');
