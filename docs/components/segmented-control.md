@@ -1,6 +1,6 @@
 ---
 title: SegmentedControl
-description: Choose two or three mutually exclusive views of the same object.
+description: "Space Works segmented control guidance: choose between two or three mutually exclusive views of one object, with states, tokens, keyboard use and code."
 ---
 
 # SegmentedControl
@@ -104,7 +104,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `SegmentedControl({label,value,options:[{value,label}],onChange,fullWidth=false})`. Caller controls value and renders the corresponding content. It does not assign a panel role, URL or fetch state.
 
-**App source, reference only:** [frontend/src/components/ui/SegmentedControl.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/SegmentedControl.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: useRovingFocus.ts.
+**App source, reference only:** [frontend/src/components/ui/SegmentedControl.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/SegmentedControl.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: useRovingFocus.ts.
 
 ```tsx
 <SegmentedControl label='Inventory view' value={view}

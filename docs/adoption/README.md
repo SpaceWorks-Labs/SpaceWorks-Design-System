@@ -1,6 +1,6 @@
 ---
 title: Adopt Space Works in a new product
-description: Choose a platform, pin a design-system release and build the first screen.
+description: "Choose a platform for a new Space Works product, pin a reviewed design-system release and build the first screen in HTML, React, Compose or SwiftUI."
 ---
 # Adopt Space Works in a new product
 

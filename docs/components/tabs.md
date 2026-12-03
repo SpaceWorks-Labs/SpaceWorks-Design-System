@@ -1,6 +1,6 @@
 ---
 title: Tabs
-description: Switch between related sections while exposing which section is current.
+description: "Space Works tabs guidance: switch between related sections while showing which one is current, with keyboard support, states, tokens and code."
 ---
 
 # Tabs
@@ -102,7 +102,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `Tabs({tabs,activeKey,label='Page sections',onChange?,children?})`. Tab = {key,label,href?,count?}; no disabled prop. Panel mode creates IDs/controls/label relationships. The onChange callback must update activeKey and children; route mode needs a valid href for every tab.
 
-**App source, reference only:** [frontend/src/components/ui/Tabs.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/Tabs.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: useRovingFocus.ts.
+**App source, reference only:** [frontend/src/components/ui/Tabs.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/Tabs.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: useRovingFocus.ts.
 
 ```tsx
 <Tabs tabs={[{ key: 'details', label: 'Details', href: '/items/1/details' },

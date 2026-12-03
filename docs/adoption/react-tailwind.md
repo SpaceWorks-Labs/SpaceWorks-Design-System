@@ -1,6 +1,6 @@
 ---
 title: React and Tailwind first screen
-description: Build a standalone React inventory example without importing SpaceWorks application modules.
+description: "Build a standalone React and Tailwind inventory screen with Space Works tokens, fonts and logo, pinned dependencies and no imports from the product app."
 ---
 # React and Tailwind first screen
 

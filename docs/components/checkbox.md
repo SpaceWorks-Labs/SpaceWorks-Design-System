@@ -1,6 +1,6 @@
 ---
 title: Checkbox
-description: Choose independent options, give required consent or select rows in a table.
+description: "Space Works checkbox guidance: choose independent options, give required consent or select table rows, with states, tokens, accessibility and code."
 ---
 
 # Checkbox
@@ -103,7 +103,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** Native input `checked`, `defaultChecked`, `onChange(event.target.checked)`, disabled, required, name/value and aria-describedby. Set the DOM `indeterminate` property with a ref for mixed state, as DataTable does. Native readOnly does not lock a checkbox. DataTable selectedIds/onSelectionChange are controlled.
 
-**App source, reference only:** [frontend/src/components/ui/DataTable.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/DataTable.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ListColumns.tsx.
+**App source, reference only:** [frontend/src/components/ui/DataTable.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/DataTable.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ListColumns.tsx.
 
 ```tsx
 <label className='flex min-h-11 items-center gap-2'>

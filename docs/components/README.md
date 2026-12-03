@@ -1,6 +1,6 @@
 ---
 title: Components
-description: Find Space Works controls by name, category and implementation status.
+description: "Find every Space Works component by name, category, source pattern ID and implementation status, from Button to Toast, with links to the full guidance."
 ---
 # Components
 

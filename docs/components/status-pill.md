@@ -1,6 +1,6 @@
 ---
 title: StatusPill
-description: Name a record’s status with a compact, supplementary colour cue.
+description: "Space Works status pill guidance: name a record’s status with a compact, supplementary colour cue, with tones, tested colour pairs, tokens and code."
 ---
 
 # StatusPill
@@ -104,7 +104,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `StatusPill({label,tone='neutral',icon?,children?})`. Icon defaults by tone and is always rendered through Icon; blank trimmed label falls back to translated Unknown, unless truthy children override. No onClick, selected, disabled or pending props exist.
 
-**App source, reference only:** [frontend/src/components/ui/StatusPill.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/StatusPill.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: tones.ts.
+**App source, reference only:** [frontend/src/components/ui/StatusPill.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/StatusPill.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: tones.ts.
 
 ```tsx
 <StatusPill label='Available' tone='success' />

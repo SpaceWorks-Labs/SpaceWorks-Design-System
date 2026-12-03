@@ -1,6 +1,6 @@
 ---
 title: Deprecation and removal
-description: Give consumers a replacement, a minimum notice period and a reviewable migration.
+description: "How Space Works deprecates and removes design-system parts: a replacement, a minimum notice period, a named migration owner and a reviewable migration."
 ---
 # Deprecation and removal
 

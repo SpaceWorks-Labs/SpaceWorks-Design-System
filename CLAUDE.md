@@ -29,7 +29,10 @@ DS-11; there is no GitHub Pages copy). `CLAUDE.md` is an exact copy of this file
   `site/src/i18n/landing/<code>.json` (same shape as `en.json`); translated core pages live in
   `site/src/content/docs/<code>/`. Change an English core page or landing string and update every language in the same
   commit (`site/scripts/check-i18n.mjs`). Untranslated pages fall back to English, `noindex` with an English canonical
-  (`site/src/routeData.ts`); `hreflang` lists real translations only.
+  (`site/src/routeData.ts`); `hreflang` lists real translations only. Since v2.7.3 (DS-15) those fallbacks are not
+  published: `site/scripts/drop-fallbacks.mjs` removes them after the build, menus link the English page, and
+  `site/worker.js` 301-redirects an old `/<code>/<page>/` address to English. Markdown copies send a canonical `Link`
+  header to their HTML page (`site/scripts/write-markdown.mjs`).
 - SEO, GEO and AEO match the website: the JSON-LD uses the website's `@id`s (`site/scripts/seo.mjs`); a page's FAQPage
   is generated from the `### ` questions under a `<!-- faq -->` marker; every indexable page gets `<page>/index.md`
   (`site/scripts/write-markdown.mjs`). Titles 30–60 and descriptions 120–160 characters. Everything about the Space

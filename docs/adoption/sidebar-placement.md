@@ -1,6 +1,6 @@
 ---
 title: Batch 1C sidebar placement
-description: Exact page routes, sidebar hierarchy and asset handoff for publication batch 3.
+description: "The batch 1C integration request: exact routes, sidebar hierarchy and asset handoff for the 35 new adoption, foundation and component documentation pages."
 ---
 # Batch 1C sidebar placement
 

@@ -100,7 +100,8 @@ only when `VERSION` is new**.
 Every merge or push to `main` raises `VERSION` strictly. Strings that must match: `SPECTACULAR_SETTINGS["VERSION"]`,
 `info.version` in the OpenAPI snapshot, and the README badge. `sh scripts/bump-version.sh <new-version>` updates
 them, creates `docs/release-<version>.md` from a template and runs the check. Releases so far: 0.9.1, 0.9.2,
-0.9.3 (latest published); 0.12.0 is prepared.
+0.9.3 (latest published); 0.12.0 is prepared. (2026-12-03: the product is now presented as Space Works 1.0;
+`VERSION` reads 1.0.0 on `dev`.)
 
 ### Other files
 

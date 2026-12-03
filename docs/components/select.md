@@ -1,6 +1,6 @@
 ---
 title: Select
-description: Choose one value from a compact list of known options.
+description: "Space Works select guidance: choose one value from a compact list of known options with a native control, plus states, tokens, accessibility and code."
 ---
 
 # Select
@@ -102,7 +102,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** Native `value/defaultValue`, `onChange(event.target.value)`, name, required and disabled. LanguageSwitcher takes variant ('menu'|'select') and optional onPersist(code|null):Promise; it persists browser language first and reports account-persistence failure. Native select has no readOnly.
 
-**App source, reference only:** [frontend/src/components/shell/LanguageSwitcher.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/shell/LanguageSwitcher.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ListColumns.tsx.
+**App source, reference only:** [frontend/src/components/shell/LanguageSwitcher.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/shell/LanguageSwitcher.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ListColumns.tsx.
 
 ```tsx
 <Field label='Density'><select className='desk-input' value={density}

@@ -1,6 +1,6 @@
 ---
 title: Starter verification
-description: Actual source, build and browser evidence for batch 1C with explicit limits.
+description: "Source, build and browser evidence for the batch 1C starters and documentation, with the limits stated plainly and no WCAG conformance claim for the app."
 ---
 # Starter verification
 

@@ -1,6 +1,6 @@
 ---
 title: EmptyState
-description: Explain why expected content is absent and point to the next useful step.
+description: "Space Works empty state guidance: explain why expected content is absent and point to the next useful step, with variants, content rules and code."
 ---
 
 # EmptyState
@@ -104,7 +104,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `EmptyStateProps = {message:string,action?:Action} | {title:string,description?:string,action?:ReactNode}`. Presence of message chooses the current branch: paragraph role=status plus optional ActionControl. Legacy branch renders an h3 and description. No loading/error/offline props exist.
 
-**App source, reference only:** [frontend/src/components/ui/EmptyState.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/EmptyState.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
+**App source, reference only:** [frontend/src/components/ui/EmptyState.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/EmptyState.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
 
 ```tsx
 <EmptyState message='No items match your filters. Clear filters above to see all inventory.'

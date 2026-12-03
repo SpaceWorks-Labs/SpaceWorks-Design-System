@@ -1,5 +1,5 @@
 // SEO, GEO and AEO guard for the built site (run by `npm run build` through check:integration). It fails the build on
-// regressions that cost indexing or AI citations, and warns on content issues that come from the source docs.
+// regressions that cost indexing or AI citations, including title and description lengths, and warns on heading counts.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { base, origin } from './site-base.mjs';
@@ -87,11 +87,13 @@ for (const page of pages) {
   // Titles are unique within a language; a translation may keep the English title (hreflang ties them together).
   const lang = page.match(localeRe)?.[1] || 'en';
   if (title) titles.set(`${lang}\u0000${title}`, [...(titles.get(`${lang}\u0000${title}`) || []), page]);
-  // Translated pages and the landing pages are written here and must fit; generated pages inherit their source's text.
-  const strict = translatedPage || page === 'index.html' || /^(tinkerspace|compare|makerspace-management)\//.test(page);
+  // Every indexable page must fit: 30-60 characters for the title, 120-160 for the description (50-160 in Japanese and
+  // Chinese, which say more per character). Generated pages get theirs from the source front matter or the sync scripts.
+  // (Until v2.7.3, 2026-12-03, only translated and landing pages failed here; the generated pages only warned.)
   const cjk = /^(ja|zh)\//.test(page);
-  if (title && (title.length < 30 || title.length > 60)) (strict ? failures : warnings).push(`${page}: title is ${title.length} characters (30-60)`);
-  if (description && (description.length < (cjk ? 50 : 120) || description.length > 160)) (strict ? failures : warnings).push(`${page}: description is ${description.length} characters (aim for 120-160)`);
+  const titleText = title && decode(title), descriptionText = description && decode(description);
+  if (titleText && (titleText.length < 30 || titleText.length > 60)) failures.push(`${page}: title is ${titleText.length} characters (30-60)`);
+  if (descriptionText && (descriptionText.length < (cjk ? 50 : 120) || descriptionText.length > 160)) failures.push(`${page}: description is ${descriptionText.length} characters (120-160)`);
   const h1 = (html.replace(/\sdata-code="[^"]*"/g, '').match(/<h1[\s>]/g) || []).length; // code-copy buttons hold sample HTML
   if (h1 !== 1) warnings.push(`${page}: ${h1} <h1> elements`);
 }

@@ -1,6 +1,6 @@
 ---
 title: iOS SwiftUI starter
-description: Map a pinned kit to native colour, Dynamic Type, fonts, controls and safe areas.
+description: "iOS SwiftUI starter for Space Works: map a pinned kit to native colour, Dynamic Type, bundled fonts, controls and safe areas, then build it in Xcode."
 ---
 # iOS SwiftUI starter
 

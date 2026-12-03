@@ -3,6 +3,15 @@
 import { kitUrl } from './kit-url';
 import DownloadLink from './DownloadLink.astro';
 
+// Intrinsic size from each master's viewBox (src/assets/kit/ is the build-time copy of logo/), so the browser reserves
+// the space before the image loads.
+const masters = import.meta.glob('../assets/kit/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const sizeOf = (file: string) => {
+  const box = masters[`../assets/kit/${file}.svg`]?.match(/viewBox="[\d.\s-]*?\s([\d.]+)\s+([\d.]+)"/);
+  if (!box) throw new Error(`LogoGallery: no viewBox in logo/${file}.svg`);
+  return { width: Math.round(Number(box[1])), height: Math.round(Number(box[2])) };
+};
+
 const logos = [
   { file: 'lockup-stacked', name: 'Primary', use: 'Symbol + two-line wordmark', surface: 'white' },
   { file: 'lockup-horizontal', name: 'Horizontal', use: 'Narrow headers', surface: 'citron' },
@@ -22,7 +31,7 @@ const logos = [
     logos.map((l) => (
       <figure class="sw-logo">
         <div class={`sw-logo__stage sw-surface--${l.surface}`}>
-          <img src={kitUrl(`logo/${l.file}.svg`)} alt={`Space Works ${l.name.toLowerCase()} logo`} loading="lazy" />
+          <img src={kitUrl(`logo/${l.file}.svg`)} alt={`Space Works ${l.name.toLowerCase()} logo`} {...sizeOf(l.file)} loading="lazy" />
         </div>
         <figcaption>
           <span>

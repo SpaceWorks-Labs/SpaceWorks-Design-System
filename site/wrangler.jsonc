@@ -1,16 +1,22 @@
 // Cloudflare Workers Static Assets: the site is fully prerendered, so the Worker only serves site/dist.
 // This is the only host: https://system.spaceworkslabs.tech. `npm run build`, then `npm run preview` or `npm run deploy`.
 // The workers.dev and preview URLs stay on for checks; public/_headers marks them noindex.
+// worker.js runs only for addresses with no built file: it redirects untranslated /<code>/ pages to English (DS-15).
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "spaceworks-design-system",
+  "main": "./worker.js",
   "compatibility_date": "2026-11-19",
+  // Browser navigations to a missing page must still reach worker.js (for the redirect), not the 404 page first.
+  "compatibility_flags": ["assets_navigation_has_no_effect"],
   "workers_dev": true,
   "preview_urls": true,
   "routes": [{ "pattern": "system.spaceworkslabs.tech", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  "observability": { "enabled": true, "traces": { "enabled": true } }
 }

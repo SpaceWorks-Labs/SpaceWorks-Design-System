@@ -3,6 +3,8 @@
 // BreadcrumbList, and an FAQPage built from the page's `<!-- faq -->` section. It also owns the language signals:
 // reciprocal hreflang only between real translations (scripts/locales.mjs), and English fallback pages in other
 // languages are noindex with their canonical on the English page, so only real pages reach search and AI answers.
+// Since v2.7.3 the fallback pages are not published (scripts/drop-fallbacks.mjs, decision DS-15): menus in another
+// language link an untranslated page at its English address, and the old address redirects there (worker.js).
 import { execFileSync } from 'node:child_process';
 import { existsSync, statSync } from 'node:fs';
 import { defineRouteMiddleware, type StarlightRouteData } from '@astrojs/starlight/route-data';
@@ -54,6 +56,18 @@ export const onRequest = defineRouteMiddleware((context) => {
   const slug = route.locale ? local.replace(new RegExp(`^/${route.locale}(?=/)`), '') : local;
   const englishUrl = abs(slug);
   const { title, description } = route.entry.data;
+
+  if (route.locale) {
+    const prefix = `${baseUrl}/${route.locale}/`;
+    const english = (href: string) => {
+      if (!href.startsWith(prefix)) return href;
+      const path = href.slice(prefix.length - 1);
+      return versionsOf(path).some((v) => v.locale.code === route.locale) ? href : `${baseUrl}${path}`;
+    };
+    const relink = (entries: Entry[]) => entries.forEach((e) => (e.type === 'link' ? (e.href = english(e.href)) : relink(e.entries)));
+    relink(route.sidebar);
+    for (const link of [route.pagination.prev, route.pagination.next]) if (link) link.href = english(link.href);
+  }
 
   // Starlight lists every locale as an alternate on every page; replace that with real translations only, and drop
   // its robots/og:locale defaults so each appears once.

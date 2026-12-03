@@ -8,20 +8,18 @@ import { cpSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { MOTION_SCENES } from '../../scripts/motion-scenes.mjs';
 
-// A search-result description: whole sentences up to about 160 characters (a short first sentence such as "Loading
-// placeholders and progress." takes the next one too), otherwise the text cut at a word boundary.
+// A search-result description of 120-160 characters: whole sentences while they fit (a short first sentence such as
+// "Loading placeholders and progress." takes the next one too), otherwise the text cut at a word boundary with "…".
 const metaDescription = (text) => {
   const clean = text.replace(/‵/g, '').replace(/\s+/g, ' ').trim();
   const sentences = clean.match(/.+?[.!?](?=\s|$)/g) ?? [clean];
-  const cut = () => `${clean.slice(0, 157).replace(/\s+\S*$/, '').replace(/[;,:]$/, '')}…`;
+  const cut = () => `${clean.slice(0, 158).replace(/\s+\S*$/, '').replace(/[;,:]$/, '')}…`;
   let out = sentences[0].trim();
-  if (out.length > 165) return cut();
   for (const next of sentences.slice(1)) {
-    if (out.length >= 70) break;
-    if (`${out} ${next.trim()}`.length > 165) return cut();
+    if (out.length >= 120) break;
     out = `${out} ${next.trim()}`;
   }
-  return out;
+  return out.length > 160 || (out.length < 120 && clean.length > out.length) ? cut() : out;
 };
 
 export const KIT_FAMILIES = [
@@ -59,6 +57,6 @@ export function syncMotionKit({ root, kit, docsDir, repo, prepare, splitTitle })
   const { title: it, body: ib } = splitTitle(index, 'Motion kit');
   writeFileSync(
     join(docsDir, 'motion', 'kit.md'),
-    `---\ntitle: "${it.replace(/"/g, '\\"')}"\ndescription: Every animation in Space Works, which folder holds its reusable copy, where the app uses it and why.\nsidebar: { order: 5, label: "Every animation" }\neditUrl: ${repo}/edit/main/motion/README.md\n---\n\n${prepare(ib, 'motion')}`,
+    `---\ntitle: "${it.replace(/"/g, '\\"')}"\ndescription: \"Every animation in Space Works as a reusable template: which kit folder holds its CSS, demo and React copies, where the app uses it and why it exists.\"\nsidebar: { order: 5, label: "Every animation" }\neditUrl: ${repo}/edit/main/motion/README.md\n---\n\n${prepare(ib, 'motion')}`,
   );
 }

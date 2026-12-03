@@ -1,6 +1,6 @@
 ---
 title: Patterns and layouts
-description: Stable names for every P1–P30 pattern and L1–L10 layout.
+description: "Stable names for every Space Works UX pattern P1–P30 and layout L1–L10, each linked to its original spec heading and to the components it composes."
 ---
 # Patterns and layouts
 

@@ -1,6 +1,6 @@
 ---
 title: Menu
-description: Reveal a small set of secondary actions for the current context.
+description: "Space Works menu guidance: reveal a small set of secondary actions for the current context, with keyboard support, motion, states, tokens and code."
 ---
 
 # Menu
@@ -104,7 +104,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `OverflowMenu({actions,label='More actions',className='',mobileActions=[],showLabel=false})`, using shared Action fields. Empty action arrays render null. Disabled/pending items expose aria-disabled/aria-busy, remain focusable during menu traversal, and guard click. Menu closes before action/confirmation.
 
-**App source, reference only:** [frontend/src/components/ui/OverflowMenu.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/OverflowMenu.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: useRovingFocus.ts.
+**App source, reference only:** [frontend/src/components/ui/OverflowMenu.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/OverflowMenu.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: useRovingFocus.ts.
 
 ```tsx
 <OverflowMenu label='More actions for Drill press' actions={[

@@ -1,6 +1,6 @@
 ---
 title: TextField and SearchField
-description: Collect editable text or a search query with a persistent label.
+description: "Space Works text field guidance: collect editable text or a search query with a persistent label, plus help text, errors, states, tokens and code."
 ---
 
 # TextField and SearchField
@@ -105,7 +105,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `Field({label,hint?,error?,className?,children})` clones one valid non-Fragment child to supply label/error/hint relationships; custom children must forward them to the input. `SearchField` forwards a ref and native input attributes except type/size, fixes type='search', supports value/defaultValue/onChange, disabled/readOnly and the variants above. No standalone TextField export exists.
 
-**App source, reference only:** [frontend/src/components/ui/Field.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/Field.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: SearchField.tsx, SearchField.css.
+**App source, reference only:** [frontend/src/components/ui/Field.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/Field.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: SearchField.tsx, SearchField.css.
 
 ```tsx
 <Field label='Search inventory' hint='Search by name or code' error={error}>

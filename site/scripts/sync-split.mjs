@@ -120,7 +120,7 @@ export function syncSplits({ root, docsDir, repo, prepare }) {
       const fm = [
         '---',
         `title: ${yaml(c.title)}`,
-        `description: ${yaml(c.overview ? doc.description : c.part.description ? `${c.title}: ${c.part.description}.` : `${c.title}, part of ${docTitle}.`)}`,
+        `description: ${yaml(c.overview ? doc.description : c.part.meta ?? (c.part.description ? `${c.title}: ${c.part.description}.` : `${c.title}, part of ${docTitle}.`))}`,
         `sidebar: { label: ${yaml(c.overview ? doc.overviewLabel ?? 'Overview' : c.part.label ?? c.title)} }`,
         `editUrl: ${edit}`,
         // A contents column with fewer than two entries adds nothing; the page gets the full width instead.

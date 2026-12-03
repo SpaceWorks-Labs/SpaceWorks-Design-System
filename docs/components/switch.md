@@ -1,6 +1,6 @@
 ---
 title: Switch
-description: Represent a setting that is on or off, with a stable name and one clear way to save it.
+description: "Space Works switch guidance: represent a setting that is on or off, with a stable name and one clear way to save it, plus states, tokens and code."
 ---
 
 # Switch
@@ -102,7 +102,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** Native `checked`, `onChange(event.target.checked)`, disabled, id and aria-describedby; role='switch'. CommunityPolicySettings holds a draft, derives changed fields and submits them through a mutation. Native readOnly has no effect. No indeterminate state belongs on a switch.
 
-**App source, reference only:** [frontend/src/features/community/settings/CommunityPolicySettings.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/features/community/settings/CommunityPolicySettings.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
+**App source, reference only:** [frontend/src/features/community/settings/CommunityPolicySettings.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/features/community/settings/CommunityPolicySettings.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
 
 ```tsx
 <label className='flex min-h-11 items-center gap-3'>

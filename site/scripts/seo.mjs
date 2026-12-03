@@ -17,7 +17,8 @@ export const ids = {
   founder: `${productSite}#founder`,
   tinkerspace: `${productSite}#tinkerspace-kochi`,
   tinkerhub: `${productSite}#tinkerhub`,
-  product: `${productSite}#software`,
+  // The website defines the software once, on its platform page.
+  product: `${productSite}platform/#software`,
 };
 export const creator = {
   name: 'Shaan Shoukath',
