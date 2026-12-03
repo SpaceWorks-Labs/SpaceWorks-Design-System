@@ -46,7 +46,7 @@ export function applyIndexingPolicy({ site, pageRoutes }) {
   const aiBots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot',
     'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'meta-externalagent', 'CCBot', 'Amazonbot',
     'DuckAssistBot', 'MistralAI-User'];
-  const rules = `Content-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: ${base}/\nAllow: ${base}/kit/icons/\nAllow: ${base}/kit/fonts/\nAllow: ${base}/kit/motion/\nAllow: ${base}/kit/logo/\nAllow: ${base}/kit/screenshots/\nDisallow: ${base}/kit/\nDisallow: ${base}/examples/\nDisallow: ${base}/thumbs/\n`;
+  const rules = `Content-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: ${base}/\nAllow: ${base}/kit/icons/\nAllow: ${base}/kit/fonts/\nAllow: ${base}/kit/motion/\nDisallow: ${base}/kit/motion/*/demo.html\nAllow: ${base}/kit/logo/\nAllow: ${base}/kit/screenshots/\nDisallow: ${base}/kit/\nDisallow: ${base}/examples/\nDisallow: ${base}/thumbs/\n`;
   writeFileSync(join(pub, 'robots.txt'), `# Search engines, AI answer engines and AI agents are welcome to read, cite and learn from the documentation.\n`
     + `# Raw kit downloads, examples and thumbnails stay out of indexes; the documentation is the canonical entry point.\n\n`
     + aiBots.map((b) => `User-agent: ${b}\n`).join('') + rules + `\nUser-agent: *\n${rules}\nSitemap: ${origin}${base}/sitemap.xml\n`);
