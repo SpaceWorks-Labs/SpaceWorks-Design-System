@@ -24,7 +24,7 @@ changes.
   fold it into the page instead of crawling it as a duplicate.
 - **Rendering for search engines.** `robots.txt` now allows `/kit/fonts/`, `/kit/motion/`, `/kit/logo/` and
   `/kit/screenshots/`: every page loads files from them, and blocking them kept crawlers from rendering pages as
-  readers see them. Raw downloads, examples and thumbnails stay excluded.
+  readers see them. Raw downloads, examples, thumbnails and the standalone motion demos stay excluded.
 - **One software entity.** The structured data names the Space Works software by the website's own identifier,
   `https://spaceworkslabs.tech/platform/#software`, instead of one the website never defined.
 - **Broken source links.** The component pages linked the product's `main` branch, where `Tabs.tsx`, `StatusPill.tsx`,
