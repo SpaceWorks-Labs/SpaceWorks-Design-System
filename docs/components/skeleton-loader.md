@@ -1,6 +1,6 @@
 ---
 title: Skeleton / Loader
-description: Show that requested content is pending without inventing data or completion.
+description: "Space Works skeleton loader guidance: show that requested content is pending without inventing data or completion, with motion, tokens and code."
 ---
 
 # Skeleton / Loader
@@ -104,7 +104,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** Skeleton and SkeletonRows are aria-hidden artwork wrappers/cells; callers supply the single loading announcement. ProgressBar requires a value fraction and label; no indeterminate flag exists. Use native progress without value or a named status for unknown progress. Do not pass fabricated percentages.
 
-**App source, reference only:** [frontend/src/components/ui/Skeleton.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/Skeleton.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: Spinner.tsx, ProgressBar.tsx, ../BoxSpinner.tsx.
+**App source, reference only:** [frontend/src/components/ui/Skeleton.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/Skeleton.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: Spinner.tsx, ProgressBar.tsx, ../BoxSpinner.tsx.
 
 ```tsx
 <section aria-busy={loading} aria-label='Inventory'>

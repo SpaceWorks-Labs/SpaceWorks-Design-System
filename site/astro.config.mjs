@@ -41,7 +41,7 @@ export default defineConfig({
       },
       favicon: '/kit/icons/favicon.svg',
       // English at the root and ten more languages (decision DS-14), the same as the Space Works website. Core pages
-      // are translated under src/content/docs/<code>/; the rest fall back to English and are noindex (src/routeData.ts).
+      // are translated under src/content/docs/<code>/; the rest redirect to English (DS-15).
       defaultLocale: 'root',
       locales: {
         root: { label: 'English', lang: 'en' },
@@ -86,6 +86,7 @@ export default defineConfig({
         ThemeProvider: './src/components/ThemeProvider.astro',
         ThemeSelect: './src/components/ThemeSelect.astro',
         SiteTitle: './src/components/SiteTitle.astro',
+        LanguageSelect: './src/components/LanguageSelect.astro',
       },
       expressiveCode: {
         themes: ['github-light', 'github-dark'],
@@ -105,6 +106,8 @@ export default defineConfig({
           details:
             'This is the design system of Space Works (also written SpaceWorks, https://spaceworkslabs.tech/), free, open-source, self-hosted management software for makerspaces, hackerspaces, fab labs, tool libraries, school labs, hardware startups and personal workshops: inventory and QR tool lending, machines and 3D printing, events, bookings and memberships. TinkerSpace, the free 24/7 hackerspace run by TinkerHub in Kochi, Kerala, uses Space Works for its inventory, tool lending and machine management. Everything about the software (features, installation, documentation, comparisons) lives at https://spaceworkslabs.tech/; this site covers the design tokens, components, brand, motion and UX rules. Landing pages and core pages are also available in Spanish, Portuguese, French, German, Italian, Japanese, Simplified Chinese, Hindi, Indonesian and Malayalam.',
           promote: ['overview', 'makerspace-management', 'tinkerspace', 'compare'],
+          // Heading anchor links hold only the screen-reader label "Section titled …"; keep it out of every output.
+          customSelectors: { all: ['.sl-anchor-link'] },
         }),
       ],
       // Design System v2.0 information architecture (decision 385): start, brand, foundations, motion, components,

@@ -94,3 +94,6 @@ public/robots.txt
 build-batch3.log
 verification/
 .wrangler/
+
+# Staging folder of scripts/drop-fallbacks.mjs during a build
+.fallbacks-*/

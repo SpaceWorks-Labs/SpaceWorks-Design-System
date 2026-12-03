@@ -26,6 +26,7 @@ const sources = [
 ];
 const routeMap = Object.fromEntries(sources.map(s => [s.file, `/${s.route}/`]));
 routeMap['docs/design-changes-0.12.0.md'] = '/whats-new-v2/';
+routeMap['site/src/content/docs/overview.mdx'] = '/overview/';
 const norm = s => s.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]|--+/g, '-').replace(/…/g, '...').replace(/\s+/g, ' ').trim();
 function plain(n) {
   if (n.value !== undefined && !['html', 'yaml'].includes(n.type)) return n.value;

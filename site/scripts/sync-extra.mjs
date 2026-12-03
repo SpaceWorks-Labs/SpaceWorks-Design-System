@@ -69,6 +69,7 @@ export function syncExtra({ root, site, kit, assets }) {
     "motion/theme-reveal/README.md": "/motion/theme-reveal/",
     "motion/README.md": "/motion/kit/",
     "docs/decisions.md": "/decisions/",
+    "site/src/content/docs/overview.mdx": "/overview/",
     ...Object.fromEntries(KIT_FAMILIES.map(([slug]) => [`motion/${slug}/README.md`, `/motion/${slug}/`])),
   };
   const prepare = (source, baseDir) => {
@@ -89,7 +90,10 @@ export function syncExtra({ root, site, kit, assets }) {
           .split(/(`[^`]*`)/)
           .map((seg, i) => {
             if (i % 2) return seg;
-            seg = seg.replace(/http:\/\/localhost:\d+[^\s)]+/g, '`$&`');
+            // Local addresses (localhost, 127.0.0.1) only work on the reader's machine: show them as code, never as links.
+            seg = seg.replace(/<(https?:\/\/(?:localhost|127\.0\.0\.1)[^>\s]*)>/g, '$1');
+            seg = seg.replace(/\[([^\]]*)\]\((https?:\/\/(?:localhost|127\.0\.0\.1)[^)\s]*)\)/g, (all, text, url) => (text === url ? `\`${url}\`` : `${text} (\`${url}\`)`));
+            seg = seg.replace(/(?<![`\w/])https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?[^\s)`>]*/g, (url) => `\`${url.replace(/[.,;:]$/, '')}\`${url.match(/[.,;:]$/)?.[0] ?? ''}`);
             seg = seg.replace(/<(https?:\/\/[^>\s]+)>/g, '[$1]($1)').replace(/\{/g, '&#123;').replace(/\}/g, '&#125;');
             seg = seg.replace(/<(?![A-Za-z\/!])/g, '&lt;');
             return seg.replace(/\]\(([^)\s]+)\)/g, (all, href) => {
@@ -139,7 +143,7 @@ export function syncExtra({ root, site, kit, assets }) {
     file: 'docs/theming.md',
     out: 'theming.mdx',
     fallbackTitle: 'Theming',
-    frontmatter: 'description: How to switch Space Works between light, dark and system themes with the real tokens, with a live demo.',
+    frontmatter: 'description: "How to switch Space Works between light, dark and system themes with the real tokens: the token layer, the switch, React, artwork, contrast and a live demo."',
     intro:
       "import ThemeDemo from '../../components/ThemeDemo.astro';\n\nPick a theme and the sample UI re-themes with the real tokens. It is scoped to the demo, so the page around it keeps your own theme.\n\n<ThemeDemo />\n\n",
   });
@@ -159,7 +163,7 @@ export function syncExtra({ root, site, kit, assets }) {
     const rest = body;
     writeFileSync(
       join(docsDir, 'motion', 'box-open.mdx'),
-      `---\ntitle: Box-open loader\ndescription: "The Space Works loading animation, where the logo box opens flap by flap, in both themes and every size."\nsidebar: { order: 2 }\neditUrl: ${repo}/edit/main/motion/box-open/README.md\n---\n\nimport BoxOpenDemos from '../../../components/BoxOpenDemos.astro';\nimport MotionPreview from '../../../components/MotionPreview.astro';\n\nThe box from the logo opens flap by flap, holds open, folds shut and repeats. It is drawn from the logo's own paths, so it is on-brand in both themes. Use it everywhere something loads; never a generic spinner.\n\n<BoxOpenDemos />\n\n${prepare(rest, 'motion/box-open')}\n## Source\n\nThe loader files are copied from [\`motion/box-open/\`](${repo}/tree/main/motion/box-open) on every build: [\`box-open.css\`](${repo}/blob/main/motion/box-open/box-open.css), [\`box-open-markup.html\`](${repo}/blob/main/motion/box-open/box-open-markup.html) and a standalone [\`demo.html\`](${repo}/blob/main/motion/box-open/demo.html).\n`,
+      `---\ntitle: Box-open loader\ndescription: "The Space Works loading animation: the logo box opens flap by flap, holds and folds shut, with live demos in both themes, every size and copy-paste code."\nsidebar: { order: 2 }\neditUrl: ${repo}/edit/main/motion/box-open/README.md\n---\n\nimport BoxOpenDemos from '../../../components/BoxOpenDemos.astro';\nimport MotionPreview from '../../../components/MotionPreview.astro';\n\nThe box from the logo opens flap by flap, holds open, folds shut and repeats. It is drawn from the logo's own paths, so it is on-brand in both themes. Use it everywhere something loads; never a generic spinner.\n\n<BoxOpenDemos />\n\n${prepare(rest, 'motion/box-open')}\n## Source\n\nThe loader files are copied from [\`motion/box-open/\`](${repo}/tree/main/motion/box-open) on every build: [\`box-open.css\`](${repo}/blob/main/motion/box-open/box-open.css), [\`box-open-markup.html\`](${repo}/blob/main/motion/box-open/box-open-markup.html) and a standalone [\`demo.html\`](${repo}/blob/main/motion/box-open/demo.html).\n`,
     );
   }
 

@@ -1,6 +1,6 @@
 ---
 title: Pagination
-description: Move through a bounded result set with a clear position and range.
+description: "Space Works pagination guidance: move through a bounded result set with a clear position and range, with states, tokens, accessibility and code."
 ---
 
 # Pagination
@@ -102,7 +102,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `Pagination({page,totalPages,onChange,count?,pageSize?,disabled?})`. page is 1-based; count+pageSize are both needed for range. Previous/Next clamp callbacks within bounds. Caller owns fetching, valid page/total, URL synchronization and status announcements.
 
-**App source, reference only:** [frontend/src/components/ui/Pagination.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/Pagination.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
+**App source, reference only:** [frontend/src/components/ui/Pagination.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/Pagination.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
 
 ```tsx
 <Pagination page={page} totalPages={11} count={248} pageSize={24}

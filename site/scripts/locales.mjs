@@ -1,6 +1,6 @@
 // The languages of the design system site (decision DS-14). English is the root locale; every other language has a
 // translated landing page at /<code>/ and translated core pages under src/content/docs/<code>/. Pages without a
-// translation fall back to English and are noindex (src/routeData.ts). The list matches the Space Works website.
+// translation are not published under the language: they redirect to English (DS-15, scripts/drop-fallbacks.mjs). The list matches the Space Works website.
 import { existsSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 

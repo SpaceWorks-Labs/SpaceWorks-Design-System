@@ -1,6 +1,6 @@
 ---
 title: Versioning and support
-description: Define breaking and compatible design-system changes across tokens, components, motion and guidance.
+description: "Space Works Design System versioning and support: what counts as a breaking or compatible change to tokens, components, motion and guidance."
 ---
 # Versioning and support
 
@@ -21,7 +21,7 @@ Colour/value changes require a visual and contrast impact note. Never label a pa
 ## Version axes and compatibility
 
 - **Kit:** VERSION/tag/release, e.g. v2.0.0. New phase-2 surface targets v2.1.0 under decision 397.
-- **Product:** e.g. SpaceWorks 0.12.0. It can consume a particular kit commit independently of the app's semver.
+- **Product:** e.g. Space Works 1.0. It can consume a particular kit commit independently of the app's semver.
 - **Artwork:** brand guidelines v1/v2 are editions; the kit release says which edition/assets it contains. A PDF edition is not an npm/component version.
 
 Each release record includes the actual tag, immutable commit, release date, file checksums when produced, platform/toolchain evidence, component maturity, known limitations and migration links. A CSS export or starter does not prove native component support. Preserve compatibility aliases in the token manifest until the announced removal.

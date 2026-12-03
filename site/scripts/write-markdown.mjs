@@ -33,6 +33,8 @@ for (const file of pages) {
     const p = n.properties || {};
     if (p.ariaHidden === 'true' || p.ariaHidden === true || (p.hidden !== undefined && p.hidden !== false)) return true;
     if (['script', 'style', 'svg', 'button', 'template', 'nav'].includes(n.tagName)) return true;
+    // Heading anchor links: their only text is the screen-reader label "Section titled …" (heading.anchorLabel).
+    if (n.tagName === 'a' && [].concat(p.className || []).includes('sl-anchor-link')) return true;
     return n.tagName === 'figure' && !selectAll('pre, img', n).length;
   };
   remove(main, chrome);
@@ -55,6 +57,12 @@ for (const file of pages) {
   written++;
 }
 console.log(`write-markdown: ${written} Markdown copies`);
+
+// Each copy names its HTML page as canonical in an HTTP header, so search engines fold the copy into the page instead
+// of crawling it as a duplicate ("Crawled - currently not indexed").
+const { origin: siteOrigin, base: siteBase } = await import('./site-base.mjs');
+const headers = join(dist, '_headers');
+writeFileSync(headers, `${readFileSync(headers, 'utf8').trimEnd()}\n\n# Markdown copies point search engines at their HTML page (scripts/write-markdown.mjs).\n${siteBase}/index.md\n  Link: <${siteOrigin}${siteBase}/>; rel="canonical"\n\n${siteBase}/*/index.md\n  Link: <${siteOrigin}${siteBase}/:splat/>; rel="canonical"\n`);
 
 // llms.txt names the other languages; starlight-llms-txt lists only the English docs.
 const llms = join(dist, 'llms.txt');

@@ -16,7 +16,7 @@ rule (docs live in each product at `<domain>/docs`, not at `docs.<domain>`) and 
 - **A new landing page.** The look follows the SpaceWorks landing page: the hero, the section rhythm, the quiet symbol
   pattern, the Deep Ink island, reveal on scroll, and the box-open logo on hover. The content is the design system:
   what it is, foundations, components and patterns, brand and logo, the uniform rules, using it in a product,
-  downloads and releases. The old home page is now [Overview](overview.mdx).
+  downloads and releases. The old home page is now [Overview](../site/src/content/docs/overview.mdx).
 - **Uniform rules only.** The product rules are stated once and apply to every product and repository. The
   per-repository setup sections, the "where each product stands" matrix, the "bring each product up to the rules"
   work order and the per-product entry-point and role tables are gone, from the rules and from the delivery page.

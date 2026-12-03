@@ -155,6 +155,10 @@ pages are translated in every language the Space Works website uses. A change to
 landing strings). English fallback pages under another language are `noindex` with an English canonical. Everything
 about the Space Works software links to spaceworkslabs.tech.
 
+**Amended 2026-12-03 (DS-15):** English fallback pages are no longer published under another language. Their
+addresses redirect permanently to the English page, and menus in another language link untranslated pages at their
+English address. Each Markdown copy names its HTML page as canonical in a `Link` header.
+
 **Deciding authority:** DS-14, **2026-11-29** (the owner asked for the website's SEO, GEO and AEO work and localisation
 on the design system, and chose the core set).
 

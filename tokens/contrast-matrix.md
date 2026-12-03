@@ -6,7 +6,7 @@ Every semantic/component colour (including chart danger, Aurora cards, loader-lo
 
 Ratios use sRGB linearisation and unrounded comparisons. Display rounds to 4 decimals; 2.9999 is a FAIL. Large text means at least 24 CSS px, or 18.667 CSS px bold. Disabled controls and decorative dividers can be exempt; their ratios remain visible. Text-labelled buttons do not automatically need a contrasting perimeter. Focus uses a 2px outline and 2px offset on neutral surroundings; check adjacency, clipping, area and visibility in the actual UI. Token contrast alone cannot certify WCAG conformance.
 
-Standards: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast/), [focus appearance (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance/).
+Standards: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html), [focus appearance (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html).
 
 > **Current rule (v2.1.0, 2026-11-13; DSA-014):** Keep legacy `outline`, `accent`, `accent-hover`, `accent-active`, `line` and `danger-line` values. For essential neutral control boundaries use `semantic.color.boundary-strong` (light muted / dark outline). For thin selected marks use `semantic.color.state-indicator` (accent-ink); tenant marks use brand-boundary. This supersedes treating outline as safe on every hover ground or accent fills as safe thin marks. Matrix replacements below are conditional on the displayed ground.
 

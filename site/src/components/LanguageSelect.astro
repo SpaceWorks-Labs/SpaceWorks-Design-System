@@ -1,0 +1,51 @@
+---
+// Starlight's language picker, except that a language without a translation of this page leads to that language's
+// landing page: untranslated pages are not published under other languages (decision DS-15, scripts/drop-fallbacks.mjs).
+import config from 'virtual:starlight/user-config';
+import Select from '@astrojs/starlight/components/Select.astro';
+import { versionsOf } from '../../scripts/locales.mjs';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const route = Astro.locals.starlightRoute;
+const local = Astro.url.pathname.slice(base.length);
+const slug = route.locale ? local.replace(new RegExp(`^/${route.locale}(?=/|$)`), '') : local;
+const versions = new Map(versionsOf(slug).map((v) => [v.locale.code, v.path]));
+const pathFor = (code: string) => `${base}${versions.get(code === 'root' ? '' : code) ?? `/${code}/`}`;
+---
+
+{
+	config.isMultilingual && (
+		<starlight-lang-select>
+			<Select
+				icon="translate"
+				label={Astro.locals.t('languageSelect.accessibleLabel')}
+				options={Object.entries(config.locales).map(([code, locale]) => ({
+					value: pathFor(code),
+					selected: code === route.locale || (code === 'root' && !route.locale),
+					label: locale!.label,
+				}))}
+				width="7em"
+			/>
+		</starlight-lang-select>
+	)
+}
+
+<script>
+	class StarlightLanguageSelect extends HTMLElement {
+		constructor() {
+			super();
+			const select = this.querySelector('select');
+			if (!select) return;
+			select.addEventListener('change', (e) => {
+				if (e.currentTarget instanceof HTMLSelectElement) window.location.pathname = e.currentTarget.value;
+			});
+			// A page restored from the back-forward cache keeps the choice the reader made before leaving.
+			window.addEventListener('pageshow', (event) => {
+				if (!event.persisted) return;
+				const markupSelectedIndex = select.querySelector<HTMLOptionElement>('option[selected]')?.index;
+				if (markupSelectedIndex !== select.selectedIndex) select.selectedIndex = markupSelectedIndex ?? 0;
+			});
+		}
+	}
+	customElements.define('starlight-lang-select', StarlightLanguageSelect);
+</script>

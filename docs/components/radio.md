@@ -1,6 +1,6 @@
 ---
 title: Radio
-description: Choose exactly one value from a visible set, where seeing the alternatives matters.
+description: "Space Works radio guidance: choose exactly one value from a visible set where seeing the alternatives matters, with states, tokens and native code."
 ---
 
 # Radio
@@ -102,7 +102,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** Native `type='radio'`, shared name, distinct value, checked/defaultChecked, required, disabled and onChange. WordFeedback is a task-specific implementation, not a reusable Radio API; use native controls for a new product.
 
-**App source, reference only:** [frontend/src/components/delight/WordFeedback.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/delight/WordFeedback.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
+**App source, reference only:** [frontend/src/components/delight/WordFeedback.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/delight/WordFeedback.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
 
 ```tsx
 <fieldset><legend>View</legend>

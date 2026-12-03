@@ -1,6 +1,6 @@
 ---
 title: Drawer / Sheet
-description: Show contextual detail or a focused task above the current screen.
+description: "Space Works drawer and sheet guidance: show contextual detail or a focused task above the current screen, with focus, motion, states, tokens and code."
 ---
 
 # Drawer / Sheet
@@ -104,7 +104,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `DetailDrawer({open,title,onClose,children,edge='right'})`. `Modal` supplies responsive sheet behaviour, not a separate Drawer.sheet prop. Uses OverlayPortal, app presence, dialogFocus and keyboardSafe. No footer, fetch, snap-point, swipe or loading prop exists on DetailDrawer.
 
-**App source, reference only:** [frontend/src/components/ui/DetailDrawer.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/DetailDrawer.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: Modal.tsx, dialogFocus.ts, keyboardSafe.ts.
+**App source, reference only:** [frontend/src/components/ui/DetailDrawer.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/DetailDrawer.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: Modal.tsx, dialogFocus.ts, keyboardSafe.ts.
 
 ```tsx
 <DetailDrawer open={open} title='Drill press' edge='right' onClose={() => setOpen(false)}>

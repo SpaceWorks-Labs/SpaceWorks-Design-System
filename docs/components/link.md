@@ -1,6 +1,6 @@
 ---
 title: Link
-description: Navigate to a named destination or resource: a route, a Back link, a download or an in-page target.
+description: "Space Works link guidance: navigate to a route, a Back destination, a download or an in-page target, with states, tokens, accessibility and code."
 ---
 
 # Link
@@ -102,7 +102,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `RouteLink` accepts `AnchorHTMLAttributes<HTMLAnchorElement>`. Inside a router, a single-leading-slash href without target='_blank' uses TransitionLink; other hrefs use an anchor. React Router and the app motion module are dependencies. No loading, disabled or readOnly prop is defined.
 
-**App source, reference only:** [frontend/src/components/ui/RouteLink.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/RouteLink.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
+**App source, reference only:** [frontend/src/components/ui/RouteLink.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/RouteLink.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
 
 ```tsx
 <RouteLink href='/member/account' aria-current='page'>Account</RouteLink>

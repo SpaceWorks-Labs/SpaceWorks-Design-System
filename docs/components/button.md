@@ -1,6 +1,6 @@
 ---
 title: Button
-description: Run one clearly named action in the current task, such as Save, Create, Retry or a confirmation.
+description: "Space Works button guidance: run one clearly named action such as Save, Create or Retry, with variants, states, tokens, accessibility and complete code."
 ---
 
 # Button
@@ -106,7 +106,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `ActionControl({action, primary=false, className=''})`. `Action`: label, href, onClick, icon, pending, pendingLabel, disabled, disabledReason, tone ('default'|'danger'), external, confirms and confirm {title,message,confirmLabel?}. No arbitrary variant prop, submit type or forwarded ref is supplied. Use a native submit button for a form.
 
-**App source, reference only:** [frontend/src/components/ui/ActionControl.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/ActionControl.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
+**App source, reference only:** [frontend/src/components/ui/ActionControl.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/ActionControl.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
 
 ```tsx
 <ActionControl primary action={{ label: 'Save changes', pending: saving,

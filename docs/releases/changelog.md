@@ -1,6 +1,6 @@
 ---
 title: Changelog format
-description: Record design-system changes with consumer impact, evidence and migration links.
+description: "The changelog format for Space Works Design System releases: record each change with consumer impact, evidence and migration links, without rewriting history."
 ---
 # Changelog format
 
@@ -33,4 +33,4 @@ Support: start / earliest end and scope. Owner: named maintainer.
 - Published paths, format/size/licence, hashes when generated; no placeholders marked released.
 ```
 
-Omit empty headings in a real entry. Separate changed contract from repaired implementation. “A11y improved” or “tokens updated” alone is insufficient; name the control, state, before/after behaviour and test evidence. Release notes must not inherit SpaceWorks app 0.12.0 as the kit version. A draft v2.1.0 entry may link this audit batch, but must not say “released” before owner publication.
+Omit empty headings in a real entry. Separate changed contract from repaired implementation. “A11y improved” or “tokens updated” alone is insufficient; name the control, state, before/after behaviour and test evidence. Release notes must not inherit the Space Works app version (such as 1.0) as the kit version. A draft v2.1.0 entry may link this audit batch, but must not say “released” before owner publication.

@@ -1,6 +1,6 @@
 ---
 title: Toast
-description: Confirm an off-screen effect or offer compensation for a reversible change.
+description: "Space Works toast guidance: confirm an off-screen effect or offer undo for a reversible change, with timing, motion, accessibility, tokens and code."
 ---
 
 # Toast
@@ -103,7 +103,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `toast(message,{tone?,undo?:()=>Promise<unknown>,undoKey?,duration?,action?:{label,onClick}})` returns id. `dismissToast(id)`, `undoToast(id)`, `invalidateToastUndo(key)`, `clearToasts(context?)`, toastSession and store subscribe/snapshot. ToastHost takes no props. SessionContext and motion modules make this reference app code, not a portable package.
 
-**App source, reference only:** [frontend/src/components/ui/ToastHost.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/ToastHost.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: toastStore.ts.
+**App source, reference only:** [frontend/src/components/ui/ToastHost.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/ToastHost.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: toastStore.ts.
 
 ```tsx
 // Mount <ToastHost /> once, within the app session context.

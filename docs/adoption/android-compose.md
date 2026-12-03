@@ -1,6 +1,6 @@
 ---
 title: Android Compose starter
-description: Map a pinned kit to dp, sp, native semantics, fonts and safe areas.
+description: "Android Compose starter for Space Works: map a pinned kit to dp and sp, native semantics, bundled fonts and safe areas, from source not compiled here."
 ---
 # Android Compose starter
 

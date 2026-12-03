@@ -1,6 +1,6 @@
 ---
 title: Accessibility
-description: WCAG 2.2 AA responsibilities, component contracts and practical verification scripts.
+description: "Space Works accessibility: WCAG 2.2 AA responsibilities, documented component contracts, contrast, focus and motion rules, and practical verification scripts."
 ---
 # Accessibility
 

@@ -1,6 +1,6 @@
 ---
 title: Table
-description: Compare structured records while retaining headers, sorting and selection context.
+description: "Space Works table guidance: compare structured records while keeping headers, sorting and row selection clear, with states, tokens and code."
 ---
 
 # Table
@@ -107,7 +107,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `DataTable<T>`: columns[{key,header,render?,sortable?,className?,phone?}], data, getRowId?, selectedIds?, onSelectionChange?, loading?, emptyTitle?, emptyDescription?, emptyAction?, skeletonCols? (compatibility only), ordering?, onOrderingChange?, listState?, caption?. Default row ID is row.id. Passing ordering disables local sort; caller supplies correctly ordered fetched rows.
 
-**App source, reference only:** [frontend/src/components/ui/DataTable.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/DataTable.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ListColumns.tsx, types.ts.
+**App source, reference only:** [frontend/src/components/ui/DataTable.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/DataTable.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ListColumns.tsx, types.ts.
 
 ```tsx
 <DataTable caption='Inventory' columns={[{ key: 'name', header: 'Item', sortable: true },

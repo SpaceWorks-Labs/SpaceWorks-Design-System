@@ -1,6 +1,6 @@
 ---
 title: Dialog
-description: Focus attention on a bounded task or consequential confirmation.
+description: "Space Works dialog guidance: focus attention on a bounded task or a consequential confirmation, with focus handling, states, tokens, motion and code."
 ---
 
 # Dialog
@@ -104,7 +104,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `Modal({open,onClose,title,children,footer?,size='md',backdrop='plain'})`. `ConfirmDialog({open,title,message,confirmLabel?,cancelLabel?,tone='default',onConfirm,onCancel,pending=false,safePrimary=false})`. The parent owns open/pending and callback completion. ConfirmDialog pending disables action buttons; onClose still calls onCancel.
 
-**App source, reference only:** [frontend/src/components/ui/Modal.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/Modal.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ConfirmDialog.tsx, dialogFocus.ts, OverlayPortal.tsx.
+**App source, reference only:** [frontend/src/components/ui/Modal.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/Modal.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: ConfirmDialog.tsx, dialogFocus.ts, OverlayPortal.tsx.
 
 ```tsx
 <ConfirmDialog open={open} title='Delete draft?' message='This permanently deletes the draft.'

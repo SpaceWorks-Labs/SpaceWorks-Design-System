@@ -1,6 +1,6 @@
 ---
 title: Plain HTML and CSS first screen
-description: Open an accessible local inventory screen with no framework or package dependency.
+description: "Open an accessible Space Works inventory screen in plain HTML and CSS with no framework, build step or package, served by the supplied local Node server."
 ---
 # Plain HTML and CSS first screen
 

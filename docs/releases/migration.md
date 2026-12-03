@@ -1,6 +1,6 @@
 ---
 title: Migrate v1 to v2.0 and v2.0.1
-description: Preserve the design-system history while upgrading tokens, typography, motion and accessibility.
+description: "Migrate a product from Space Works Design System v1 to v2.0 and v2.0.1: upgrade tokens, typography, motion and accessibility while keeping the history."
 ---
 # Migrate v1 → v2.0 → v2.0.1
 

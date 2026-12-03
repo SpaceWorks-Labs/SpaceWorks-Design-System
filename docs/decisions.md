@@ -100,6 +100,22 @@ other fonts and dark-mode steps are listed separately because each one changed t
 
 ## Decisions, newest first
 
+### DS-15 — Untranslated pages redirect to English instead of being published noindex
+- **Date:** 3 December
+- **Decision:** (1) The English fallback pages Starlight builds under every other language are removed after the
+  build (`site/scripts/drop-fallbacks.mjs`); `site/worker.js`, which runs only when no built file matches,
+  redirects an old `/<code>/<page>/` address with 301 to the English page, and returns the 404 page otherwise.
+  (2) Sidebars and previous/next links on translated pages link an untranslated page at its English address
+  (`site/src/routeData.ts`); the language picker sends a language without a translation of the page to that
+  language's landing page (`site/src/components/LanguageSelect.astro`), and the search index is rebuilt without the
+  removed pages. (3) Every Markdown copy (`<page>/index.md`) sends `Link: <page>; rel="canonical"`.
+  This amends DS-14 (2), which kept the fallbacks as `noindex, follow` pages.
+- **Why:** Google Search Console reported "Excluded by 'noindex' tag" on spaceworkslabs.tech: it crawled about 1,500
+  fallback pages through the language menus, five for every real page. A redirect consolidates them on the English
+  page and stops the reports; the canonical header keeps Markdown copies from being crawled as duplicates
+  ("Crawled - currently not indexed").
+- **Status:** current.
+
 ### DS-14 — The design-system site in eleven languages, with the website's search and answer-engine work
 - **Date:** 29 November
 - **Decision:** (1) The site uses Starlight i18n with English at the root and the website's ten other languages (es,
@@ -116,7 +132,7 @@ other fonts and dark-mode steps are listed separately because each one changed t
   hackerspaces, TinkerSpace and competitors, and localisation. Translating all 157 pages into ten languages (about 3.8
   million words) would drift from normative English rules and risks scaled-content penalties. The owner chose the core
   set with indexable translations only.
-- **Status:** current.
+- **Status:** current; (2) amended by DS-15 (fallback pages redirect to English).
 
 ### DS-13 — Site performance: off-screen loops pause, loader CSS per page, landing splash
 - **Date:** 28 November

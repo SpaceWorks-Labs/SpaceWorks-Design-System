@@ -1,6 +1,6 @@
 ---
 title: Design-system releases
-description: Versioning, support, deprecation and migration without conflating app and artwork editions.
+description: "How Space Works Design System releases work: versioning and support, deprecation, migration and the changelog format, apart from app and brand-book editions."
 ---
 # Design-system releases
 
@@ -8,4 +8,4 @@ Use [versioning and support](versioning.md), [deprecation](deprecation.md), [mig
 
 The lane brief and decision 382 identify v2.0.0 as the published kit baseline; local VERSION was 2.0.0 and no local tag was fetched during this batch. Decisions 389/390 describe v2.0.1 corrective work. Later decision 397 sets **phase-2 additions to v2.1.0**; do not package the new component/token/adoption surface as a patch. The actual version bump, release evidence and publication are the integration owner's work.
 
-Keep the kit semver (2.x), SpaceWorks app version (0.12.0) and brand-book edition (v1/v2) distinct. A product records the exact design tag/commit it consumes. See [pinning](../adoption/README.md#pin-the-kit-before-building).
+Keep the kit semver (2.x), Space Works app version (now 1.0) and brand-book edition (v1/v2) distinct. A product records the exact design tag/commit it consumes. See [pinning](../adoption/README.md#pin-the-kit-before-building).

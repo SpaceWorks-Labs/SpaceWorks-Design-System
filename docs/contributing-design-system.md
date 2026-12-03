@@ -1,6 +1,6 @@
 ---
 title: Contribute to the design system
-description: Propose, review, build, document and release shared components with clear ownership and evidence.
+description: "How to propose, review, build, document and release a shared Space Works component, with clear ownership, review roles and the evidence each step needs."
 ---
 # Contribute to the design system
 

@@ -1,7 +1,8 @@
 # Motion in Space Works
 
-The catalogue of every animation and transition in the shipped app (SpaceWorks 0.12.0): where it is used, why it
-exists, which tokens it reads, what triggers it, and what it does under reduced motion and in dark. App paths are
+The catalogue of every animation and transition in the shipped app (recorded at SpaceWorks 0.12.0; the current
+release, Space Works 1.0, keeps the same motion): where it is used, why it exists, which tokens it reads, what
+triggers it, and what it does under reduced motion and in dark. App paths are
 relative to `frontend/src/` in the SpaceWorks repository. Tokens are in `tokens/tokens.css` (`--sw-dur-*`,
 `--sw-ease-*`, `--sw-enter-y`, `--sw-pop-*`, `--sw-slide-x`; mirrored in the app at `styles/motionTokens.css` and
 `lib/motion/motion.ts`). Brand-spec section E has the token values. Every family below has a reusable, framework-free copy in [`motion/`](../motion/README.md) (CSS, React copies, a live demo and a README per family). How the theme switch itself works is in

@@ -1,6 +1,6 @@
 ---
 title: IconButton
-description: Offer a compact, named action with a familiar icon.
+description: "Space Works icon button guidance: offer a compact action with a familiar icon and an accessible name, with sizes, states, tokens and code examples."
 ---
 
 # IconButton
@@ -103,7 +103,7 @@ Sentence case; translated labels and locale-aware plurals/numbers/dates/currency
 
 **Observed API:** `IconButton({label, children, className, ...buttonProps})`: native button attributes except aria-label, children, title and type, supplied by the wrapper. `IconLink` has label/children plus React Router LinkProps. IconButton fixes type='button'. Native aria-pressed is available for a genuine toggle; no pending helper is supplied.
 
-**App source, reference only:** [frontend/src/components/ui/IconButton.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/main/frontend/src/components/ui/IconButton.tsx). Inspected in the supplied `int-stage-r2final` worktree; uncommitted content may differ from upstream main. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
+**App source, reference only:** [frontend/src/components/ui/IconButton.tsx](https://github.com/SpaceWorks-Labs/SpaceWorks/blob/dev/frontend/src/components/ui/IconButton.tsx). Inspected in the supplied `int-stage-r2final` worktree; the link follows the product's `dev` branch, where these components live, and content may differ from what was inspected. [Implementation snapshot](implementation-snapshot.json) records exact file hashes. Neighbours: shared types, desk CSS and motion modules.
 
 ```tsx
 <IconButton label='Close details' onClick={close}><Icon name='X' /></IconButton>

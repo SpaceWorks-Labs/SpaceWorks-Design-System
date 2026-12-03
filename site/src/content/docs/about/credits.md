@@ -1,6 +1,6 @@
 ---
 title: Credits and licences
-description: Where the Space Works design kit comes from, and the licences that cover it.
+description: "Who makes the Space Works Design System, where its colour, type, logo, icons, UX and fonts come from, and the licences that cover each part of the kit."
 ---
 
 ## Made by
