@@ -5,7 +5,7 @@ description: "Who makes the Space Works Design System, where its colour, type, l
 
 ## Made by
 
-The Space Works Design System and [SpaceWorks](/makerspace-management/) are created by
+The Space Works Design System and [Space Works](https://spaceworkslabs.tech/) are created by
 [Shaan Shoukath](https://www.shaans.works) ([GitHub](https://github.com/Shaan-Shoukath)) and developed in the open by
 [SpaceWorks Labs](https://github.com/SpaceWorks-Labs).
 

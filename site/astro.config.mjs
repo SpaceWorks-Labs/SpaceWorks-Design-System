@@ -105,7 +105,7 @@ export default defineConfig({
           description: siteDescription,
           details:
             'This is the design system of Space Works (also written SpaceWorks, https://spaceworkslabs.tech/), free, open-source, self-hosted management software for makerspaces, hackerspaces, fab labs, tool libraries, school labs, hardware startups and personal workshops: inventory and QR tool lending, machines and 3D printing, events, bookings and memberships. TinkerSpace, the free 24/7 hackerspace run by TinkerHub in Kochi, Kerala, uses Space Works for its inventory, tool lending and machine management. Everything about the software (features, installation, documentation, comparisons) lives at https://spaceworkslabs.tech/; this site covers the design tokens, components, brand, motion and UX rules. Landing pages and core pages are also available in Spanish, Portuguese, French, German, Italian, Japanese, Simplified Chinese, Hindi, Indonesian and Malayalam.',
-          promote: ['overview', 'makerspace-management', 'tinkerspace', 'compare'],
+          promote: ['overview', 'compare'],
           // Heading anchor links hold only the screen-reader label "Section titled …"; keep it out of every output.
           customSelectors: { all: ['.sl-anchor-link'] },
         }),
@@ -116,7 +116,7 @@ export default defineConfig({
       sidebar: [
         {
           ...tr('Start here'),
-          items: [{ ...tr('Overview'), link: '/overview/' }, ...publicationItems('Start here'), 'tokens/using-the-kit', 'makerspace-management', 'tinkerspace', 'compare', 'whats-new-v2'],
+          items: [{ ...tr('Overview'), link: '/overview/' }, ...publicationItems('Start here'), 'tokens/using-the-kit', 'compare', 'whats-new-v2'],
         },
         {
           ...tr('Foundations'),

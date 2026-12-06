@@ -84,8 +84,7 @@
   "tinkerspace": {
     "title": "TinkerSpace में बना।",
     "lede": "TinkerSpace, Kochi, Kerala में TinkerHub द्वारा चलाया जाने वाला मुफ़्त 24/7 हैकरस्पेस, अपनी इन्वेंटरी, औज़ार उधार और मशीन प्रबंधन के लिए Space Works इस्तेमाल करता है। Space Works पहली बार वहीं बना और लगाया गया, और इसके सदस्य जो भी स्क्रीन देखते हैं वह इसी डिज़ाइन सिस्टम से आती है।",
-    "cta": "TinkerSpace के बारे में",
-    "cta2": "TinkerSpace में Space Works"
+    "cta": "TinkerSpace में Space Works"
   },
   "rules": {
     "title": "हर प्रोडक्ट के लिए एक जैसे नियम।",
@@ -137,7 +136,6 @@
   "footer": {
     "note": "Space Works डिज़ाइन सिस्टम v{version}। GNU AGPL v3 या उसके बाद के संस्करण के तहत ओपन सोर्स। SpaceWorks Labs द्वारा संचालित।",
     "software": "Space Works सॉफ़्टवेयर",
-    "makerspace": "मेकरस्पेस सॉफ़्टवेयर",
     "tinkerspace": "TinkerSpace",
     "compare": "तुलना",
     "credits": "श्रेय और लाइसेंस"

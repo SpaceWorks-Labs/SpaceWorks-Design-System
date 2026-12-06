@@ -9,6 +9,7 @@ export const PUBLICATIONS = [
   { file: 'tokens/ARCHITECTURE.md', route: 'tokens/architecture', description: "The portable Space Works token architecture: sources and derivation, primitive, semantic and component layers, native units, tenant boundaries and exports.", sidebar: 'Foundations > Token architecture' },
   { file: 'tokens/USAGE.md', route: 'tokens/usage', description: "The Space Works token usage reference: every semantic and component token with its purpose, scope, override rule, legacy name and CSS variable.", sidebar: 'Foundations > Token usage' },
   { file: 'tokens/contrast-matrix.md', route: 'tokens/contrast-matrix', description: "The Space Works token contrast matrix: every colour token tested against every surface in light and dark, with required pairs and WCAG 2.2 thresholds.", sidebar: 'Foundations > Contrast matrix' },
+  { file: 'docs/whats-new-v2.7.4.md', route: 'whats-new-v2-7-4', sidebar: "Start here > What's new in v2.7.4" },
   { file: 'docs/whats-new-v2.7.3.md', route: 'whats-new-v2-7-3', sidebar: "Start here > What's new in v2.7.3" },
   { file: 'docs/whats-new-v2.7.2.md', route: 'whats-new-v2-7-2', sidebar: "Start here > What's new in v2.7.2" },
   { file: 'docs/whats-new-v2.7.1.md', route: 'whats-new-v2-7-1', sidebar: "Start here > What's new in v2.7.1" },

@@ -159,9 +159,14 @@ about the Space Works software links to spaceworkslabs.tech.
 addresses redirect permanently to the English page, and menus in another language link untranslated pages at their
 English address. Each Markdown copy names its HTML page as canonical in a `Link` header.
 
+**Amended 2026-12-06 (DS-16):** no page on this site targets the Space Works software's search terms (makerspace,
+hackerspace and fab lab management software, TinkerSpace). Such content lives on spaceworkslabs.tech, one owner URL
+per term. The retired makerspace management and TinkerSpace pages, in every language, redirect permanently there
+(`site/worker.js`).
+
 **Deciding authority:** DS-14, **2026-11-29** (the owner asked for the website's SEO, GEO and AEO work and localisation
 on the design system, and chose the core set).
 
-**Occurrences:** [DS-14](decisions.md#ds-14--the-design-system-site-in-eleven-languages-with-the-websites-search-and-answer-engine-work), [What's new in v2.7](whats-new-v2.7.md).
+**Occurrences:** [DS-14](decisions.md#ds-14--the-design-system-site-in-eleven-languages-with-the-websites-search-and-answer-engine-work), [What's new in v2.7](whats-new-v2.7.md), [DS-16](decisions.md#ds-16--the-softwares-search-terms-belong-to-the-website-the-makerspace-and-tinkerspace-pages-redirect-there), [What's new in v2.7.4](whats-new-v2.7.4.md).
 
 **UX rules (added 2026-11-19, decision 937):** [SpaceWorks UX rules](ux-rules.md) set behaviour (access, input, feedback, navigation, motion behaviour, layout, data) and the pre-delivery UX checklist; they never override the visual rules in this register.

@@ -77,10 +77,6 @@ Space Works ソフトウェアは、自身のウェブサイトで、製品ご�
 
 メイカースペース、ハッカースペース、ファブラボ、工具ライブラリ向けのソフトウェアをつくる場合や、Space Works を拡張する場合は使えます。Android エコシステム内の汎用アプリなら、Material Design 3 のほうがはるかに大きなコンポーネントライブラリを備えています。
 
-### おすすめのオープンソースのメイカースペース管理ソフトは？
-
-Space Works は、在庫と QR による工具の貸し出し、機械と3Dプリント、イベント、予約、会員管理をひとつのインストールでカバーする、無料・オープンソース・セルフホスト型の選択肢です。Space Works のウェブサイトでは、Fabman、Fab Manager、MemberMatters、Nexudus、myTurn などと出典付きで比較しています。
-
 ### Space Works を Fabman や Nexudus と比較できる場所は？
 
 spaceworkslabs.tech/compare です。Fabman、Nexudus、Skedda、myTurn、Lend Engine、Snipe-IT、Wild Apricot など、製品ごとに出典と日付の付いたページがあります。

@@ -84,8 +84,7 @@
   "tinkerspace": {
     "title": "Construido en TinkerSpace.",
     "lede": "TinkerSpace, el hackerspace gratuito y abierto 24/7 que gestiona TinkerHub en Kochi, Kerala, usa Space Works para su inventario, el préstamo de herramientas y la gestión de máquinas. Space Works se creó y se desplegó allí por primera vez, y cada pantalla que ven sus miembros sale de este sistema de diseño.",
-    "cta": "Sobre TinkerSpace",
-    "cta2": "Space Works en TinkerSpace"
+    "cta": "Space Works en TinkerSpace"
   },
   "rules": {
     "title": "Las mismas reglas para cada producto.",
@@ -137,7 +136,6 @@
   "footer": {
     "note": "Space Works Design System v{version}. Código abierto bajo la GNU AGPL v3 o posterior. Mantenido por SpaceWorks Labs.",
     "software": "Software Space Works",
-    "makerspace": "Software para makerspaces",
     "tinkerspace": "TinkerSpace",
     "compare": "Comparativa",
     "credits": "Créditos y licencias"

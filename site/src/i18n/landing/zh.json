@@ -84,8 +84,7 @@
   "tinkerspace": {
     "title": "诞生于 TinkerSpace。",
     "lede": "TinkerSpace 是 TinkerHub 在 Kerala 的 Kochi 运营的免费 24/7 黑客空间，使用 Space Works 管理库存、工具借还和设备。Space Works 最早就是在这里构建和部署的，成员看到的每一个界面都来自这套设计系统。",
-    "cta": "关于 TinkerSpace",
-    "cta2": "TinkerSpace 中的 Space Works"
+    "cta": "TinkerSpace 中的 Space Works"
   },
   "rules": {
     "title": "每款产品，同一套规范。",
@@ -137,7 +136,6 @@
   "footer": {
     "note": "Space Works 设计系统 v{version}。基于 GNU AGPL v3 或更高版本开源。由 SpaceWorks Labs 维护。",
     "software": "Space Works 软件",
-    "makerspace": "创客空间管理软件",
     "tinkerspace": "TinkerSpace",
     "compare": "对比",
     "credits": "致谢与许可证"
