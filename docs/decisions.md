@@ -100,6 +100,23 @@ other fonts and dark-mode steps are listed separately because each one changed t
 
 ## Decisions, newest first
 
+### DS-16 — The software's search terms belong to the website; the makerspace and TinkerSpace pages redirect there
+- **Date:** 6 December
+- **Decision:** (1) The "Makerspace, hackerspace and fab lab management software" page (`makerspace-management`) and
+  the "TinkerSpace Kochi" page (`tinkerspace`), in English and all ten languages, are retired. (2) `site/worker.js`
+  redirects their 22 addresses with 301, before the DS-15 language fallback: `/makerspace-management/` to
+  `https://spaceworkslabs.tech/guides/makerspace-management-software/`, `/<code>/makerspace-management/` to the
+  website's home page in that language, and `/tinkerspace/` and `/<code>/tinkerspace/` to
+  `https://spaceworkslabs.tech/tinkerspace/`. The website's address lives in `site/scripts/product-site.mjs`.
+  (3) No page on this site targets the Space Works software's search terms (makerspace, hackerspace and fab lab
+  management software, TinkerSpace); the landing page and the site's keywords link or defer to the website. The
+  JSON-LD keeps the website's `@id`s (DS-14 (4)).
+- **Why:** Search Console showed both hosts in one property, with this site competing against spaceworkslabs.tech for
+  the website's head terms (keyword cannibalisation): two self-canonical, indexable pages per language targeted the
+  terms the website's own guide and TinkerSpace page answer. One owner URL per term, on spaceworkslabs.tech, lets
+  search engines rank one page instead of splitting the signals between two hosts.
+- **Status:** current.
+
 ### DS-15 — Untranslated pages redirect to English instead of being published noindex
 - **Date:** 3 December
 - **Decision:** (1) The English fallback pages Starlight builds under every other language are removed after the
@@ -132,7 +149,8 @@ other fonts and dark-mode steps are listed separately because each one changed t
   hackerspaces, TinkerSpace and competitors, and localisation. Translating all 157 pages into ten languages (about 3.8
   million words) would drift from normative English rules and risks scaled-content penalties. The owner chose the core
   set with indexable translations only.
-- **Status:** current; (2) amended by DS-15 (fallback pages redirect to English).
+- **Status:** current; (2) amended by DS-15 (fallback pages redirect to English); (2) and (5) amended by DS-16
+  (the makerspace and TinkerSpace translations are retired, ten core pages stay translated).
 
 ### DS-13 — Site performance: off-screen loops pause, loader CSS per page, landing splash
 - **Date:** 28 November

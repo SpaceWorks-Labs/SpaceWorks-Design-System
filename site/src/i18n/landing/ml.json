@@ -84,8 +84,7 @@
   "tinkerspace": {
     "title": "TinkerSpace-ൽ നിർമ്മിച്ചത്.",
     "lede": "Kerala-യിലെ Kochi-യിൽ TinkerHub നടത്തുന്ന സൗജന്യ 24/7 ഹാക്കർസ്പേസായ TinkerSpace അതിന്റെ ഇൻവെന്ററി, ടൂൾ വായ്പ, മെഷീൻ മാനേജ്മെന്റ് എന്നിവയ്ക്ക് Space Works ഉപയോഗിക്കുന്നു. Space Works ആദ്യം നിർമ്മിച്ചതും വിന്യസിച്ചതും അവിടെയാണ്; അതിന്റെ അംഗങ്ങൾ കാണുന്ന ഓരോ സ്ക്രീനും ഈ ഡിസൈൻ സിസ്റ്റത്തിൽ നിന്നാണ്.",
-    "cta": "TinkerSpace-നെക്കുറിച്ച്",
-    "cta2": "TinkerSpace-ലെ Space Works"
+    "cta": "TinkerSpace-ലെ Space Works"
   },
   "rules": {
     "title": "ഓരോ പ്രോഡക്റ്റിനും ഒരേ നിയമങ്ങൾ.",
@@ -137,7 +136,6 @@
   "footer": {
     "note": "Space Works Design System v{version}. GNU AGPL v3 അല്ലെങ്കിൽ പിന്നീടുള്ള പതിപ്പ് പ്രകാരം ഓപ്പൺ സോഴ്സ്. SpaceWorks Labs പരിപാലിക്കുന്നു.",
     "software": "Space Works സോഫ്റ്റ്‌വെയർ",
-    "makerspace": "മേക്കർസ്പേസ് സോഫ്റ്റ്‌വെയർ",
     "tinkerspace": "TinkerSpace",
     "compare": "താരതമ്യം",
     "credits": "ക്രെഡിറ്റുകളും ലൈസൻസുകളും"

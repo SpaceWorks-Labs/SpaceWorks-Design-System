@@ -19,9 +19,8 @@ export const LOCALES = [
 export const ENGLISH = { code: '', lang: 'en', hreflang: 'en', label: 'English', og: 'en_GB' };
 export const ALL = [ENGLISH, ...LOCALES];
 export const byCode = (code) => ALL.find((l) => l.code === (code || '')) || ENGLISH;
-// The product website, where everything about the software lives.
-export const productSite = 'https://spaceworkslabs.tech/';
-export const productUrl = (path = '', code = '') => `${productSite}${code ? `${code}/` : ''}${path}`;
+// The product website, where everything about the software lives (scripts/product-site.mjs).
+export { productSite, productUrl } from './product-site.mjs';
 
 // Slugs (without locale) that have a real translation, per locale, read from the docs folder. The landing page ('')
 // is translated in every language.

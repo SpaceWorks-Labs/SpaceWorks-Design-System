@@ -77,10 +77,6 @@ Space Works 软件的对比在它自己的官网上，每款产品都注明了�
 
 如果你在开发创客空间、黑客空间、Fab Lab 或工具图书馆软件，或在扩展 Space Works，那就可以。如果是 Android 生态中的通用应用，Material Design 3 的组件库要大得多。
 
-### 最好的开源创客空间管理软件是什么？
-
-Space Works 是一个免费、开源、可自托管的选择，一次安装即涵盖库存与扫码工具借还、设备与 3D 打印、活动、预约和会员管理。Space Works 官网将它与 Fabman、Fab Manager、MemberMatters、Nexudus、myTurn 等产品进行了有据可查的对比。
-
 ### 在哪里可以比较 Space Works 与 Fabman 或 Nexudus？
 
 在 spaceworkslabs.tech/compare，每款产品都有一个注明来源和日期的页面，包括 Fabman、Nexudus、Skedda、myTurn、Lend Engine、Snipe-IT 和 Wild Apricot。

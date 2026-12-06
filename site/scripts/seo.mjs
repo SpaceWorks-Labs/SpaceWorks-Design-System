@@ -30,12 +30,11 @@ export const creator = {
     'https://medium.com/@shaanshoukath',
   ],
 };
-// Search terms the site answers for, head term first. Product terms point readers on to spaceworkslabs.tech.
+// Search terms the site answers for, head term first. The software's own terms (makerspace, hackerspace and fab lab
+// management software, TinkerSpace) belong to spaceworkslabs.tech and are not targeted here (decision DS-16).
 export const keywords = [
   'design system', 'open-source design system', 'design tokens', 'makerspace software design system',
-  'makerspace management software', 'hackerspace software', 'hackerspace management', 'fab lab software',
-  'tool library software', 'makerspace inventory management', 'makerspace machine management', 'equipment lending',
-  '3D printing queue', 'TinkerSpace', 'TinkerHub', 'Kerala hackerspace', 'Kochi makerspace', 'Space Works', 'SpaceWorks',
+  'Space Works design system', 'Space Works', 'SpaceWorks',
 ];
 // The build runs from site/, the same way the landing page reads VERSION.
 const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim();

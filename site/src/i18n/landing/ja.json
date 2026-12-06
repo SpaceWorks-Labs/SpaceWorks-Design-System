@@ -84,8 +84,7 @@
   "tinkerspace": {
     "title": "TinkerSpace で生まれた。",
     "lede": "TinkerSpace は、ケララ州 Kochi で TinkerHub が運営する無料・24時間365日のハッカースペースで、在庫、工具の貸し出し、機械の管理に Space Works を使っています。Space Works はここで最初に開発・導入され、メンバーが目にするすべての画面はこのデザインシステムから生まれています。",
-    "cta": "TinkerSpace について",
-    "cta2": "TinkerSpace での Space Works"
+    "cta": "TinkerSpace での Space Works"
   },
   "rules": {
     "title": "すべての製品に同じルールを。",
@@ -137,7 +136,6 @@
   "footer": {
     "note": "Space Works デザインシステム v{version}。GNU AGPL v3 以降のオープンソース。SpaceWorks Labs が管理しています。",
     "software": "Space Works ソフトウェア",
-    "makerspace": "メイカースペース管理ソフト",
     "tinkerspace": "TinkerSpace",
     "compare": "比較",
     "credits": "クレジットとライセンス"

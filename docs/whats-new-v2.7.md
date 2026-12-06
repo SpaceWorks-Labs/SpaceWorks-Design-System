@@ -16,9 +16,11 @@ component or motion changes.
   Pages that are not translated yet show the English text under the language's address. They are `noindex`, with a
   canonical link to the English page, so search engines see one copy. A language switcher sits in the landing footer
   and the docs header, and nothing redirects automatically.
-- **TinkerSpace.** A new page on [TinkerSpace](/tinkerspace/), the free 24/7 hackerspace run by TinkerHub in Kochi,
+- **TinkerSpace.** A new page on TinkerSpace, the free 24/7 hackerspace run by TinkerHub in Kochi,
   Kerala. TinkerSpace uses Space Works for its inventory, tool lending and machine management. The page covers its
   facilities, programmes and funding, with sources.
+  (Retired in v2.7.4, decision DS-16: its address now redirects to
+  [the website's TinkerSpace page](https://spaceworkslabs.tech/tinkerspace/).)
 - **Compared.** A new [comparison page](/compare/) sets the design system beside Material Design 3, Carbon, Polaris,
   the Atlassian Design System, Primer and the GOV.UK Design System. For the Space Works software it links to the
   sourced comparisons on [spaceworkslabs.tech/compare](https://spaceworkslabs.tech/compare/).

@@ -37,5 +37,9 @@ DS-11; there is no GitHub Pages copy). `CLAUDE.md` is an exact copy of this file
   is generated from the `### ` questions under a `<!-- faq -->` marker; every indexable page gets `<page>/index.md`
   (`site/scripts/write-markdown.mjs`). Titles 30–60 and descriptions 120–160 characters. Everything about the Space
   Works software (features, install, docs, comparisons, TinkerSpace usage) links to https://spaceworkslabs.tech/.
+  Since v2.7.4 (2026-12-06, DS-16) no page here targets the Space Works software's search terms (makerspace,
+  hackerspace and fab lab management software, TinkerSpace): such content lives on the website, and the retired
+  `/makerspace-management/` and `/tinkerspace/` addresses (every language) 301 there from `site/worker.js`, whose
+  target address comes from `site/scripts/product-site.mjs`.
 - Facts about TinkerSpace and Space Works match the website: TinkerSpace uses Space Works for inventory, tool lending
   and machine management, across TinkerHub Kochi and TinkerHub Calicut for more than 1,000 members.

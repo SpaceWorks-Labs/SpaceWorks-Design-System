@@ -79,10 +79,6 @@ Yes. The Space Works Design System is open source under AGPL-3.0-or-later, with 
 
 You can if you are building makerspace, hackerspace, fab lab or tool library software, or extending Space Works. For a general-purpose app inside the Android ecosystem, Material Design 3 has a much larger component library.
 
-### What is the best open-source makerspace management software?
-
-Space Works is a free, open-source, self-hosted option that covers inventory and QR tool lending, machines and 3D printing, events, bookings and memberships in one install. The Space Works website compares it with Fabman, Fab Manager, MemberMatters, Nexudus, myTurn and others, with sources.
-
 ### Where can I compare Space Works with Fabman or Nexudus?
 
 On spaceworkslabs.tech/compare, which has a sourced, dated page for each product, including Fabman, Nexudus, Skedda, myTurn, Lend Engine, Snipe-IT and Wild Apricot.

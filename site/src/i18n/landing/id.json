@@ -84,8 +84,7 @@
   "tinkerspace": {
     "title": "Dibangun di TinkerSpace.",
     "lede": "TinkerSpace, hackerspace gratis 24/7 yang dikelola TinkerHub di Kochi, Kerala, memakai Space Works untuk inventaris, peminjaman alat, dan manajemen mesinnya. Space Works pertama kali dibangun dan dijalankan di sana, dan setiap layar yang dilihat anggotanya berasal dari design system ini.",
-    "cta": "Tentang TinkerSpace",
-    "cta2": "Space Works di TinkerSpace"
+    "cta": "Space Works di TinkerSpace"
   },
   "rules": {
     "title": "Aturan yang sama untuk setiap produk.",
@@ -137,7 +136,6 @@
   "footer": {
     "note": "Space Works Design System v{version}. Open source dengan lisensi GNU AGPL v3 atau yang lebih baru. Dikelola oleh SpaceWorks Labs.",
     "software": "Software Space Works",
-    "makerspace": "Software makerspace",
     "tinkerspace": "TinkerSpace",
     "compare": "Perbandingan",
     "credits": "Kredit dan lisensi"

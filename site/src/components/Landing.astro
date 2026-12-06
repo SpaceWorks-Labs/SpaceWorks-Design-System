@@ -335,8 +335,7 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
               <p class="sw-land-lede">{t.tinkerspace.lede}</p>
             </div>
             <div class="sw-land-actions">
-              <a href={d('/tinkerspace/')} class="sw-land-cta-primary">{t.tinkerspace.cta}<span aria-hidden="true">→</span></a>
-              <a href={productUrl('tinkerspace/')} class="sw-land-cta-outline" hreflang="en">{t.tinkerspace.cta2}<span aria-hidden="true">↗</span></a>
+              <a href={productUrl('tinkerspace/')} class="sw-land-cta-primary" hreflang="en">{t.tinkerspace.cta}<span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </section>
@@ -437,8 +436,7 @@ const swatches = ['--brand-deep-ink', '--brand-maker-teal', '--brand-workshop-or
         <nav aria-label="Footer" class="sw-land-footer-links">
           {nav.map(([label, href]) => <a href={href} class="sw-land-footer-link">{label}</a>)}
           <a href={product} class="sw-land-footer-link" hreflang={code ? locale.hreflang : 'en'}>{t.footer.software}</a>
-          <a href={d('/makerspace-management/')} class="sw-land-footer-link">{t.footer.makerspace}</a>
-          <a href={d('/tinkerspace/')} class="sw-land-footer-link">{t.footer.tinkerspace}</a>
+          <a href={productUrl('tinkerspace/')} class="sw-land-footer-link" hreflang="en">{t.footer.tinkerspace}</a>
           <a href={d('/compare/')} class="sw-land-footer-link">{t.footer.compare}</a>
           <a href={d('/about/credits/')} class="sw-land-footer-link">{t.footer.credits}</a>
           <a href={repo} class="sw-land-footer-link" rel="noreferrer noopener">GitHub</a>
