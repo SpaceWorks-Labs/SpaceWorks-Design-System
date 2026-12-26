@@ -37,7 +37,7 @@
     <h1>Contents.</h1>
     <p class="sub">Everything from v1 that is still true, and everything that changed alongside SpaceWorks 0.12.0.</p>
     <div class="ct">
-      <ol class="toc"><li><span class="toc-no">01</span><span class="toc-name">Brand idea and voice</span><span class="toc-pg">04</span></li><li><span class="toc-no">02</span><span class="toc-name">Logo</span><span class="toc-pg">07</span></li><li><span class="toc-no">03</span><span class="toc-name">Logo in motion and loader</span><span class="toc-pg">12</span></li><li><span class="toc-no">04</span><span class="toc-name">Colour, status and charts</span><span class="toc-pg">17</span></li><li><span class="toc-no">05</span><span class="toc-name">Typography and the font limitation</span><span class="toc-pg">25</span></li><li><span class="toc-no">06</span><span class="toc-name">Light and dark theming</span><span class="toc-pg">30</span></li><li><span class="toc-no">07</span><span class="toc-name">Motion</span><span class="toc-pg">32</span></li><li><span class="toc-no">08</span><span class="toc-name">Graphics, icons and imagery</span><span class="toc-pg">36</span></li><li><span class="toc-no">09</span><span class="toc-name">Mascot: Patch</span><span class="toc-pg">39</span></li><li><span class="toc-no">10</span><span class="toc-name">Components, UX, rules and accessibility</span><span class="toc-pg">41</span></li><li><span class="toc-no">11</span><span class="toc-name">Applications</span><span class="toc-pg">45</span></li><li><span class="toc-no">12</span><span class="toc-name">Resources and colophon</span><span class="toc-pg">49</span></li></ol>
+      <ol class="toc"><li><span class="toc-no">01</span><span class="toc-name">Brand idea and voice</span><span class="toc-pg">04</span></li><li><span class="toc-no">02</span><span class="toc-name">Logo</span><span class="toc-pg">07</span></li><li><span class="toc-no">03</span><span class="toc-name">Logo in motion and loader</span><span class="toc-pg">12</span></li><li><span class="toc-no">04</span><span class="toc-name">Colour, status and charts</span><span class="toc-pg">17</span></li><li><span class="toc-no">05</span><span class="toc-name">Typography and the font limitation</span><span class="toc-pg">25</span></li><li><span class="toc-no">06</span><span class="toc-name">Light and dark theming</span><span class="toc-pg">30</span></li><li><span class="toc-no">07</span><span class="toc-name">Motion</span><span class="toc-pg">32</span></li><li><span class="toc-no">08</span><span class="toc-name">Graphics, icons and imagery</span><span class="toc-pg">36</span></li><li><span class="toc-no">09</span><span class="toc-name">Mascot: Woku</span><span class="toc-pg">39</span></li><li><span class="toc-no">10</span><span class="toc-name">Components, UX, rules and accessibility</span><span class="toc-pg">41</span></li><li><span class="toc-no">11</span><span class="toc-name">Applications</span><span class="toc-pg">45</span></li><li><span class="toc-no">12</span><span class="toc-name">Resources and colophon</span><span class="toc-pg">49</span></li></ol>
       <div class="lbl" style="margin-top:56px">How to read the pages</div>
       <div class="g4 mt16 sm">
         <div class="row" style="gap:14px;align-items:flex-start"><div style="flex:none;width:44px;height:44px;border-radius:10px;background:rgb(var(--b-warm-cream));border:1px solid rgb(var(--b-deep-ink))"></div><p><b>Cream</b> pages show rules and the light theme.</p></div>
@@ -66,7 +66,7 @@
           <tr><td class="h4">Colour roles</td><td>Seven colours and four tested pairs.</td><td>Product tokens for both themes: fills vs inks, <span class="code">line</span> vs <span class="code">outline</span>, status softs, scrim, chart series and loader colours.</td><td>316, 363</td></tr>
           <tr><td class="h4">Charts</td><td>Not covered.</td><td>Five bright brand colours as series, the <b>same hex in both themes</b>; a 1 px edge on fills and a 4 px casing under lines carry the contrast.</td><td>SW-380</td></tr>
           <tr><td class="h4">Status</td><td>Add a word or icon.</td><td>The <b>word is mandatory</b>. Small marks are solid in both themes; large callouts go soft in dark.</td><td>D6</td></tr>
-          <tr><td class="h4">New sections</td><td>17 pages.</td><td>Logo in motion, theming, charts, mascot Patch, components, UX patterns, product rules, accessibility, ID cards, signage and social.</td><td></td></tr>
+          <tr><td class="h4">New sections</td><td>17 pages.</td><td>Logo in motion, theming, charts, mascot Woku, components, UX patterns, product rules, accessibility, ID cards, signage and social.</td><td></td></tr>
         </tbody>
       </table>
       <p class="sm mut mt16">Unchanged: the purpose and personality, the seven brand colours, the logo masters, clear space (H ÷ 4), minimum sizes and the voice.</p>
@@ -908,7 +908,7 @@
       <div class="g4" style="row-gap:28px">
         <div><div class="no lbl">01 · One class</div><p class="sm mt8">Dark is <span class="code">html.dark</span>. Every colour is a token redefined under <span class="code">:root.dark</span>. Components read tokens, never hex.</p></div>
         <div><div class="no lbl">02 · No flash</div><p class="sm mt8">A pre-paint script reads the saved choice before first paint. <span class="code">theme-color</span> is <span class="code">#FFF4E8</span> light and <span class="code">#000000</span> dark.</p></div>
-        <div><div class="no lbl">03 · Artwork per theme</div><p class="sm mt8">Logo: full colour on light, reversed Cream on dark. Patch: <span class="code">mascot/dark/</span>. Box: the <span class="code">.dk</span> drawing. Illustrations ship as twins.</p></div>
+        <div><div class="no lbl">03 · Artwork per theme</div><p class="sm mt8">Logo: full colour on light, reversed Cream on dark. Woku: <span class="code">mascot/dark/</span>. Box: the <span class="code">.dk</span> drawing. Illustrations ship as twins.</p></div>
         <div><div class="no lbl">04 · Inks, not fills</div><p class="sm mt8">Coloured text and icons use <span class="code">*-ink</span>. Teal as text on black is <span class="code">#80B1A6</span>, never <span class="code">#006E63</span>.</p></div>
         <div><div class="no lbl">05 · Edges on black</div><p class="sm mt8">Cards and the sidebar get a 1 px <span class="code">line</span>. Anything a person must find (inputs, segmented controls) uses <span class="code">outline</span>, at least 3 : 1.</p></div>
         <div><div class="no lbl">06 · Layers, not glow</div><p class="sm mt8">Raise by one lightness step: 0, 11, 20, 28. Never skip a step to make something pop, and never add a custom “elevated” grey.</p></div>
@@ -1065,7 +1065,7 @@
             <li>Durations drop to 0, distances to 0; only fades remain.</li>
             <li>Scroll is instant; View Transitions are skipped.</li>
             <li>The scroll story becomes a plain page, top to bottom.</li>
-            <li>Patch shows frame one; the 404 “z” stops.</li>
+            <li>Woku stands still; the 404 “z” stops.</li>
           </ul>
           <p class="xs mut" style="position:absolute;left:24px;bottom:20px;right:24px"><span class="code">@media (prefers-reduced-motion: reduce)</span></p>
         </div>
@@ -1202,7 +1202,7 @@
       <div>
         <div class="lbl">Illustration twins · light</div>
         <div class="row mt12" style="gap:16px;align-items:flex-end">
-          <img src="../../../mascot/original/walk/patch-walk.png" alt="" style="width:230px;display:block">
+          <img src="../../../mascot/poses/your-tool.webp" alt="" style="width:230px;display:block">
           <div style="width:150px;height:150px;display:flex;align-items:center;justify-content:center"><div style="width:110px;height:110px;border-radius:22px;background:rgb(var(--color-accent));color:rgb(var(--color-on-accent));display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:600">SK</div></div>
         </div>
         <p class="xs mut mt8">Plain artwork on light. A tenant logo shown as supplied.</p>
@@ -1216,7 +1216,7 @@
       <div class="th-dark">
         <div class="lbl">Illustration twins · dark</div>
         <div class="row mt12" style="gap:16px;align-items:flex-end">
-          <img src="../../../mascot/dark/walk/patch-walk.png" alt="" style="width:230px;display:block">
+          <img src="../../../mascot/dark/poses/your-tool.webp" alt="" style="width:230px;display:block">
           <div style="width:150px;height:150px;display:flex;align-items:center;justify-content:center"><div style="width:110px;height:110px;border-radius:22px;background:rgb(var(--color-accent));color:rgb(var(--color-on-accent));display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:600;border:1px solid rgb(var(--color-outline))">SK</div></div>
         </div>
         <p class="xs mut mt8"><span class="code">-dark</span> artwork with the Cream sticker border. A tenant logo gets a <span class="code">line</span> edge if it would merge with black.</p>
@@ -1231,28 +1231,28 @@
   </div>
 </section>
 
-<!-- ===== 09 Mascot: meet Patch ===== -->
-<section class="pg cream th-light" data-sec="09 / Mascot" data-toc="Mascot: Patch" id="p39"><header class="hd"><span>space works / brand guidelines</span><span>09 / MASCOT</span></header><footer class="ft"><span>Design System v2.0 · Brand guidelines v2</span><b>39</b></footer>
+<!-- ===== 09 Mascot: meet Woku ===== -->
+<section class="pg cream th-light" data-sec="09 / Mascot" data-toc="Mascot: Woku" id="p39"><header class="hd"><span>space works / brand guidelines</span><span>09 / MASCOT</span></header><footer class="ft"><span>Design System v2.0 · Brand guidelines v2</span><b>39</b></footer>
   <div class="in">
-    <h1>Meet Patch.</h1>
-    <p class="sub">A painted wolf with a wrench: the friendly face for empty states and onboarding. The box stays the logo.</p>
+    <h1>Meet Woku.</h1>
+    <p class="sub">The workshop goblin. He looks grumpy. He helps anyway. The box stays the logo.</p>
     <div class="ct">
-      <img src="../../../mascot/original/patch.png" alt="Patch, the Space Works mascot" style="position:absolute;left:0;top:-10px;width:470px">
+      <img src="../../../mascot/woku.webp" alt="Woku, the Space Works mascot" style="position:absolute;left:0;top:-30px;width:520px">
       <div style="position:absolute;left:560px;right:0;top:0">
         <table class="tb" style="font-size:16px">
-          <thead><tr><th style="width:340px">What painted wolves do</th><th>What it says about Space Works</th></tr></thead>
+          <thead><tr><th style="width:180px">Woku</th><th>What it means on a screen</th></tr></thead>
           <tbody>
-            <tr><td><b>No two coats are alike.</b></td><td>Very different makers, all one pack.</td></tr>
-            <tr><td><b>They vote by sneezing.</b> Enough sneezes and the pack moves.</td><td>The community decides together. Everyone gets a voice.</td></tr>
-            <tr><td><b>They look after everyone.</b> Pups eat first; food is brought back to the sick and old.</td><td>A commons: access for everyone, nobody left behind.</td></tr>
-            <tr><td><b>They succeed as a team.</b></td><td>Collaboration over lone genius.</td></tr>
-            <tr><td><b>They are endangered.</b></td><td>A real story and a cause worth telling.</td></tr>
+            <tr><td><b>Job</b></td><td>Says the small human things: welcome, thank you for bringing it back, that page is not here.</td></tr>
+            <tr><td><b>Wants</b></td><td>Every tool back on its hook.</td></tr>
+            <tr><td><b>Flaw</b></td><td>Sighs before he helps.</td></tr>
+            <tr><td><b>Speaks</b></td><td>Short and dry, never mean: “You brought it back. Good.”</td></tr>
+            <tr><td><b>Never</b></td><td>Blames a person, blocks a task, or shows up where someone works fast.</td></tr>
           </tbody>
         </table>
         <div class="g3 mt24 sm">
-          <p><b>Why “Patch”.</b> The patchwork coat, patching things up, a software patch. Easy to say in any language.</p>
-          <p><b>Honest detail.</b> Sneeze votes are not equal; say “everyone gets a voice”, not “one dog, one vote”.</p>
-          <p><b>Anatomy.</b> Huge round ears, kind dark eyes, silver wrench, Maker Teal badge with a Warm Yellow orbit. Never fierce, never mirrored.</p>
+          <p><b>The helmet.</b> Lime, ribbed, one size too big. It is how you know him at any size. Only shock lifts it.</p>
+          <p><b>The face.</b> Half-shut black eyes with a low orange glow, long ears, one small ink mouth. No fangs.</p>
+          <p><b>The cape.</b> Dark green with the white box printed on it. The print is part of the drawing, not a logo lockup.</p>
         </div>
       </div>
     </div>
@@ -1263,54 +1263,63 @@
 <section class="pg split th-light" data-sec="09 / Mascot" id="p40"><header class="hd"><span>space works / brand guidelines</span><span>09 / MASCOT</span></header><footer class="ft"><span>Design System v2.0 · Brand guidelines v2</span><b>40</b></footer>
   <div class="bleed th-dark" style="position:absolute;left:720px;top:0;right:0;bottom:0;background:rgb(var(--color-bg))"></div>
   <div class="in">
-    <h1>Patch on light and dark.</h1>
+    <h1>Woku on light and dark.</h1>
     <p class="sub" style="width:640px">On dark surfaces use <span class="code">mascot/dark/</span>: the same art with a thin Warm Cream sticker border.</p>
     <div class="ct" style="display:grid;grid-template-columns:1fr 1fr;gap:128px">
       <div>
-        <div class="row" style="gap:20px;align-items:center">
-          <img src="../../../mascot/original/patch.png" alt="" style="width:200px;display:block">
-          <div class="sm"><div class="lbl">Plain files · light surfaces</div><p class="mt8">Warm Cream, white and the light brand colours. Patch's dark outline reads at 6 to 14.5 : 1 on cream.</p></div>
-        </div>
-        <div class="lbl mt24">The sneeze loop · 7 s · eight frames</div>
+        <div class="lbl">Eight expressions · each one also moves</div>
         <div class="pstrip mt12">
-          <figure><img src="../../../mascot/original/frames/patch-01-idle.png" alt=""><figcaption>0.0 s</figcaption></figure>
-          <figure><img src="../../../mascot/original/frames/patch-02-blink.png" alt=""><figcaption>2.0</figcaption></figure>
-          <figure><img src="../../../mascot/original/frames/patch-03-left-ear.png" alt=""><figcaption>3.5</figcaption></figure>
-          <figure><img src="../../../mascot/original/frames/patch-04-right-ear.png" alt=""><figcaption>4.0</figcaption></figure>
-          <figure><img src="../../../mascot/original/frames/patch-05-sneeze-prep.png" alt=""><figcaption>5.3</figcaption></figure>
-          <figure><img src="../../../mascot/original/frames/patch-06-sneeze.png" alt=""><figcaption><b>5.6</b></figcaption></figure>
-          <figure><img src="../../../mascot/original/frames/patch-07-recover.png" alt=""><figcaption>6.0</figcaption></figure>
-          <figure><img src="../../../mascot/original/frames/patch-08-back-to-idle.png" alt=""><figcaption>6.6</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/grumpy.webp" alt=""><figcaption>Grumpy</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/happy.webp" alt=""><figcaption>Happy</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/sly.webp" alt=""><figcaption>Sly</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/shock.webp" alt=""><figcaption>Shock</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/angry.webp" alt=""><figcaption>Angry</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/sad.webp" alt=""><figcaption>Sad</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/sleep.webp" alt=""><figcaption>Sleep</figcaption></figure>
+          <figure><img src="../../../mascot/expressions/side.webp" alt=""><figcaption>Side eye</figcaption></figure>
         </div>
-        <p class="xs mut mt8">Idle, blink, left ear, right ear, sneeze prep, sneeze (the vote), recover, back to idle.</p>
-        <div class="lbl mt24">Where Patch goes</div>
+        <div class="lbl mt24">Poses, named after the moment</div>
+        <div class="pstrip six mt12">
+          <figure><img src="../../../mascot/poses/welcome.webp" alt=""><figcaption>Welcome</figcaption></figure>
+          <figure><img src="../../../mascot/poses/returned.webp" alt=""><figcaption>Returned</figcaption></figure>
+          <figure><img src="../../../mascot/poses/new-stock.webp" alt=""><figcaption>New stock</figcaption></figure>
+          <figure><img src="../../../mascot/poses/your-tool.webp" alt=""><figcaption>Your tool</figcaption></figure>
+          <figure><img src="../../../mascot/poses/scan.webp" alt=""><figcaption>Scan</figcaption></figure>
+          <figure><img src="../../../mascot/poses/no-access.webp" alt=""><figcaption>No access</figcaption></figure>
+        </div>
+        <div class="lbl mt24">Where Woku goes</div>
         <ul class="bul sm mt8">
-          <li>Empty states, the 404 page, onboarding, a few still moments, merch.</li>
+          <li>Empty states, the 404 page, onboarding, a few still moments, merch. One per layout.</li>
           <li><b>Never in staff chrome</b>; never looping beside work or on shared screens.</li>
+          <li>Overdue is for the borrower’s eyes only.</li>
         </ul>
       </div>
       <div class="th-dark">
-        <div class="row" style="gap:20px;align-items:center">
-          <img src="../../../mascot/dark/patch.png" alt="" style="width:200px;display:block">
-          <div class="sm"><div class="lbl">mascot/dark/ · dark surfaces only</div><p class="mt8">The outline alone measures about 1.0 to 2.3 : 1 on Deep Ink and vanishes. The Cream border (4 px per 256 px) is the one approved outline.</p></div>
-        </div>
-        <div class="lbl mt24">The same frames, dark set</div>
+        <div class="lbl">The same faces, dark set</div>
         <div class="pstrip mt12">
-          <figure><img src="../../../mascot/dark/frames/patch-01-idle.png" alt=""><figcaption>0.0 s</figcaption></figure>
-          <figure><img src="../../../mascot/dark/frames/patch-02-blink.png" alt=""><figcaption>2.0</figcaption></figure>
-          <figure><img src="../../../mascot/dark/frames/patch-03-left-ear.png" alt=""><figcaption>3.5</figcaption></figure>
-          <figure><img src="../../../mascot/dark/frames/patch-04-right-ear.png" alt=""><figcaption>4.0</figcaption></figure>
-          <figure><img src="../../../mascot/dark/frames/patch-05-sneeze-prep.png" alt=""><figcaption>5.3</figcaption></figure>
-          <figure><img src="../../../mascot/dark/frames/patch-06-sneeze.png" alt=""><figcaption><b>5.6</b></figcaption></figure>
-          <figure><img src="../../../mascot/dark/frames/patch-07-recover.png" alt=""><figcaption>6.0</figcaption></figure>
-          <figure><img src="../../../mascot/dark/frames/patch-08-back-to-idle.png" alt=""><figcaption>6.6</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/grumpy.webp" alt=""><figcaption>Grumpy</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/happy.webp" alt=""><figcaption>Happy</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/sly.webp" alt=""><figcaption>Sly</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/shock.webp" alt=""><figcaption>Shock</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/angry.webp" alt=""><figcaption>Angry</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/sad.webp" alt=""><figcaption>Sad</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/sleep.webp" alt=""><figcaption>Sleep</figcaption></figure>
+          <figure><img src="../../../mascot/dark/expressions/side.webp" alt=""><figcaption>Side eye</figcaption></figure>
         </div>
-        <p class="xs mut mt8">Same canvas as the light twin, so a dark file drops in and frames still line up.</p>
+        <div class="lbl mt24">More poses, dark set</div>
+        <div class="pstrip six mt12">
+          <figure><img src="../../../mascot/dark/poses/this-way.webp" alt=""><figcaption>This way</figcaption></figure>
+          <figure><img src="../../../mascot/dark/poses/lost-page.webp" alt=""><figcaption>404</figcaption></figure>
+          <figure><img src="../../../mascot/dark/poses/thinking.webp" alt=""><figcaption>Thinking</figcaption></figure>
+          <figure><img src="../../../mascot/dark/poses/nothing-here.webp" alt=""><figcaption>Empty</figcaption></figure>
+          <figure><img src="../../../mascot/dark/poses/something-broke.webp" alt=""><figcaption>Our error</figcaption></figure>
+          <figure><img src="../../../mascot/dark/poses/overdue.webp" alt=""><figcaption>Overdue</figcaption></figure>
+        </div>
         <div class="lbl mt24">Rules</div>
         <ul class="bul sm mt8">
-          <li>Pick the file from the page theme, so only one downloads.</li>
-          <li>Reduced motion shows the idle frame only.</li>
-          <li>Coat browns and the silver wrench belong to the art; never use them as UI colours.</li>
+          <li>Pick the file from the page theme, so only one downloads. The canvas is the same.</li>
+          <li>Reduced motion shows the still. Never mirror him: use <span class="code">walk/woku-walk-left</span>.</li>
+          <li>Lime, skin cream and cape green belong to the art; never use them as UI colours.</li>
         </ul>
       </div>
     </div>
@@ -1651,7 +1660,7 @@
             <tr><td class="code">tokens/tokens.json · tokens.css</td><td>Every colour for light and dark, chart, loader, card and motion tokens; @font-face</td></tr>
             <tr><td class="code">fonts/</td><td>Gilroy Light and ExtraBold (free), Outfit and Unbounded (OFL), with licences</td></tr>
             <tr><td class="code">motion/box-open/</td><td>Loader CSS, SVG markup, demo page, React LogoLoader, BoxSpinner, AnimatedLogoMark</td></tr>
-            <tr><td class="code">mascot/ · mascot/dark/</td><td>Patch: hero, sneeze loop, walk cycles; full, original and compressed; dark sticker set</td></tr>
+            <tr><td class="code">mascot/ · mascot/dark/</td><td>Woku: hero, poses, expressions, loops, walk, 3D files; dark sticker set</td></tr>
             <tr><td class="code">icons/</td><td>favicon.svg, app icons 16 to 512, social card 1200 × 630</td></tr>
             <tr><td class="code">docs/ui-brand-spec.md</td><td>Token derivations, contrast matrices, states, status pills, type scale, logo use</td></tr>
             <tr><td class="code">docs/theming.md · motion.md</td><td>How to build the light/dark switch; every animation and the which-where table</td></tr>

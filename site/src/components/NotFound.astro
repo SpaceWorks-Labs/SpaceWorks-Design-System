@@ -1,13 +1,13 @@
 ---
-// The 404 page: Patch walking over with the wrench (the house poster-and-Play pattern from MediaEnhancements, so it
+// The 404 page: Woku shrugging, dots ticking over his helmet (the house poster-and-Play pattern from MediaEnhancements, so it
 // never autoplays), a light-hearted line that the page is still being built, and the ways back into the docs.
 import { LinkButton } from '@astrojs/starlight/components';
 import { media, thumb } from './media';
 import { kitUrl } from './kit-url';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const patch = (theme: 'light' | 'dark') => {
-  const path = theme === 'dark' ? 'mascot/dark/compressed/walk/patch-walk-animated.webp' : 'mascot/compressed/walk/patch-walk-animated.webp';
+const woku = (theme: 'light' | 'dark') => {
+  const path = theme === 'dark' ? 'mascot/dark/loops/lost.webp' : 'mascot/loops/lost.webp';
   return { ...thumb(path), 'data-animation': media[path]?.animated ? kitUrl(path) : undefined };
 };
 const links = [
@@ -21,12 +21,12 @@ const links = [
 <div class="not-content sw-404">
   <p class="sw-404__code" aria-hidden="true">404</p>
   {(['light', 'dark'] as const).map((theme) => (
-    <span class={`sw-404__patch sw-404__patch--${theme}`}>
-      <img {...patch(theme)} alt="Patch, the Space Works mascot, walking over with a wrench" decoding="async" />
+    <span class={`sw-404__woku sw-404__woku--${theme}`}>
+      <img {...woku(theme)} alt="Woku, the Space Works mascot, shrugging in his lime helmet" decoding="async" />
     </span>
   ))}
   <p class="sw-404__lead">
-    Patch has fetched the wrench and our designer is on it. This page has not been built yet, or the address has a
+    Woku looked everywhere, twice, and is not impressed. This page has not been built yet, or the address has a
     typo.
   </p>
   <p class="sw-404__hint">Until it ships, these pages are ready:</p>

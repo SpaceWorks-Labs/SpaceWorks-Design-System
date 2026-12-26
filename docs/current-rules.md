@@ -147,6 +147,17 @@ Microsoft Clarity on the website without a consent banner: "no need for the cons
 
 **Occurrences:** [product rules, hosting of this design system](product-rules.md), [delivery general rules](delivery.md#1-rules-every-product-follows), [static sites](delivery.md#6-stack-5-static-sites-website-docs-design-system), [DS-11](decisions.md#ds-11--the-design-system-is-hosted-only-on-cloudflare), [DS-3](decisions.md#ds-3--starlight-design-site-on-github-pages).
 
+## CR-MASCOT-01
+
+**The mascot is Woku, the workshop goblin.** Patch, the painted wolf, is retired. Use the files in `mascot/` as they
+are, `mascot/dark/` on dark surfaces, one Woku per layout, a still under reduced motion, and never in staff chrome,
+kiosk, scanner, checkout or payment screens. The box symbol stays the logo. Retained passages that say Patch describe
+the earlier artwork; their placement and motion rules apply to Woku.
+
+**Deciding authority:** DS-17, **2026-12-26** (owner decision), later than DS-6, SW-54, SW-56, SW-57, SW-168 and SW-306.
+
+**Occurrences:** [DS-17](decisions.md#ds-17--woku-the-workshop-goblin-replaces-patch), [motion guide](motion.md), [lesson 18](lessons-learned.md), [delight](../motion/delight/README.md), [What's new in v2.8](whats-new-v2.8.md).
+
 ## CR-I18N-01
 
 **The design-system site is in eleven languages; only real translations are indexed.** The landing page and the core

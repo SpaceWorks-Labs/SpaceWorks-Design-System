@@ -84,7 +84,7 @@ How to read it:
 | DS-3 | Starlight design site on GitHub Pages | superseded by DS-11 |
 | DS-4 | Mobile UX spec and mobile motion stay in the app repos | current |
 | DS-5 | Space Works UX is our own spec, inspired by Yuyu | current |
-| DS-6 | Patch, the painted wolf mascot | current |
+| DS-6 | Patch, the painted wolf mascot | superseded by DS-17 |
 | DS-7 | Brand kit v1 and Figma exports are the source of truth | current |
 | DS-8 | Dark token retune, then "teal-lit" dark | superseded by SW-225 then SW-316 |
 | DS-9 | Links and Pages move to the SpaceWorks-Labs organisation | current |
@@ -92,6 +92,7 @@ How to read it:
 | DS-11 | The design system is hosted only on Cloudflare | current |
 | DS-12 | Cloudflare Web Analytics on the public sites, Clarity on the website | current |
 | DS-13 | Site performance: off-screen loops pause, loader CSS per page, landing splash | current |
+| DS-17 | Woku, the workshop goblin, replaces Patch | current |
 
 Count: 70 entries, 58 from the ledger (SW-) and 12 design-only (DS-). Ledger decisions 219, 220, 222 and the
 other fonts and dark-mode steps are listed separately because each one changed the rules at a different date.
@@ -99,6 +100,24 @@ other fonts and dark-mode steps are listed separately because each one changed t
 ---
 
 ## Decisions, newest first
+
+### DS-17 — Woku, the workshop goblin, replaces Patch
+- **Date:** 26 December
+- **Decision:** (1) The mascot is Woku, a small, grumpy, helpful workshop goblin in a lime hard hat and a dark green
+  cape printed with the white Space Works box. He replaces Patch, the painted wolf, everywhere; Patch's files are
+  removed from `mascot/` and stay only in the git history. (2) Woku is a 3D model built by code. Its poses,
+  expressions, animations, dark set and 3D files (`.blend`, `.glb`) all come from `mascot/3d/`. (3) The mascot rules
+  carry over: the box symbol stays the logo, one bold moment per layout, never in staff chrome, a still under reduced
+  motion, never recoloured or mirrored, and a Warm Cream sticker border on dark surfaces only (SW-56). The box printed
+  on his cape is part of the artwork and is the one place the symbol appears with the mascot. (4) The reference React
+  parts are renamed `NotFoundWoku`, `WokuMoment` and `woku.css`; behaviour, sizes and timing are unchanged, and the
+  walk sheets keep Patch's shape (eight 256 × 176 frames, eyes shut on frame 6).
+- **Why:** The owner asked for a new mascot that is funny, cartoonish, simple and unique, chose the cream goblin over
+  five flat characters and a teal goblin, named him Woku, and asked for Patch to be replaced completely.
+- **Status:** current. Supersedes DS-6. Where SW-54, SW-56, SW-57, SW-168 and SW-306 say Patch, read Woku; their rules
+  stay.
+- **Implemented in:** `mascot/`, `site/scripts/export-mascot.mjs`, `motion/delight/`, `brand/guidelines-v2/`. Product
+  apps adopt him in their own repositories.
 
 ### DS-16 — The software's search terms belong to the website; the makerspace and TinkerSpace pages redirect there
 - **Date:** 6 December
@@ -884,7 +903,7 @@ other fonts and dark-mode steps are listed separately because each one changed t
   they vote by sneezing (the community decides together), they look after the whole pack (a commons, nobody
   left behind), they succeed as a team, and they are endangered. The name "Patch" nods to the patchwork coat,
   to repair and maker culture, and to a software patch. Other animals were already taken by other brands.
-- **Status:** current.
+- **Status:** superseded by DS-17 (26 December).
 - **Implemented in:** `mascot/` (see `mascot/README.md`). Commits `114a64b`, `fc22f06`, `8cad666`.
 
 ### DS-5 — Space Works UX is our own spec, inspired by Yuyu
@@ -983,6 +1002,8 @@ These are kept so the history and the reasons for each change stay visible. Each
 - **SW-151** (no mascot on the banner) was refined by **SW-152** (only if it looks professional), then
   settled by **SW-168** (Patch peeking from a corner).
 - **SW-106's** "banner last" was replaced by **SW-168** (README now).
+- **DS-6** (Patch) is replaced by **DS-17** (Woku). The placement, dark-surface and reduced-motion rules above now
+  apply to Woku.
 
 ### Other replaced details
 

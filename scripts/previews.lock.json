@@ -20,7 +20,7 @@
     "motion/scroll-reveal/scroll-reveal.css": "d33fe4546bb18f2235a2a945a6f853330336744edaba8ce4e703dedd91967768",
     "motion/scroll-reveal/scroll-reveal.js": "0622e8eb903428eb480ca07b3a58e85e20ee0511914884c88e7deb7fa5eed9b0",
     "motion/feedback/feedback.css": "7d9a2ef039603eebc4bce97051b783e9577edc626e772e1dfd7fee95ef7fb226",
-    "motion/delight/delight.css": "1f3a6617fd7e025d9005ad4e6eada79335828134206c6a35be61f665fdaea011",
+    "motion/delight/delight.css": "dab934965f86d0a9707ee65fcc2bd234cd69a3636946e30c1498b5ea5f3f361c",
     "motion/kiosk-display/kiosk-display.css": "d18d817f2f1ffcee2cd13b38872d66e52fd13d1ea0ed77cf84cfa97fc3def9a0",
     "motion/search/search.css": "8a98436675853b019a0b4e10b956afad95afb8542b5cd4c0a8f2324296f9683b",
     "motion/route-transition/demo.html": "2f5ba40bec2f8bb3d4e786b8f1864a87e035c031a3c5642c404f37425f5bdab5",
@@ -33,7 +33,7 @@
     "motion/hover-press/demo.html": "612df6f56544c7c5ada2f64181f4b328f65b3bcd5372401895da35148b4f6bf3",
     "motion/scroll-reveal/demo.html": "da91af684a9f277dae4c6b35d0410ffbd6ea13f0481087b4031cfea90b05df19",
     "motion/feedback/demo.html": "e39424ee61bdb1e4317b319fd561b3cad1c0ce8a7d48dfb81dea388d7212dffb",
-    "motion/delight/demo.html": "3705d43b5e85f34d531969e8a7ca7f1d7e3b01de511f9eecc7cab59d61d3f4e8",
+    "motion/delight/demo.html": "106edb97c190230a9494bb0d34131767b2bf5070a36bbc52719cd3199cb0c7c3",
     "motion/kiosk-display/demo.html": "58ef760d87f3e97f8da7014508ddc23c0f1eac30182b602bb0e073c02975928a",
     "motion/search/demo.html": "79749a9d4e10d974c68547a4d35da8f2b1bbf4058936e28847aefa6e326d2091"
   }

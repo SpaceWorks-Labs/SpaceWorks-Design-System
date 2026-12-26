@@ -16,7 +16,7 @@
       "tableRows": 132,
       "links": 1,
       "codeBlocks": 39,
-      "unchangedHash": true
+      "unchangedHash": false
     },
     {
       "source": "docs/ui-brand-spec.md",
@@ -24,7 +24,7 @@
       "tableRows": 364,
       "links": 1,
       "codeBlocks": 1,
-      "unchangedHash": true
+      "unchangedHash": false
     },
     {
       "source": "docs/ux-screens-longtail.md",
@@ -32,7 +32,7 @@
       "tableRows": 171,
       "links": 0,
       "codeBlocks": 43,
-      "unchangedHash": true
+      "unchangedHash": false
     },
     {
       "source": "docs/decisions.md",

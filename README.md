@@ -11,7 +11,7 @@
 The Space Works design system: brand guidelines, logo masters, icons, fonts, design tokens and the UX
 pattern specs. Use it as a git submodule in any Space Works project so every surface draws from one source.
 
-**Version: Space Works Design System v2.7.4** (`VERSION` = `2.7.4`). What changed is in [`docs/whats-new-v2.7.4.md`](docs/whats-new-v2.7.4.md), [`docs/whats-new-v2.7.3.md`](docs/whats-new-v2.7.3.md), [`docs/whats-new-v2.7.2.md`](docs/whats-new-v2.7.2.md), [`docs/whats-new-v2.7.1.md`](docs/whats-new-v2.7.1.md) and [`docs/whats-new-v2.7.md`](docs/whats-new-v2.7.md); earlier releases are in [`docs/whats-new-v2.6.3.md`](docs/whats-new-v2.6.3.md), [`docs/whats-new-v2.6.2.md`](docs/whats-new-v2.6.2.md), [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md), [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md), [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
+**Version: Space Works Design System v2.8.0** (`VERSION` = `2.8.0`). What changed is in [`docs/whats-new-v2.8.md`](docs/whats-new-v2.8.md), [`docs/whats-new-v2.7.4.md`](docs/whats-new-v2.7.4.md), [`docs/whats-new-v2.7.3.md`](docs/whats-new-v2.7.3.md), [`docs/whats-new-v2.7.2.md`](docs/whats-new-v2.7.2.md), [`docs/whats-new-v2.7.1.md`](docs/whats-new-v2.7.1.md) and [`docs/whats-new-v2.7.md`](docs/whats-new-v2.7.md); earlier releases are in [`docs/whats-new-v2.6.3.md`](docs/whats-new-v2.6.3.md), [`docs/whats-new-v2.6.2.md`](docs/whats-new-v2.6.2.md), [`docs/whats-new-v2.6.1.md`](docs/whats-new-v2.6.1.md), [`docs/whats-new-v2.6.md`](docs/whats-new-v2.6.md), [`docs/whats-new-v2.5.1.md`](docs/whats-new-v2.5.1.md), [`docs/whats-new-v2.5.md`](docs/whats-new-v2.5.md) and the changelog below.
 
 > **Historical (v2.1.0, 2026-11-13; the current version is in the line at the top):** `VERSION` then read `2.1.0`; this is the additive publication target under decision 397, pending its tag and release. The v2.0.1 description above remains release history. (3-N01) — supersedes the version line above; see [current release guidance](docs/current-rules.md#cr-release-01) and [v2.1 notes](docs/whats-new-v2.1.md).
 
@@ -37,7 +37,9 @@ pattern specs. Use it as a git submodule in any Space Works project so every sur
 
 > **v2.7.3 (2026-12-03):** untranslated language pages redirect to English instead of being published `noindex`, and Markdown copies name their page as canonical, fixing Search Console's indexing reports (DS-15); broken source links, short search descriptions and stale product-version lines are fixed. `VERSION` read **2.7.3**. Token values are unchanged; only the contrast matrix's WCAG links (and its checksum in `tokens/exports-manifest.json`) and the web starter's logo size attributes change in the kit.
 
-> **v2.7.4 (2026-12-06):** the makerspace management and TinkerSpace pages, in every language, are retired and redirect permanently to the Space Works website, which owns those search terms (DS-16). `VERSION` now reads **2.7.4**. The kit is unchanged.
+> **v2.7.4 (2026-12-06):** the makerspace management and TinkerSpace pages, in every language, are retired and redirect permanently to the Space Works website, which owns those search terms (DS-16). `VERSION` read **2.7.4**. The kit is unchanged.
+
+> **v2.8.0 (2026-12-27):** Woku, the workshop goblin, replaces Patch as the mascot (DS-17): a 3D character with twelve poses, eight expressions, fourteen loops, a walk, a dark set and `.blend` and `.glb` files. The reference `NotFoundPatch`, `PatchMoment` and `patch.css` are renamed for him, and every `mascot/patch*` path is gone. `VERSION` now reads **2.8.0**. Tokens, components and other motion are unchanged.
 
 ```bash
 git submodule add https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System.git design
@@ -123,7 +125,7 @@ The best screen per component or pattern area (product rules [section 12.6](docs
 |---|---|
 | `brand/` | `space-works-brand-guidelines-v2.pdf` (current, 50 pages, built from `brand/guidelines-v2/`) and `space-works-brand-guidelines-v1.pdf` — the source of truth for logo, colour, type, icons and voice; where they differ, v2 wins |
 | `logo/` | Ten vector masters exported directly from Figma, with matching 4× PNGs: `symbol`, `symbol-reversed`, `symbol-one-colour-ink`, `lockup-stacked`, `lockup-stacked-reversed`, `lockup-stacked-one-colour-ink`, `lockup-horizontal`, `lockup-horizontal-reversed`, `lockup-horizontal-one-colour-ink`, `app-icon` |
-| `mascot/` | **Patch**, the painted wolf mascot, cut from the approved concept sheets in `mascot/concept/` and traced to vector SVG: `patch.svg` (hero), `patch-animated.webp`/`.svg`/`.gif` (the 7-second sneeze loop) and its eight `frames/`, plus `walk/` (the walking pose, walk cycle and its frames) and `walk-left/` (the approved left-facing walk), with high-resolution PNGs. `mascot/original/` keeps every piece's exact pixels from the sheets (lossless) and `mascot/compressed/` has lighter SVGs, `.svgz` and small WebPs. `mascot/dark/` is every piece with a thin Warm Cream sticker border for dark surfaces only (full SVGs, lossless PNGs, WebPs and GIFs, plus lite SVGs, `.svgz` and small WebPs in `dark/compressed/`). Story and usage rules in `mascot/README.md` |
+| `mascot/` | **Woku**, the workshop goblin mascot: `woku` (hero), `icon`, four `views/`, eight `expressions/`, twelve `poses/`, fourteen animated `loops/` and the `walk/` sheets, as PNG, WebP and GIF; `dark/` holds the same files with a thin Warm Cream sticker border for dark surfaces only; `3d/` holds the `.blend` and `.glb` files and the scripts that build him. Character, usage rules and build steps in `mascot/README.md` |
 | `icons/` | `favicon.svg`, PNG app icons (16, 32, 180, 192, 512) and the 1200×630 social card |
 | `fonts/` | Gilroy Light and ExtraBold (the free weights only, WOFF2), Outfit and Unbounded (OFL, WOFF2). See `fonts/README.md`. |
 | `tokens/` | `tokens.css` (`@font-face` + light/dark colour variables as RGB triplets) and `tokens.json` (the same colours as hex, plus the seven brand colours) |
@@ -147,9 +149,9 @@ The best screen per component or pattern area (product rules [section 12.6](docs
   weights that ship), Outfit for body and interface text, Unbounded for one short accent phrase per layout.
 - **Logo:** use the masters as supplied — no stretching, rotating, recolouring or effects. Clear space is
   a quarter of the symbol height on every side. Symbol at least 48 px; primary lockup at least 180 px wide.
-- **Mascot:** Patch, an African painted wolf carrying a wrench. Painted wolves vote by sneezing and look
-  after the whole pack, and no two coats are alike. Patch is the friendly face for empty states,
-  onboarding and merch; the box symbol stays the logo. See [mascot/README.md](mascot/README.md).
+- **Mascot:** Woku, the workshop goblin: small, cream and permanently unimpressed, in a lime hard hat and a dark green
+  cape. He is the friendly face for empty states, onboarding and merch; the box symbol stays the logo. See
+  [mascot/README.md](mascot/README.md).
 - **Voice:** clear, warm and specific. "No parts added yet. Add your first item." Brand name in copy:
   Space Works. Wordmark: space works.
 
@@ -168,6 +170,7 @@ Add the class `dark` to `<html>` for dark mode. The font URLs in `tokens.css` ar
 
 ## Changelog
 
+- **v2.8.0 — Woku replaces Patch (2026-12-27).** The mascot is now Woku, the workshop goblin, built in 3D from code in `mascot/3d/`. `mascot/` has his hero, icon, turnaround, eight expressions, twelve poses, fourteen animated loops and the left and right walk, light and dark, plus editable `.blend` and web-ready `.glb` files. Patch's files are removed; the reference 404 pet and moment are `NotFoundWoku`, `WokuMoment` and `woku.css`. See [`docs/whats-new-v2.8.md`](docs/whats-new-v2.8.md).
 - **v2.7.4 — the software's search terms stay on the website (2026-12-06).** The "Makerspace, hackerspace and fab lab management software" and "TinkerSpace" pages, in English and ten languages, competed in search with spaceworkslabs.tech for the software's own terms. They are retired: their 22 addresses redirect permanently to the website's makerspace management guide, its language home pages and its TinkerSpace page (`site/worker.js`). The landing page's TinkerSpace section and footer link to the website, and the site's keywords keep to the design system. See [`docs/whats-new-v2.7.4.md`](docs/whats-new-v2.7.4.md).
 - **v2.7.3 — untranslated pages redirect to English (2026-12-03).** The roughly 1,500 English fallback pages under other languages, which Search Console reported as "Excluded by 'noindex' tag", are no longer published; their addresses redirect permanently to English and menus link English directly. Markdown copies send a canonical `Link` header. The component pages' app-source links follow the product's `dev` branch, where the files live; every page has a 120–160 character description (now a build failure otherwise); pages that named SpaceWorks 0.12.0 as the current app say Space Works 1.0; heading-anchor labels are localised and kept out of the Markdown copies; and the logo images have intrinsic sizes. See [`docs/whats-new-v2.7.3.md`](docs/whats-new-v2.7.3.md).
 - **v2.7.2 — dependency security and a fresh gallery (2026-11-29).** Astro 7.4.13 and sharp 0.35.5 (postcss-selector-parser pinned to 6.1.6) close six Dependabot alerts; `npm audit` is clean. All 60 README captures are refreshed, adding TinkerSpace, Compared and the Malayalam landing page. See [`docs/whats-new-v2.7.2.md`](docs/whats-new-v2.7.2.md).
