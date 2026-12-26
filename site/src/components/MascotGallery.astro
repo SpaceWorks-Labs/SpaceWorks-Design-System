@@ -1,96 +1,125 @@
 ---
-// Patch from mascot/: the hero and the loops, the same on dark surfaces from mascot/dark/, the concept
-// sheets, then the frames of each loop. Cards preview the PNG/WebP. Downloads: the full vector SVG
-// and PNG (or WebP and GIF for a loop), the original pixels from the sheet (lossless), and the compressed
-// (lite) SVG.
+// Woku from mascot/: the hero and icon, the loops (expressions, then moves), the poses, the walk, the same art on
+// dark surfaces, and the 3D files. Cards preview the WebP; loops wait for Play.
 import { kitUrl } from './kit-url';
 import { thumb, media } from './media';
 import DownloadLink from './DownloadLink.astro';
 
-const files = [
-  { show: 'patch.png', name: 'Patch', use: 'Hero pose', surface: 'cream', downloads: ['patch.svg', 'patch.png', 'original/patch.png', 'compressed/patch.svg'] },
-  { show: 'patch-animated.webp', name: 'Patch, sneeze loop', use: '7-second loop', surface: 'white', downloads: ['patch-animated.webp', 'patch-animated.svg', 'patch-animated.gif', 'original/patch-animated.webp', 'compressed/patch-animated.svg'] },
-  { show: 'walk/patch-walk.png', name: 'Patch, walking', use: 'On its way', surface: 'cream', downloads: ['walk/patch-walk.svg', 'walk/patch-walk.png', 'original/walk/patch-walk.png', 'compressed/walk/patch-walk.svg'] },
-  { show: 'walk/patch-walk-animated.webp', name: 'Patch, walk cycle', use: '8 frames, 0.96 s', surface: 'sky', downloads: ['walk/patch-walk-animated.webp', 'walk/patch-walk-animated.svg', 'walk/patch-walk-animated.gif', 'original/walk/patch-walk-animated.webp', 'compressed/walk/patch-walk-animated.svg'] },
-  { show: 'walk-left/patch-walk-left-animated.webp', name: 'Patch, walking left', use: 'Heading left', surface: 'sky', downloads: ['walk-left/patch-walk-left-animated.webp', 'walk-left/patch-walk-left-animated.svg', 'walk-left/patch-walk-left-animated.gif', 'original/walk-left/patch-walk-left-animated.webp', 'compressed/walk-left/patch-walk-left-animated.svg'] },
-  { show: 'concept/patch-concept-sheet.webp', name: 'Concept sheet', use: 'Pose and sneeze loop', surface: 'cream', downloads: ['concept/patch-concept-sheet.webp'] },
-  { show: 'concept/patch-walk-sheet.webp', name: 'Walk sheet', use: 'Walk cycle', surface: 'cream', downloads: ['concept/patch-walk-sheet.webp'] },
-];
+type Card = { show: string; name: string; use: string; surface: string; alt: string; downloads: string[] };
+const still = (path: string, name: string, use: string, surface: string, alt: string): Card => ({ show: `${path}.webp`, name, use, surface, alt, downloads: [`${path}.webp`, `${path}.png`] });
+const loop = (path: string, name: string, use: string, surface: string, alt: string): Card => ({ show: `${path}.webp`, name, use, surface, alt, downloads: [`${path}.webp`, `${path}.gif`] });
 
-// Patch for dark surfaces: every file in dark/ has the Warm Cream sticker border.
-const darkFiles = [
-  { show: 'patch.png', name: 'Patch', use: 'Hero pose', downloads: ['patch.svg', 'patch.png', 'compressed/patch.svg'] },
-  { show: 'patch-animated.webp', name: 'Patch, sneeze loop', use: '7-second loop', downloads: ['patch-animated.webp', 'patch-animated.svg', 'patch-animated.gif', 'compressed/patch-animated.svg'] },
-  { show: 'walk/patch-walk.png', name: 'Patch, walking', use: 'On its way', downloads: ['walk/patch-walk.svg', 'walk/patch-walk.png', 'compressed/walk/patch-walk.svg'] },
-  { show: 'walk/patch-walk-animated.webp', name: 'Patch, walk cycle', use: '8 frames, 0.96 s', downloads: ['walk/patch-walk-animated.webp', 'walk/patch-walk-animated.svg', 'walk/patch-walk-animated.gif', 'compressed/walk/patch-walk-animated.svg'] },
-  { show: 'walk-left/patch-walk-left-animated.webp', name: 'Patch, walking left', use: 'Heading left', downloads: ['walk-left/patch-walk-left-animated.webp', 'walk-left/patch-walk-left-animated.svg', 'walk-left/patch-walk-left-animated.gif', 'compressed/walk-left/patch-walk-left-animated.svg'] },
-].map((f) => ({ ...f, show: `dark/${f.show}`, name: `${f.name}, on dark`, surface: 'ink', downloads: f.downloads.map((d) => `dark/${d}`) }));
-
-const loops = [
+const groups: { label: string; cards: Card[] }[] = [
   {
-    label: 'Sneeze loop frames',
-    frames: [
-      ['frames/patch-01-idle', '0.0 s', 'Idle'],
-      ['frames/patch-02-blink', '2.0 s', 'Blink'],
-      ['frames/patch-03-left-ear', '3.5 s', 'Left ear twitch'],
-      ['frames/patch-04-right-ear', '4.0 s', 'Right ear twitch'],
-      ['frames/patch-05-sneeze-prep', '5.3 s', 'Sneeze (prep)'],
-      ['frames/patch-06-sneeze', '5.6 s', 'Sneeze!'],
-      ['frames/patch-07-recover', '6.0 s', 'Recover'],
-      ['frames/patch-08-back-to-idle', '6.6–7.0 s', 'Back to idle'],
+    label: 'Hero and icon',
+    cards: [
+      still('woku', 'Woku', 'Hero', 'cream', 'Woku, a small cream goblin in a lime hard hat and dark green cape, holding a wrench with a crooked grin'),
+      still('icon', 'Woku, icon', 'Avatars and small sizes', 'white', 'Woku, head and shoulders'),
     ],
   },
   {
-    label: 'Walk cycle frames',
-    frames: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => [`walk/frames/patch-walk-0${n}`, `${((n - 1) * 0.12).toFixed(2)} s`, `Step ${n}`]),
+    label: 'Expressions, animated',
+    cards: [
+      loop('loops/grumpy', 'Grumpy', 'His normal face', 'cream', 'Woku, unimpressed'),
+      loop('loops/happy', 'Happy', 'It worked', 'citron', 'Woku laughing and bouncing'),
+      loop('loops/sly', 'Sly', 'Knows a shortcut', 'cream', 'Woku with a crooked grin, looking around'),
+      loop('loops/shock', 'Shock', 'The helmet flies off', 'sky', 'Woku shocked, his helmet flying up to show one curly hair'),
+      loop('loops/angry', 'Angry', 'Overdue, again', 'cream', 'Woku shaking with steam coming from his ears'),
+      loop('loops/sad', 'Sad', 'Our fault', 'sky', 'Woku with a tear on his cheek'),
+      loop('loops/sleep', 'Sleep', 'Nothing going on', 'white', 'Woku asleep, z’s floating up'),
+      loop('loops/side', 'Side eye', 'Are you sure?', 'cream', 'Woku looking sideways, waiting'),
+    ],
   },
   {
-    label: 'Walking left frames',
-    frames: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => [`walk-left/frames/patch-walk-left-0${n}`, `${((n - 1) * 0.12).toFixed(2)} s`, `Step ${n}`]),
+    label: 'Moves',
+    cards: [
+      loop('loops/wave', 'Wave', 'Welcome', 'cream', 'Woku waving'),
+      loop('loops/jump', 'Jump', 'It came back on time', 'citron', 'Woku jumping with both arms up'),
+      loop('loops/delivery', 'Delivery', 'New stock', 'cream', 'Woku bouncing with a Space Works box'),
+      loop('loops/lost', 'Lost', '404', 'sky', 'Woku shrugging'),
+      loop('loops/thinking', 'Thinking', 'A long wait', 'white', 'Woku with a hand on his chin'),
+      loop('loops/napping', 'Napping', 'Empty states', 'cream', 'Woku asleep sitting on the floor'),
+      loop('walk/woku-walk-right-animated', 'Walk right', '8 frames, 0.96 s', 'sky', 'Woku walking to the right'),
+      loop('walk/woku-walk-left-animated', 'Walk left', '8 frames, 0.96 s', 'sky', 'Woku walking to the left'),
+    ],
+  },
+  {
+    label: 'Poses',
+    cards: [
+      still('poses/welcome', 'Welcome', 'First visit', 'cream', 'Woku with one hand up'),
+      still('poses/returned', 'Returned', 'A tool came back', 'citron', 'Woku with both hands up'),
+      still('poses/new-stock', 'New stock', 'Items added', 'cream', 'Woku carrying a teal box'),
+      still('poses/your-tool', 'Your tool', 'Ready to collect', 'white', 'Woku holding a wrench'),
+      still('poses/scan', 'Scan', 'How to scan a label', 'cream', 'Woku holding a QR label'),
+      still('poses/no-access', 'No access', 'Induction needed', 'sky', 'Woku holding up a flat hand'),
+      still('poses/this-way', 'This way', 'The next step', 'cream', 'Woku pointing'),
+      still('poses/lost-page', 'Lost page', '404', 'sky', 'Woku shrugging'),
+      still('poses/thinking', 'Thinking', 'A long wait', 'white', 'Woku with a hand on his chin'),
+      still('poses/nothing-here', 'Nothing here', 'Empty states', 'cream', 'Woku asleep on the floor'),
+      still('poses/something-broke', 'Something broke', 'Our error', 'sky', 'Woku shrugging with a tear'),
+      still('poses/overdue', 'Overdue', 'To the borrower only', 'cream', 'Woku angry and pointing'),
+    ],
+  },
+  {
+    label: 'On dark surfaces',
+    cards: [
+      still('dark/woku', 'Woku, on dark', 'Hero', 'ink', 'Woku with a thin cream border, holding a wrench'),
+      still('dark/icon', 'Icon, on dark', 'Avatars and small sizes', 'ink', 'Woku, head and shoulders, with a thin cream border'),
+      loop('dark/loops/shock', 'Shock, on dark', 'Every loop has a dark twin', 'ink', 'Woku shocked, with a thin cream border'),
+      still('dark/poses/nothing-here', 'Nothing here, on dark', 'Every pose has a dark twin', 'ink', 'Woku asleep, with a thin cream border'),
+    ],
+  },
+  {
+    label: 'Turnaround and 3D files',
+    cards: ([['front', 'Front'], ['three', 'Three-quarter'], ['side', 'Side'], ['back', 'Back']] as const).map(([file, name]) =>
+      still(`views/${file}`, name, 'Turnaround', 'cream', `Woku, ${name.toLowerCase()} view`)),
   },
 ];
-// "SVG", "PNG", "GIF", "Original PNG", "Lite SVG" (dark/ files are labelled the same).
-const label = (path: string) => {
-  const f = path.replace(/^dark\//, '');
-  const type = f.split('.').pop()!.toUpperCase();
-  return f.startsWith('original/') ? `Original ${type}` : f.startsWith('compressed/') ? `Lite ${type}` : type;
-};
+// The 3D files, by what they show. "moves" files hold keyframes.
+const models: [string, string][] = [
+  ['woku', 'Woku, neutral'],
+  ...['grumpy', 'happy', 'sly', 'shock', 'angry', 'sad', 'sleep', 'side'].map((f): [string, string] => [`woku-${f}`, `${f[0].toUpperCase()}${f.slice(1)}, moves`]),
+  ['woku-walk', 'Walk, moves'],
+  ...([['welcome', 1], ['returned', 1], ['new-stock', 1], ['your-tool', 0], ['scan', 0], ['no-access', 0], ['this-way', 0], ['lost-page', 1], ['thinking', 1], ['nothing-here', 1], ['something-broke', 0], ['overdue', 0]] as const)
+    .map(([p, moves]): [string, string] => [`woku-pose-${p}`, `Pose: ${p.replace('-', ' ')}${moves ? ', moves' : ''}`]),
+];
 ---
 
-<div class="sw-logos not-content">
-  {
-    [...files.slice(0, 5), ...darkFiles, ...files.slice(5)].map((f) => (
-      <figure class="sw-logo sw-logo--mascot">
-        <div class={`sw-logo__stage sw-logo__stage--mascot sw-surface--${f.surface}`}>
-          <img {...thumb(`mascot/${f.show}`)} sizes="(min-width: 50rem) 256px, 80vw" data-animation={media[`mascot/${f.show}`]?.animated ? kitUrl(`mascot/${f.show}`) : undefined} alt={`${f.name}, the Space Works mascot`} loading="lazy" decoding="async" />
-        </div>
-        <figcaption>
-          <span>
-            <strong>{f.name}</strong>
-            <span class="sw-logo__use">{f.use}</span>
-          </span>
-          <span class="sw-logo__links">
-            {f.downloads.map((d) => <DownloadLink path={`mascot/${d}`} name={`${f.name}${d.includes('original/') ? ', original pixels' : d.includes('compressed/') ? ', compressed vector' : ''}`} label={label(d)} />)}
-          </span>
-        </figcaption>
-      </figure>
-    ))
-  }
-</div>
-
 {
-  loops.map((loop) => (
-    <div class="sw-frames not-content" aria-label={loop.label}>
-      {loop.frames.map(([file, time, label]) => (
-        <figure class="sw-frame">
-          <a href={kitUrl(`mascot/${file}.png`)} aria-label={`Open Patch, ${loop.label}, ${label}, full-size PNG`}><img {...thumb(`mascot/${file}.png`)} sizes="136px" alt={`Patch, ${label.toLowerCase()}`} loading="lazy" decoding="async" /></a>
-          <figcaption>
-            <strong>{time}</strong>
-            <span>{label}</span>
-            <DownloadLink path={`mascot/${file}.svg`} name={`Patch, ${loop.label}, ${label}`} label="SVG" />
-          </figcaption>
-        </figure>
-      ))}
-    </div>
+  groups.map((group) => (
+    <>
+      <h3>{group.label}</h3>
+      <div class="sw-logos not-content">
+        {group.cards.map((f) => (
+          <figure class="sw-logo sw-logo--mascot">
+            <div class={`sw-logo__stage sw-logo__stage--mascot sw-surface--${f.surface}`}>
+              <img {...thumb(`mascot/${f.show}`)} sizes="(min-width: 50rem) 256px, 80vw" data-animation={media[`mascot/${f.show}`]?.animated ? kitUrl(`mascot/${f.show}`) : undefined} alt={f.alt} loading="lazy" decoding="async" />
+            </div>
+            <figcaption>
+              <span>
+                <strong>{f.name}</strong>
+                <span class="sw-logo__use">{f.use}</span>
+              </span>
+              <span class="sw-logo__links">
+                {f.downloads.map((d) => <DownloadLink path={`mascot/${d}`} name={f.name} label={d.split('.').pop()!.toUpperCase()} />)}
+              </span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </>
   ))
 }
+
+<table>
+  <thead><tr><th>3D file</th><th>Web and AR</th><th>Blender</th></tr></thead>
+  <tbody>
+    {models.map(([file, name]) => (
+      <tr>
+        <td>{name}</td>
+        <td><DownloadLink path={`mascot/3d/glb/${file}.glb`} name={name} label="GLB" /></td>
+        <td><DownloadLink path={`mascot/3d/blend/${file}.blend`} name={name} label="BLEND" /></td>
+      </tr>
+    ))}
+  </tbody>
+</table>

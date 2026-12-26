@@ -31,7 +31,7 @@ Use the listed default **whenever the situation occurs**. Do not invent a new an
 | Hover on cards, buttons, links, rows | colour only | 120 ms, `--sw-ease-standard` | translate, scale, lift or shadow on hover |
 | The Space Works logo | `AnimatedLogoMark` (folds shut and opens back on hover and focus-visible) | 2200 ms once: fold 600 ms + opening 1600 ms | loop it; animate a tenant logo; animate on touch |
 | Success or confirm feedback | status toast (`sw-fx-toast`); card verify stamp; return confetti only with delight on | 180 ms in, 120 ms out; stamp 420 ms | confetti in staff or kiosk flows; sound |
-| Empty state | still artwork or Patch frame, no loop | none (Patch frame 0) | looping mascots in staff chrome |
+| Empty state | still artwork or a Woku still, no loop | none (a still) | looping mascots in staff chrome |
 | Kiosk and TV screens | fades only (`.sw-kiosk`, `.sw-tv` zero the distances); display slide fade 400 ms | no slide, scale or loops | anything that keeps repainting while idle |
 | Theme switch | `revealTheme` (circle growing from the toggle); copy-paste template in [`motion/theme-reveal/`](../motion/theme-reveal/README.md) | 720 ms | animate individual surfaces separately |
 
@@ -126,7 +126,7 @@ inert while closing. Styles: `styles/motionOverlay.css`.
 | **Skeleton** | `components/ui/Skeleton.tsx`, DataTable loading rows | Reserves the shape of what is coming | Static shape plus the box spinner | While loading | Static | Surface tokens |
 | **Return confetti** | `components/delight/ReturnConfetti.tsx`, `confetti.css` | Celebrates a completed return (delight on only) | about 1.1 s burst, brand colours | Return confirmed | None | Brand colours |
 | **Delight touches** | `components/delight/delight.css` (`sw-pass-tear`, `sw-result-arrive`, `sw-companion-walk`, `sw-logbook-open`) | Small human moments on passes, results, the logbook | 360 ms ease-out; walk loops 4 s | Mount (delight on only) | None | Same |
-| **Patch (404 pet and moments)** | `components/delight/NotFoundPatch.tsx`, `PatchMoment.tsx`, `patch.css` | The 404 and a few still moments have a mascot; never in staff chrome | 960 ms frame trot x2; "z" loop 2400 ms; print fade 1600 ms | Mount, hover | Still frame | `-dark.webp` sheets |
+| **Woku (404 pet and moments; Patch until v2.8, DS-17)** | `components/delight/NotFoundWoku.tsx`, `WokuMoment.tsx`, `woku.css` | The 404 and a few still moments have a mascot; never in staff chrome | 960 ms frame trot x2; "z" loop 2400 ms; print fade 1600 ms | Mount, hover | Still frame | `-dark.webp` sheets |
 | **Card verify stamp** | `features/cards/cardVerify.css` | A valid card check lands with one stamp | 420 ms | Valid result | None | Same |
 | **Handover wizard steps** | `features/staff/handover/HandoverWizard.tsx` | Step change in the guided handover | Shared fade and rise tokens | Step change | Instant | Same |
 
@@ -163,9 +163,9 @@ Every motion rule in the app source was swept for `@keyframes`, `animation`, `tr
 | **Logo flap spring and pop** | `components/delight/logoUnfold.css` | With delight on, the four flaps of the mark turn a few degrees on hover or focus and spring back; a click pop overshoots | Hover 460 ms and pop 560 ms, `cubic-bezier(0.34,1.56,0.64,1)`; rotate 7, 7, 5, 5 deg (pop 13, 13, 9, 9) | Hover, focus-visible, click; delight on only | None | Same |
 | **Glyph tilt** | `components/delight/delight.css` (`.sw-delight-glyph:hover`) | A small decorative glyph turns -3 deg under the pointer | 120 ms | Hover, pointer devices only | None | Same |
 | **Root cross-fade** | `components/delight/delight.css` (`::view-transition-old/new(root)`) | Any View Transition that is not the route or theme one cross-fades the page | 180 ms | A root View Transition | `animation: none` | Same |
-| **Pet walk, naps and paw prints** | `components/delight/NotFoundPatch.tsx` (requestAnimationFrame), `patch.css` | The 404 pet follows the pointer, naps when idle and leaves paw prints that fade | Sprite frame stepped from the walk sheet; prints fade over 1600 ms | Pointer on the 404 page | Not mounted | `-dark` sprite sheets |
+| **Pet walk, naps and boot prints** | `components/delight/NotFoundWoku.tsx` (requestAnimationFrame), `woku.css` | The 404 pet follows the pointer, naps when idle and leaves boot prints that fade | Sprite frame stepped from the walk sheet; prints fade over 1600 ms | Pointer on the 404 page | Not mounted | `-dark` sprite sheets |
 | **Smooth scroll to a target** | `features/hub/landing/HandoverScrolly.tsx` (centre), `features/community/member/JoinButton.tsx`, `features/kiosk/KioskReplayRecoveryPanel.tsx`, `features/printing/PublicPrintRequestPage.tsx` | Brings the result of an action into view | Browser `behavior: smooth` | Selection or submit | `behavior: auto` (also forced by the reduced-motion floor) | None |
-| **Scroll-driven state with no motion of its own** | `features/docs/DocsToc.tsx`, `components/layouts/SettingsNav.tsx`, `features/discover/spaces/SpacesToolbar.tsx` (stuck state), `features/hub/landing/useInView.ts`, `PatchMoment.tsx` (starts the trot) | IntersectionObservers that only set a state (current section, stuck, in view); any visible change is the colour transition above | n/a | Scroll | n/a | n/a |
+| **Scroll-driven state with no motion of its own** | `features/docs/DocsToc.tsx`, `components/layouts/SettingsNav.tsx`, `features/discover/spaces/SpacesToolbar.tsx` (stuck state), `features/hub/landing/useInView.ts`, `WokuMoment.tsx` (starts the trot) | IntersectionObservers that only set a state (current section, stuck, in view); any visible change is the colour transition above | n/a | Scroll | n/a | n/a |
 
 ## Dark theme on every page
 
@@ -176,7 +176,7 @@ orange are accents only. The implementation guide is [`theming.md`](theming.md);
   triplets) redefined under `:root.dark`; components read tokens, never hexes. The landing page and every other page
   (public, member, staff, auth, kiosk, docs) share the same tokens, so switching is one class flip.
 - **What changes besides tokens.** (1) The **logo artwork**: full colour (`lt`) on light, reversed cream (`dk`) on
-  dark; the box-open artwork contains both. (2) **Illustrations and Patch sheets** have `-dark` variants. (3)
+  dark; the box-open artwork contains both. (2) **Illustrations and Woku sheets** have `-dark` variants. (3)
   **Fields**: teal and citron are identical in both themes; the Deep Ink field and sign-in brand panel use
   `.sw-island-dark`. (4) **Separation**: dark uses `--color-line` borders instead of shadows. (5) **Mono artwork**
   follows `currentColor`.

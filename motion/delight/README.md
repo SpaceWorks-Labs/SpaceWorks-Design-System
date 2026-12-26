@@ -1,5 +1,7 @@
 # Delight: logo flaps, Patch, card tilt
 
+> **Current rule (v2.8.0, 2026-12-27):** the mascot is now Woku, the workshop goblin ([DS-17](../../docs/decisions.md#ds-17--woku-the-workshop-goblin-replaces-patch)). Read Woku for Patch below: `NotFoundPatch` is `NotFoundWoku`, `PatchMoment` is `WokuMoment`, `patch.css` is `woku.css`, `sw-patch-*` classes are `sw-woku-*`, `/brand/patch/patch-walk-*` is `/brand/woku/woku-walk-*`, and paw prints are boot prints. Sizes, timing and behaviour are unchanged.
+
 > **Current rule (v2.0.1, 2026-11-13):** Decorative demo loops start paused and have a Play/Pause control; reduced motion wins. Sprite trot uses a static frame translated on the compositor instead of animating background-position. Card flip remains available instantly with reduced motion, with no pointer tilt. React PatchMoment/NotFoundPatch accept an additive paused option. Existing artwork, exports and class names are retained. Supersedes the retained implementation/timing claims below; see [docs/current-rules.md#cr-motion-01](../../docs/current-rules.md#cr-motion-01) and [motion-flow](../../docs/motion-flow.md#delight).
 
 The optional playful layer, shown only when interface effects ("delight") are on and motion is allowed, never on kiosk, scanner, checkout or payment paths: the logo's four flaps springing on hover or click, the 404 pet Patch (walk, nap, paw prints, a still moment that trots), a small companion walk, a glyph tilt and the member card that tilts with the pointer and flips.

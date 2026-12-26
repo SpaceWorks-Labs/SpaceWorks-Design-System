@@ -262,7 +262,7 @@ text on black. Fills, buttons, pills, chart bars and illustrations keep the brig
   app's `SpaceWorksLogo` picks by the painted theme and accepts a `ground` override for surfaces that are always dark.
 - **Box loader and opening**: the SVG carries both variants (`.lt`, `.dk`); CSS shows `.dk` under `html.dark`, and
   `.g-dark` / `.g-light` force a ground. `mono` variants use `currentColor`. See `motion/box-open/`.
-- **Illustrations and Patch**: ship a `-dark` file for each (`/brand/patch/name.webp`, `name-dark.webp`); pick by
+- **Illustrations and Woku** (Patch until v2.8.0, DS-17): ship a `-dark` file for each (`/brand/woku/name.webp`, `name-dark.webp`); pick by
   theme. Teal and Citron fields are identical in both themes.
 - **Charts** (Design System v2.0, SW-380): `--chart-1` to `--chart-5` are the five bright brand colours, the same
   hex in light and dark. Contrast comes from `--chart-edge`: a 1px edge on every filled mark (bars, slices,

@@ -201,8 +201,9 @@ h1, .h1 { margin: 0; font-family: var(--font-display); font-weight: 800; font-si
 .icg span { font-size: 13px; color: rgb(var(--pg-muted)); }
 /* mascot frames */
 .pstrip { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; }
+.pstrip.six { grid-template-columns: repeat(6, 1fr); }
 .pstrip figure { margin: 0; text-align: center; }
-.pstrip img { width: 100%; display: block; }
+.pstrip img { width: 124%; margin: 0 -12%; display: block; }
 .pstrip figcaption { font-size: 12px; margin-top: 4px; }
 .seg { display: inline-flex; padding: 3px; border-radius: 10px; background: rgb(var(--color-surface)); border: 1px solid rgb(var(--color-line)); font-size: 14px; }
 .seg span { padding: 6px 14px; border-radius: 8px; color: rgb(var(--color-muted)); }

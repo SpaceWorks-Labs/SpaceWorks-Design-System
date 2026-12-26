@@ -37,7 +37,7 @@ async function thumb(file, key, widths) {
   assets[key] = { width: m.width, height, bytes: statSync(file).size, animated: (m.pages || 1) > 1, posterFrame, variants };
 }
 // All gallery raster originals, including the still frame strips. No SVG download is rasterised or replaced.
-for (const file of walk(join(root, 'mascot')).filter(f => /\.(png|webp)$/.test(f) && !/[\\/]original[\\/]/.test(f))) {
+for (const file of walk(join(root, 'mascot')).filter(f => /\.(png|webp)$/.test(f) && !/[\\/]3d[\\/]/.test(f))) {
   await thumb(file, relative(root, file).replaceAll('\\', '/'), [256, 512]);
 }
 for (const edition of ['guidelines', 'guidelines-v2']) {

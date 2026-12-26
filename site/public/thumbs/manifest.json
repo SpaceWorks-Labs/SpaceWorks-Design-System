@@ -1,1497 +1,2662 @@
 {
   "assets": {
-    "mascot/compressed/patch-animated.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 150532,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/compressed/patch-animated-256.webp",
-          "width": 256,
-          "bytes": 12464
-        }
-      ]
-    },
-    "mascot/compressed/walk/patch-walk-animated.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 65494,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/compressed/walk/patch-walk-animated-256.webp",
-          "width": 256,
-          "bytes": 8158
-        }
-      ]
-    },
-    "mascot/compressed/walk-left/patch-walk-left-animated.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 65460,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/compressed/walk-left/patch-walk-left-animated-256.webp",
-          "width": 256,
-          "bytes": 8316
-        }
-      ]
-    },
-    "mascot/concept/patch-concept-sheet.webp": {
-      "width": 1774,
-      "height": 887,
-      "bytes": 245170,
+    "mascot/dark/expressions/angry.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 107225,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/concept/patch-concept-sheet-256.webp",
+          "path": "thumbs/mascot/dark/expressions/angry-256.webp",
           "width": 256,
-          "bytes": 10336
+          "bytes": 8738
         },
         {
-          "path": "thumbs/mascot/concept/patch-concept-sheet-512.webp",
+          "path": "thumbs/mascot/dark/expressions/angry-512.webp",
           "width": 512,
-          "bytes": 27620
+          "bytes": 16858
         }
       ]
     },
-    "mascot/concept/patch-walk-sheet.webp": {
-      "width": 1774,
-      "height": 887,
-      "bytes": 89612,
+    "mascot/dark/expressions/angry.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 34572,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/concept/patch-walk-sheet-256.webp",
+          "path": "thumbs/mascot/dark/expressions/angry-256.webp",
           "width": 256,
-          "bytes": 3800
+          "bytes": 6016
         },
         {
-          "path": "thumbs/mascot/concept/patch-walk-sheet-512.webp",
+          "path": "thumbs/mascot/dark/expressions/angry-512.webp",
           "width": 512,
-          "bytes": 10026
+          "bytes": 11932
         }
       ]
     },
-    "mascot/dark/compressed/frames/patch-01-idle.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 13436,
+    "mascot/dark/expressions/grumpy.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 102541,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-01-idle-256.webp",
+          "path": "thumbs/mascot/dark/expressions/grumpy-256.webp",
           "width": 256,
-          "bytes": 11088
-        }
-      ]
-    },
-    "mascot/dark/compressed/frames/patch-02-blink.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 13158,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-02-blink-256.webp",
-          "width": 256,
-          "bytes": 10972
-        }
-      ]
-    },
-    "mascot/dark/compressed/frames/patch-03-left-ear.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 14142,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-03-left-ear-256.webp",
-          "width": 256,
-          "bytes": 11898
-        }
-      ]
-    },
-    "mascot/dark/compressed/frames/patch-04-right-ear.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 13942,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-04-right-ear-256.webp",
-          "width": 256,
-          "bytes": 11776
-        }
-      ]
-    },
-    "mascot/dark/compressed/frames/patch-05-sneeze-prep.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 13390,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-05-sneeze-prep-256.webp",
-          "width": 256,
-          "bytes": 10990
-        }
-      ]
-    },
-    "mascot/dark/compressed/frames/patch-06-sneeze.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 13914,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-06-sneeze-256.webp",
-          "width": 256,
-          "bytes": 11998
-        }
-      ]
-    },
-    "mascot/dark/compressed/frames/patch-07-recover.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 13370,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-07-recover-256.webp",
-          "width": 256,
-          "bytes": 11314
-        }
-      ]
-    },
-    "mascot/dark/compressed/frames/patch-08-back-to-idle.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 13502,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/frames/patch-08-back-to-idle-256.webp",
-          "width": 256,
-          "bytes": 11266
-        }
-      ]
-    },
-    "mascot/dark/compressed/patch-animated.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 127782,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/patch-animated-256.webp",
-          "width": 256,
-          "bytes": 12810
-        }
-      ]
-    },
-    "mascot/dark/compressed/patch.webp": {
-      "width": 321,
-      "height": 321,
-      "bytes": 22182,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/patch-256.webp",
-          "width": 256,
-          "bytes": 13732
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-01.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7404,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-01-256.webp",
-          "width": 256,
-          "bytes": 6274
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-02.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7386,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-02-256.webp",
-          "width": 256,
-          "bytes": 6232
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-03.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7424,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-03-256.webp",
-          "width": 256,
-          "bytes": 6238
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-04.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7440,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-04-256.webp",
-          "width": 256,
-          "bytes": 6358
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-05.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7218,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-05-256.webp",
-          "width": 256,
-          "bytes": 6024
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-06.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7260,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-06-256.webp",
-          "width": 256,
-          "bytes": 6178
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-07.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7042,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-07-256.webp",
-          "width": 256,
-          "bytes": 5752
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/frames/patch-walk-08.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7224,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/frames/patch-walk-08-256.webp",
-          "width": 256,
-          "bytes": 6120
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/patch-walk-animated.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 50354,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/patch-walk-animated-256.webp",
-          "width": 256,
-          "bytes": 6142
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk/patch-walk.webp": {
-      "width": 484,
-      "height": 364,
-      "bytes": 18346,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk/patch-walk-256.webp",
-          "width": 256,
-          "bytes": 9706
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-01.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7416,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-01-256.webp",
-          "width": 256,
-          "bytes": 6418
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-02.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7520,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-02-256.webp",
-          "width": 256,
-          "bytes": 6286
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-03.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7382,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-03-256.webp",
-          "width": 256,
-          "bytes": 6192
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-04.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7574,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-04-256.webp",
-          "width": 256,
-          "bytes": 6364
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-05.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7198,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-05-256.webp",
-          "width": 256,
-          "bytes": 6124
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-06.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7374,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-06-256.webp",
-          "width": 256,
-          "bytes": 6344
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-07.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 6990,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-07-256.webp",
-          "width": 256,
-          "bytes": 5814
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/frames/patch-walk-left-08.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 7306,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/frames/patch-walk-left-08-256.webp",
-          "width": 256,
-          "bytes": 6214
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/patch-walk-left-animated.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 50612,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/patch-walk-left-animated-256.webp",
-          "width": 256,
-          "bytes": 6164
-        }
-      ]
-    },
-    "mascot/dark/compressed/walk-left/patch-walk-left.webp": {
-      "width": 484,
-      "height": 364,
-      "bytes": 18830,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/compressed/walk-left/patch-walk-left-256.webp",
-          "width": 256,
-          "bytes": 9550
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-01-idle.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 106846,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-01-idle-256.webp",
-          "width": 256,
-          "bytes": 13000
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-02-blink.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 105416,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-02-blink-256.webp",
-          "width": 256,
-          "bytes": 12610
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-03-left-ear.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 107967,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-03-left-ear-256.webp",
-          "width": 256,
-          "bytes": 13924
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-04-right-ear.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 107367,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-04-right-ear-256.webp",
-          "width": 256,
-          "bytes": 13826
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-05-sneeze-prep.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 104648,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-05-sneeze-prep-256.webp",
-          "width": 256,
-          "bytes": 12724
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-06-sneeze.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 108644,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-06-sneeze-256.webp",
-          "width": 256,
-          "bytes": 14050
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-07-recover.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 104634,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-07-recover-256.webp",
-          "width": 256,
-          "bytes": 13166
-        }
-      ]
-    },
-    "mascot/dark/frames/patch-08-back-to-idle.png": {
-      "width": 272,
-      "height": 272,
-      "bytes": 105951,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/frames/patch-08-back-to-idle-256.webp",
-          "width": 256,
-          "bytes": 12944
-        }
-      ]
-    },
-    "mascot/dark/patch-animated.webp": {
-      "width": 272,
-      "height": 272,
-      "bytes": 704226,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/patch-animated-256.webp",
-          "width": 256,
-          "bytes": 13000
-        }
-      ]
-    },
-    "mascot/dark/patch.png": {
-      "width": 642,
-      "height": 642,
-      "bytes": 383735,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/patch-256.webp",
-          "width": 256,
-          "bytes": 15672
+          "bytes": 8138
         },
         {
-          "path": "thumbs/mascot/dark/patch-512.webp",
+          "path": "thumbs/mascot/dark/expressions/grumpy-512.webp",
           "width": 512,
-          "bytes": 31908
+          "bytes": 16676
         }
       ]
     },
-    "mascot/dark/walk/frames/patch-walk-01.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 42379,
+    "mascot/dark/expressions/grumpy.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 33184,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-01-256.webp",
+          "path": "thumbs/mascot/dark/expressions/grumpy-256.webp",
           "width": 256,
-          "bytes": 6206
+          "bytes": 5630
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/grumpy-512.webp",
+          "width": 512,
+          "bytes": 11588
         }
       ]
     },
-    "mascot/dark/walk/frames/patch-walk-02.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 40638,
+    "mascot/dark/expressions/happy.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 103908,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-02-256.webp",
+          "path": "thumbs/mascot/dark/expressions/happy-256.webp",
+          "width": 256,
+          "bytes": 9358
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/happy-512.webp",
+          "width": 512,
+          "bytes": 18574
+        }
+      ]
+    },
+    "mascot/dark/expressions/happy.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 36590,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/happy-256.webp",
+          "width": 256,
+          "bytes": 6360
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/happy-512.webp",
+          "width": 512,
+          "bytes": 12890
+        }
+      ]
+    },
+    "mascot/dark/expressions/sad.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 100542,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/sad-256.webp",
+          "width": 256,
+          "bytes": 7372
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/sad-512.webp",
+          "width": 512,
+          "bytes": 15140
+        }
+      ]
+    },
+    "mascot/dark/expressions/sad.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 30958,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/sad-256.webp",
+          "width": 256,
+          "bytes": 5116
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/sad-512.webp",
+          "width": 512,
+          "bytes": 10622
+        }
+      ]
+    },
+    "mascot/dark/expressions/shock.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 124049,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/shock-256.webp",
+          "width": 256,
+          "bytes": 9882
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/shock-512.webp",
+          "width": 512,
+          "bytes": 20366
+        }
+      ]
+    },
+    "mascot/dark/expressions/shock.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 41230,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/shock-256.webp",
+          "width": 256,
+          "bytes": 6966
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/shock-512.webp",
+          "width": 512,
+          "bytes": 14190
+        }
+      ]
+    },
+    "mascot/dark/expressions/side.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 100589,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/side-256.webp",
+          "width": 256,
+          "bytes": 8020
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/side-512.webp",
+          "width": 512,
+          "bytes": 15688
+        }
+      ]
+    },
+    "mascot/dark/expressions/side.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31956,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/side-256.webp",
+          "width": 256,
+          "bytes": 5402
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/side-512.webp",
+          "width": 512,
+          "bytes": 11182
+        }
+      ]
+    },
+    "mascot/dark/expressions/sleep.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 104060,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/sleep-256.webp",
+          "width": 256,
+          "bytes": 8706
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/sleep-512.webp",
+          "width": 512,
+          "bytes": 17306
+        }
+      ]
+    },
+    "mascot/dark/expressions/sleep.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 33706,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/sleep-256.webp",
+          "width": 256,
+          "bytes": 6030
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/sleep-512.webp",
+          "width": 512,
+          "bytes": 11880
+        }
+      ]
+    },
+    "mascot/dark/expressions/sly.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 99869,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/sly-256.webp",
+          "width": 256,
+          "bytes": 7378
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/sly-512.webp",
+          "width": 512,
+          "bytes": 15302
+        }
+      ]
+    },
+    "mascot/dark/expressions/sly.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 30340,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/expressions/sly-256.webp",
+          "width": 256,
+          "bytes": 5110
+        },
+        {
+          "path": "thumbs/mascot/dark/expressions/sly-512.webp",
+          "width": 512,
+          "bytes": 10632
+        }
+      ]
+    },
+    "mascot/dark/icon.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 141190,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/icon-256.webp",
+          "width": 256,
+          "bytes": 8232
+        },
+        {
+          "path": "thumbs/mascot/dark/icon-512.webp",
+          "width": 512,
+          "bytes": 17356
+        }
+      ]
+    },
+    "mascot/dark/icon.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 35414,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/icon-256.webp",
+          "width": 256,
+          "bytes": 6000
+        },
+        {
+          "path": "thumbs/mascot/dark/icon-512.webp",
+          "width": 512,
+          "bytes": 12448
+        }
+      ]
+    },
+    "mascot/dark/loops/angry.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 151898,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/angry-256.webp",
+          "width": 256,
+          "bytes": 8836
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/angry-512.webp",
+          "width": 512,
+          "bytes": 10784
+        }
+      ]
+    },
+    "mascot/dark/loops/delivery.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 146898,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/delivery-256.webp",
+          "width": 256,
+          "bytes": 7758
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/delivery-512.webp",
+          "width": 512,
+          "bytes": 10230
+        }
+      ]
+    },
+    "mascot/dark/loops/grumpy.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 147436,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/grumpy-256.webp",
+          "width": 256,
+          "bytes": 8198
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/grumpy-512.webp",
+          "width": 512,
+          "bytes": 10538
+        }
+      ]
+    },
+    "mascot/dark/loops/happy.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 158856,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/happy-256.webp",
+          "width": 256,
+          "bytes": 8670
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/happy-512.webp",
+          "width": 512,
+          "bytes": 10936
+        }
+      ]
+    },
+    "mascot/dark/loops/jump.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 151512,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/jump-256.webp",
+          "width": 256,
+          "bytes": 8994
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/jump-512.webp",
+          "width": 512,
+          "bytes": 10954
+        }
+      ]
+    },
+    "mascot/dark/loops/lost.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 125494,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/lost-256.webp",
+          "width": 256,
+          "bytes": 7936
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/lost-512.webp",
+          "width": 512,
+          "bytes": 9512
+        }
+      ]
+    },
+    "mascot/dark/loops/napping.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 140358,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/napping-256.webp",
+          "width": 256,
+          "bytes": 7894
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/napping-512.webp",
+          "width": 512,
+          "bytes": 9826
+        }
+      ]
+    },
+    "mascot/dark/loops/sad.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 132142,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/sad-256.webp",
+          "width": 256,
+          "bytes": 7474
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/sad-512.webp",
+          "width": 512,
+          "bytes": 9254
+        }
+      ]
+    },
+    "mascot/dark/loops/shock.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 149572,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/shock-256.webp",
+          "width": 256,
+          "bytes": 7770
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/shock-512.webp",
+          "width": 512,
+          "bytes": 9436
+        }
+      ]
+    },
+    "mascot/dark/loops/side.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 135272,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/side-256.webp",
+          "width": 256,
+          "bytes": 7184
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/side-512.webp",
+          "width": 512,
+          "bytes": 9124
+        }
+      ]
+    },
+    "mascot/dark/loops/sleep.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 151880,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/sleep-256.webp",
+          "width": 256,
+          "bytes": 8556
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/sleep-512.webp",
+          "width": 512,
+          "bytes": 10744
+        }
+      ]
+    },
+    "mascot/dark/loops/sly.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 120358,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/sly-256.webp",
+          "width": 256,
+          "bytes": 7414
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/sly-512.webp",
+          "width": 512,
+          "bytes": 9226
+        }
+      ]
+    },
+    "mascot/dark/loops/thinking.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 106430,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/thinking-256.webp",
+          "width": 256,
+          "bytes": 7290
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/thinking-512.webp",
+          "width": 512,
+          "bytes": 9302
+        }
+      ]
+    },
+    "mascot/dark/loops/wave.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 114388,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/loops/wave-256.webp",
+          "width": 256,
+          "bytes": 7852
+        },
+        {
+          "path": "thumbs/mascot/dark/loops/wave-512.webp",
+          "width": 512,
+          "bytes": 10396
+        }
+      ]
+    },
+    "mascot/dark/poses/lost-page.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 104541,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/lost-page-256.webp",
+          "width": 256,
+          "bytes": 8898
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/lost-page-512.webp",
+          "width": 512,
+          "bytes": 17456
+        }
+      ]
+    },
+    "mascot/dark/poses/lost-page.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 33616,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/lost-page-256.webp",
+          "width": 256,
+          "bytes": 5760
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/lost-page-512.webp",
+          "width": 512,
+          "bytes": 11450
+        }
+      ]
+    },
+    "mascot/dark/poses/new-stock.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 103672,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/new-stock-256.webp",
+          "width": 256,
+          "bytes": 7786
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/new-stock-512.webp",
+          "width": 512,
+          "bytes": 17054
+        }
+      ]
+    },
+    "mascot/dark/poses/new-stock.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 34452,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/new-stock-256.webp",
+          "width": 256,
+          "bytes": 5588
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/new-stock-512.webp",
+          "width": 512,
+          "bytes": 11944
+        }
+      ]
+    },
+    "mascot/dark/poses/no-access.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 101597,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/no-access-256.webp",
+          "width": 256,
+          "bytes": 7128
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/no-access-512.webp",
+          "width": 512,
+          "bytes": 15568
+        }
+      ]
+    },
+    "mascot/dark/poses/no-access.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 29934,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/no-access-256.webp",
+          "width": 256,
+          "bytes": 4996
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/no-access-512.webp",
+          "width": 512,
+          "bytes": 10462
+        }
+      ]
+    },
+    "mascot/dark/poses/nothing-here.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 101249,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/nothing-here-256.webp",
+          "width": 256,
+          "bytes": 7892
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/nothing-here-512.webp",
+          "width": 512,
+          "bytes": 14868
+        }
+      ]
+    },
+    "mascot/dark/poses/nothing-here.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31516,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/nothing-here-256.webp",
+          "width": 256,
+          "bytes": 5506
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/nothing-here-512.webp",
+          "width": 512,
+          "bytes": 10958
+        }
+      ]
+    },
+    "mascot/dark/poses/overdue.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 110027,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/overdue-256.webp",
+          "width": 256,
+          "bytes": 9074
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/overdue-512.webp",
+          "width": 512,
+          "bytes": 18404
+        }
+      ]
+    },
+    "mascot/dark/poses/overdue.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 35490,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/overdue-256.webp",
           "width": 256,
           "bytes": 6152
-        }
-      ]
-    },
-    "mascot/dark/walk/frames/patch-walk-03.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41238,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-03-256.webp",
-          "width": 256,
-          "bytes": 6202
-        }
-      ]
-    },
-    "mascot/dark/walk/frames/patch-walk-04.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41579,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-04-256.webp",
-          "width": 256,
-          "bytes": 6208
-        }
-      ]
-    },
-    "mascot/dark/walk/frames/patch-walk-05.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41334,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-05-256.webp",
-          "width": 256,
-          "bytes": 6068
-        }
-      ]
-    },
-    "mascot/dark/walk/frames/patch-walk-06.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41740,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-06-256.webp",
-          "width": 256,
-          "bytes": 6156
-        }
-      ]
-    },
-    "mascot/dark/walk/frames/patch-walk-07.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 40259,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-07-256.webp",
-          "width": 256,
-          "bytes": 5878
-        }
-      ]
-    },
-    "mascot/dark/walk/frames/patch-walk-08.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41457,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/frames/patch-walk-08-256.webp",
-          "width": 256,
-          "bytes": 6084
-        }
-      ]
-    },
-    "mascot/dark/walk/patch-walk-animated.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 200532,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/patch-walk-animated-256.webp",
-          "width": 256,
-          "bytes": 6186
-        }
-      ]
-    },
-    "mascot/dark/walk/patch-walk.png": {
-      "width": 484,
-      "height": 364,
-      "bytes": 140568,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk/patch-walk-256.webp",
-          "width": 256,
-          "bytes": 11686
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-01.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 42430,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-01-256.webp",
-          "width": 256,
-          "bytes": 6352
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-02.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 40607,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-02-256.webp",
-          "width": 256,
-          "bytes": 6282
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-03.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41271,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-03-256.webp",
-          "width": 256,
-          "bytes": 6204
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-04.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41510,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-04-256.webp",
-          "width": 256,
-          "bytes": 6342
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-05.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41370,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-05-256.webp",
-          "width": 256,
-          "bytes": 6026
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-06.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41694,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-06-256.webp",
-          "width": 256,
-          "bytes": 6200
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-07.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 40253,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-07-256.webp",
-          "width": 256,
-          "bytes": 5854
-        }
-      ]
-    },
-    "mascot/dark/walk-left/frames/patch-walk-left-08.png": {
-      "width": 256,
-      "height": 176,
-      "bytes": 41481,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/frames/patch-walk-left-08-256.webp",
-          "width": 256,
-          "bytes": 6232
-        }
-      ]
-    },
-    "mascot/dark/walk-left/patch-walk-left-animated.webp": {
-      "width": 256,
-      "height": 176,
-      "bytes": 200978,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/patch-walk-left-animated-256.webp",
-          "width": 256,
-          "bytes": 6310
-        }
-      ]
-    },
-    "mascot/dark/walk-left/patch-walk-left.png": {
-      "width": 484,
-      "height": 364,
-      "bytes": 140593,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/dark/walk-left/patch-walk-left-256.webp",
-          "width": 256,
-          "bytes": 11670
-        }
-      ]
-    },
-    "mascot/frames/patch-01-idle.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 634562,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-01-idle-256.webp",
-          "width": 256,
-          "bytes": 12644
         },
         {
-          "path": "thumbs/mascot/frames/patch-01-idle-512.webp",
+          "path": "thumbs/mascot/dark/poses/overdue-512.webp",
           "width": 512,
-          "bytes": 25752
+          "bytes": 12250
         }
       ]
     },
-    "mascot/frames/patch-02-blink.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 620663,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-02-blink-256.webp",
-          "width": 256,
-          "bytes": 12372
-        },
-        {
-          "path": "thumbs/mascot/frames/patch-02-blink-512.webp",
-          "width": 512,
-          "bytes": 24942
-        }
-      ]
-    },
-    "mascot/frames/patch-03-left-ear.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 641919,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-03-left-ear-256.webp",
-          "width": 256,
-          "bytes": 13498
-        },
-        {
-          "path": "thumbs/mascot/frames/patch-03-left-ear-512.webp",
-          "width": 512,
-          "bytes": 27680
-        }
-      ]
-    },
-    "mascot/frames/patch-04-right-ear.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 635003,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-04-right-ear-256.webp",
-          "width": 256,
-          "bytes": 13508
-        },
-        {
-          "path": "thumbs/mascot/frames/patch-04-right-ear-512.webp",
-          "width": 512,
-          "bytes": 28306
-        }
-      ]
-    },
-    "mascot/frames/patch-05-sneeze-prep.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 617950,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-05-sneeze-prep-256.webp",
-          "width": 256,
-          "bytes": 12396
-        },
-        {
-          "path": "thumbs/mascot/frames/patch-05-sneeze-prep-512.webp",
-          "width": 512,
-          "bytes": 25364
-        }
-      ]
-    },
-    "mascot/frames/patch-06-sneeze.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 641550,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-06-sneeze-256.webp",
-          "width": 256,
-          "bytes": 13604
-        },
-        {
-          "path": "thumbs/mascot/frames/patch-06-sneeze-512.webp",
-          "width": 512,
-          "bytes": 27814
-        }
-      ]
-    },
-    "mascot/frames/patch-07-recover.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 630217,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-07-recover-256.webp",
-          "width": 256,
-          "bytes": 12762
-        },
-        {
-          "path": "thumbs/mascot/frames/patch-07-recover-512.webp",
-          "width": 512,
-          "bytes": 25854
-        }
-      ]
-    },
-    "mascot/frames/patch-08-back-to-idle.png": {
-      "width": 1088,
-      "height": 1088,
-      "bytes": 633705,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/frames/patch-08-back-to-idle-256.webp",
-          "width": 256,
-          "bytes": 12704
-        },
-        {
-          "path": "thumbs/mascot/frames/patch-08-back-to-idle-512.webp",
-          "width": 512,
-          "bytes": 25682
-        }
-      ]
-    },
-    "mascot/patch-animated.webp": {
-      "width": 544,
-      "height": 544,
-      "bytes": 486960,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/patch-animated-256.webp",
-          "width": 256,
-          "bytes": 12808
-        },
-        {
-          "path": "thumbs/mascot/patch-animated-512.webp",
-          "width": 512,
-          "bytes": 26126
-        }
-      ]
-    },
-    "mascot/patch.png": {
-      "width": 2560,
-      "height": 2560,
-      "bytes": 2079592,
-      "animated": false,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/patch-256.webp",
-          "width": 256,
-          "bytes": 15212
-        },
-        {
-          "path": "thumbs/mascot/patch-512.webp",
-          "width": 512,
-          "bytes": 30996
-        }
-      ]
-    },
-    "mascot/walk/frames/patch-walk-01.png": {
+    "mascot/dark/poses/returned.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 274609,
+      "height": 1024,
+      "bytes": 110243,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-01-256.webp",
+          "path": "thumbs/mascot/dark/poses/returned-256.webp",
           "width": 256,
-          "bytes": 8570
+          "bytes": 9194
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-01-512.webp",
+          "path": "thumbs/mascot/dark/poses/returned-512.webp",
           "width": 512,
-          "bytes": 17292
+          "bytes": 19316
         }
       ]
     },
-    "mascot/walk/frames/patch-walk-02.png": {
+    "mascot/dark/poses/returned.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 263974,
+      "height": 1024,
+      "bytes": 37772,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-02-256.webp",
+          "path": "thumbs/mascot/dark/poses/returned-256.webp",
           "width": 256,
-          "bytes": 8450
+          "bytes": 6404
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-02-512.webp",
+          "path": "thumbs/mascot/dark/poses/returned-512.webp",
           "width": 512,
-          "bytes": 17274
+          "bytes": 13116
         }
       ]
     },
-    "mascot/walk/frames/patch-walk-03.png": {
+    "mascot/dark/poses/scan.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 266701,
+      "height": 1024,
+      "bytes": 101021,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-03-256.webp",
+          "path": "thumbs/mascot/dark/poses/scan-256.webp",
           "width": 256,
-          "bytes": 8314
+          "bytes": 8118
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-03-512.webp",
+          "path": "thumbs/mascot/dark/poses/scan-512.webp",
           "width": 512,
-          "bytes": 17000
+          "bytes": 17208
         }
       ]
     },
-    "mascot/walk/frames/patch-walk-04.png": {
+    "mascot/dark/poses/scan.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 270406,
+      "height": 1024,
+      "bytes": 35388,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-04-256.webp",
+          "path": "thumbs/mascot/dark/poses/scan-256.webp",
           "width": 256,
-          "bytes": 8538
+          "bytes": 5842
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-04-512.webp",
+          "path": "thumbs/mascot/dark/poses/scan-512.webp",
           "width": 512,
-          "bytes": 17110
+          "bytes": 12866
         }
       ]
     },
-    "mascot/walk/frames/patch-walk-05.png": {
+    "mascot/dark/poses/something-broke.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 265864,
+      "height": 1024,
+      "bytes": 105164,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-05-256.webp",
+          "path": "thumbs/mascot/dark/poses/something-broke-256.webp",
           "width": 256,
-          "bytes": 8260
+          "bytes": 8016
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-05-512.webp",
+          "path": "thumbs/mascot/dark/poses/something-broke-512.webp",
           "width": 512,
-          "bytes": 16424
+          "bytes": 15752
         }
       ]
     },
-    "mascot/walk/frames/patch-walk-06.png": {
+    "mascot/dark/poses/something-broke.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 262947,
+      "height": 1024,
+      "bytes": 32628,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-06-256.webp",
+          "path": "thumbs/mascot/dark/poses/something-broke-256.webp",
           "width": 256,
-          "bytes": 8340
+          "bytes": 5476
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-06-512.webp",
+          "path": "thumbs/mascot/dark/poses/something-broke-512.webp",
           "width": 512,
-          "bytes": 17072
+          "bytes": 10998
         }
       ]
     },
-    "mascot/walk/frames/patch-walk-07.png": {
+    "mascot/dark/poses/thinking.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 262101,
+      "height": 1024,
+      "bytes": 104277,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-07-256.webp",
+          "path": "thumbs/mascot/dark/poses/thinking-256.webp",
           "width": 256,
-          "bytes": 8096
+          "bytes": 8116
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-07-512.webp",
+          "path": "thumbs/mascot/dark/poses/thinking-512.webp",
           "width": 512,
-          "bytes": 16292
+          "bytes": 16334
         }
       ]
     },
-    "mascot/walk/frames/patch-walk-08.png": {
+    "mascot/dark/poses/thinking.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 267941,
+      "height": 1024,
+      "bytes": 32658,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-08-256.webp",
+          "path": "thumbs/mascot/dark/poses/thinking-256.webp",
           "width": 256,
-          "bytes": 8158
+          "bytes": 5544
         },
         {
-          "path": "thumbs/mascot/walk/frames/patch-walk-08-512.webp",
+          "path": "thumbs/mascot/dark/poses/thinking-512.webp",
+          "width": 512,
+          "bytes": 11356
+        }
+      ]
+    },
+    "mascot/dark/poses/this-way.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 102692,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/this-way-256.webp",
+          "width": 256,
+          "bytes": 7676
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/this-way-512.webp",
+          "width": 512,
+          "bytes": 15798
+        }
+      ]
+    },
+    "mascot/dark/poses/this-way.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31284,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/this-way-256.webp",
+          "width": 256,
+          "bytes": 5320
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/this-way-512.webp",
+          "width": 512,
+          "bytes": 11074
+        }
+      ]
+    },
+    "mascot/dark/poses/welcome.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 105263,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/welcome-256.webp",
+          "width": 256,
+          "bytes": 7852
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/welcome-512.webp",
           "width": 512,
           "bytes": 16958
         }
       ]
     },
-    "mascot/walk/patch-walk-animated.webp": {
-      "width": 512,
-      "height": 352,
-      "bytes": 198220,
+    "mascot/dark/poses/welcome.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 33432,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/welcome-256.webp",
+          "width": 256,
+          "bytes": 5544
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/welcome-512.webp",
+          "width": 512,
+          "bytes": 11488
+        }
+      ]
+    },
+    "mascot/dark/poses/your-tool.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 103055,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/your-tool-256.webp",
+          "width": 256,
+          "bytes": 7456
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/your-tool-512.webp",
+          "width": 512,
+          "bytes": 15818
+        }
+      ]
+    },
+    "mascot/dark/poses/your-tool.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31288,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/poses/your-tool-256.webp",
+          "width": 256,
+          "bytes": 5210
+        },
+        {
+          "path": "thumbs/mascot/dark/poses/your-tool-512.webp",
+          "width": 512,
+          "bytes": 10976
+        }
+      ]
+    },
+    "mascot/dark/views/back.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 90581,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/back-256.webp",
+          "width": 256,
+          "bytes": 6240
+        },
+        {
+          "path": "thumbs/mascot/dark/views/back-512.webp",
+          "width": 512,
+          "bytes": 12582
+        }
+      ]
+    },
+    "mascot/dark/views/back.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 23236,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/back-256.webp",
+          "width": 256,
+          "bytes": 4054
+        },
+        {
+          "path": "thumbs/mascot/dark/views/back-512.webp",
+          "width": 512,
+          "bytes": 8160
+        }
+      ]
+    },
+    "mascot/dark/views/front.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 98498,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/front-256.webp",
+          "width": 256,
+          "bytes": 7336
+        },
+        {
+          "path": "thumbs/mascot/dark/views/front-512.webp",
+          "width": 512,
+          "bytes": 14896
+        }
+      ]
+    },
+    "mascot/dark/views/front.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 29460,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/front-256.webp",
+          "width": 256,
+          "bytes": 5046
+        },
+        {
+          "path": "thumbs/mascot/dark/views/front-512.webp",
+          "width": 512,
+          "bytes": 10332
+        }
+      ]
+    },
+    "mascot/dark/views/side.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 80488,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/side-256.webp",
+          "width": 256,
+          "bytes": 5598
+        },
+        {
+          "path": "thumbs/mascot/dark/views/side-512.webp",
+          "width": 512,
+          "bytes": 11186
+        }
+      ]
+    },
+    "mascot/dark/views/side.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 21692,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/side-256.webp",
+          "width": 256,
+          "bytes": 3736
+        },
+        {
+          "path": "thumbs/mascot/dark/views/side-512.webp",
+          "width": 512,
+          "bytes": 7522
+        }
+      ]
+    },
+    "mascot/dark/views/three.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 90204,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/three-256.webp",
+          "width": 256,
+          "bytes": 6230
+        },
+        {
+          "path": "thumbs/mascot/dark/views/three-512.webp",
+          "width": 512,
+          "bytes": 13108
+        }
+      ]
+    },
+    "mascot/dark/views/three.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 25820,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/views/three-256.webp",
+          "width": 256,
+          "bytes": 4350
+        },
+        {
+          "path": "thumbs/mascot/dark/views/three-512.webp",
+          "width": 512,
+          "bytes": 9440
+        }
+      ]
+    },
+    "mascot/dark/walk/woku-walk-left-animated.webp": {
+      "width": 768,
+      "height": 528,
+      "bytes": 100380,
       "animated": true,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/patch-walk-animated-256.webp",
+          "path": "thumbs/mascot/dark/walk/woku-walk-left-animated-256.webp",
           "width": 256,
-          "bytes": 8614
+          "bytes": 4822
         },
         {
-          "path": "thumbs/mascot/walk/patch-walk-animated-512.webp",
+          "path": "thumbs/mascot/dark/walk/woku-walk-left-animated-512.webp",
           "width": 512,
-          "bytes": 16806
+          "bytes": 10184
         }
       ]
     },
-    "mascot/walk/patch-walk.png": {
-      "width": 1920,
-      "height": 1440,
-      "bytes": 733903,
+    "mascot/dark/walk/woku-walk-left.webp": {
+      "width": 2048,
+      "height": 176,
+      "bytes": 52006,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk/patch-walk-256.webp",
+          "path": "thumbs/mascot/dark/walk/woku-walk-left-256.webp",
           "width": 256,
-          "bytes": 11360
+          "bytes": 2684
         },
         {
-          "path": "thumbs/mascot/walk/patch-walk-512.webp",
+          "path": "thumbs/mascot/dark/walk/woku-walk-left-512.webp",
           "width": 512,
-          "bytes": 22160
+          "bytes": 5942
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-01.png": {
+    "mascot/dark/walk/woku-walk-right-animated.webp": {
+      "width": 768,
+      "height": 528,
+      "bytes": 94606,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/walk/woku-walk-right-animated-256.webp",
+          "width": 256,
+          "bytes": 4734
+        },
+        {
+          "path": "thumbs/mascot/dark/walk/woku-walk-right-animated-512.webp",
+          "width": 512,
+          "bytes": 9624
+        }
+      ]
+    },
+    "mascot/dark/walk/woku-walk-right.webp": {
+      "width": 2048,
+      "height": 176,
+      "bytes": 50876,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/walk/woku-walk-right-256.webp",
+          "width": 256,
+          "bytes": 2668
+        },
+        {
+          "path": "thumbs/mascot/dark/walk/woku-walk-right-512.webp",
+          "width": 512,
+          "bytes": 5750
+        }
+      ]
+    },
+    "mascot/dark/woku.png": {
+      "width": 2048,
+      "height": 2048,
+      "bytes": 338245,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/dark/woku-256.webp",
+          "width": 256,
+          "bytes": 7290
+        },
+        {
+          "path": "thumbs/mascot/dark/woku-512.webp",
+          "width": 512,
+          "bytes": 15572
+        }
+      ]
+    },
+    "mascot/dark/woku.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 274508,
+      "height": 1024,
+      "bytes": 42834,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-01-256.webp",
+          "path": "thumbs/mascot/dark/woku-256.webp",
           "width": 256,
-          "bytes": 8648
+          "bytes": 5450
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-01-512.webp",
+          "path": "thumbs/mascot/dark/woku-512.webp",
           "width": 512,
-          "bytes": 17382
+          "bytes": 13192
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-02.png": {
+    "mascot/expressions/angry.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 264145,
+      "height": 1024,
+      "bytes": 101169,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-02-256.webp",
+          "path": "thumbs/mascot/expressions/angry-256.webp",
           "width": 256,
-          "bytes": 8464
+          "bytes": 9302
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-02-512.webp",
+          "path": "thumbs/mascot/expressions/angry-512.webp",
           "width": 512,
-          "bytes": 17316
+          "bytes": 21328
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-03.png": {
+    "mascot/expressions/angry.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 266697,
+      "height": 1024,
+      "bytes": 35106,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-03-256.webp",
+          "path": "thumbs/mascot/expressions/angry-256.webp",
           "width": 256,
-          "bytes": 8232
+          "bytes": 5918
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-03-512.webp",
+          "path": "thumbs/mascot/expressions/angry-512.webp",
           "width": 512,
-          "bytes": 16914
+          "bytes": 11914
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-04.png": {
+    "mascot/expressions/grumpy.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 270375,
+      "height": 1024,
+      "bytes": 98107,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-04-256.webp",
+          "path": "thumbs/mascot/expressions/grumpy-256.webp",
           "width": 256,
-          "bytes": 8564
+          "bytes": 8868
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-04-512.webp",
+          "path": "thumbs/mascot/expressions/grumpy-512.webp",
           "width": 512,
-          "bytes": 17102
+          "bytes": 20620
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-05.png": {
+    "mascot/expressions/grumpy.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 265847,
+      "height": 1024,
+      "bytes": 32732,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-05-256.webp",
+          "path": "thumbs/mascot/expressions/grumpy-256.webp",
           "width": 256,
-          "bytes": 8192
+          "bytes": 5520
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-05-512.webp",
+          "path": "thumbs/mascot/expressions/grumpy-512.webp",
           "width": 512,
-          "bytes": 16476
+          "bytes": 11248
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-06.png": {
+    "mascot/expressions/happy.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 263194,
+      "height": 1024,
+      "bytes": 98214,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-06-256.webp",
+          "path": "thumbs/mascot/expressions/happy-256.webp",
           "width": 256,
-          "bytes": 8384
+          "bytes": 9636
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-06-512.webp",
+          "path": "thumbs/mascot/expressions/happy-512.webp",
           "width": 512,
-          "bytes": 17122
+          "bytes": 21360
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-07.png": {
+    "mascot/expressions/happy.webp": {
       "width": 1024,
-      "height": 704,
-      "bytes": 262316,
+      "height": 1024,
+      "bytes": 36786,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-07-256.webp",
+          "path": "thumbs/mascot/expressions/happy-256.webp",
           "width": 256,
-          "bytes": 8072
+          "bytes": 6034
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-07-512.webp",
+          "path": "thumbs/mascot/expressions/happy-512.webp",
           "width": 512,
-          "bytes": 16346
+          "bytes": 12402
         }
       ]
     },
-    "mascot/walk-left/frames/patch-walk-left-08.png": {
+    "mascot/expressions/sad.png": {
       "width": 1024,
-      "height": 704,
-      "bytes": 268145,
+      "height": 1024,
+      "bytes": 95383,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-08-256.webp",
+          "path": "thumbs/mascot/expressions/sad-256.webp",
+          "width": 256,
+          "bytes": 7780
+        },
+        {
+          "path": "thumbs/mascot/expressions/sad-512.webp",
+          "width": 512,
+          "bytes": 17414
+        }
+      ]
+    },
+    "mascot/expressions/sad.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31230,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/sad-256.webp",
+          "width": 256,
+          "bytes": 5082
+        },
+        {
+          "path": "thumbs/mascot/expressions/sad-512.webp",
+          "width": 512,
+          "bytes": 10556
+        }
+      ]
+    },
+    "mascot/expressions/shock.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 115104,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/shock-256.webp",
+          "width": 256,
+          "bytes": 11532
+        },
+        {
+          "path": "thumbs/mascot/expressions/shock-512.webp",
+          "width": 512,
+          "bytes": 25660
+        }
+      ]
+    },
+    "mascot/expressions/shock.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 42958,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/shock-256.webp",
+          "width": 256,
+          "bytes": 7156
+        },
+        {
+          "path": "thumbs/mascot/expressions/shock-512.webp",
+          "width": 512,
+          "bytes": 14836
+        }
+      ]
+    },
+    "mascot/expressions/side.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 95731,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/side-256.webp",
+          "width": 256,
+          "bytes": 8680
+        },
+        {
+          "path": "thumbs/mascot/expressions/side-512.webp",
+          "width": 512,
+          "bytes": 19010
+        }
+      ]
+    },
+    "mascot/expressions/side.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31818,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/side-256.webp",
+          "width": 256,
+          "bytes": 5290
+        },
+        {
+          "path": "thumbs/mascot/expressions/side-512.webp",
+          "width": 512,
+          "bytes": 10822
+        }
+      ]
+    },
+    "mascot/expressions/sleep.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 99164,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/sleep-256.webp",
+          "width": 256,
+          "bytes": 9088
+        },
+        {
+          "path": "thumbs/mascot/expressions/sleep-512.webp",
+          "width": 512,
+          "bytes": 20764
+        }
+      ]
+    },
+    "mascot/expressions/sleep.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 34504,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/sleep-256.webp",
+          "width": 256,
+          "bytes": 5674
+        },
+        {
+          "path": "thumbs/mascot/expressions/sleep-512.webp",
+          "width": 512,
+          "bytes": 11754
+        }
+      ]
+    },
+    "mascot/expressions/sly.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 94415,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/sly-256.webp",
+          "width": 256,
+          "bytes": 7900
+        },
+        {
+          "path": "thumbs/mascot/expressions/sly-512.webp",
+          "width": 512,
+          "bytes": 17358
+        }
+      ]
+    },
+    "mascot/expressions/sly.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 30882,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/expressions/sly-256.webp",
+          "width": 256,
+          "bytes": 5054
+        },
+        {
+          "path": "thumbs/mascot/expressions/sly-512.webp",
+          "width": 512,
+          "bytes": 10538
+        }
+      ]
+    },
+    "mascot/icon.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 137154,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/icon-256.webp",
+          "width": 256,
+          "bytes": 8720
+        },
+        {
+          "path": "thumbs/mascot/icon-512.webp",
+          "width": 512,
+          "bytes": 19342
+        }
+      ]
+    },
+    "mascot/icon.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 36686,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/icon-256.webp",
+          "width": 256,
+          "bytes": 5860
+        },
+        {
+          "path": "thumbs/mascot/icon-512.webp",
+          "width": 512,
+          "bytes": 12464
+        }
+      ]
+    },
+    "mascot/loops/angry.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 160250,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/angry-256.webp",
+          "width": 256,
+          "bytes": 9324
+        },
+        {
+          "path": "thumbs/mascot/loops/angry-512.webp",
+          "width": 512,
+          "bytes": 11704
+        }
+      ]
+    },
+    "mascot/loops/delivery.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 153616,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/delivery-256.webp",
+          "width": 256,
+          "bytes": 7976
+        },
+        {
+          "path": "thumbs/mascot/loops/delivery-512.webp",
+          "width": 512,
+          "bytes": 10444
+        }
+      ]
+    },
+    "mascot/loops/grumpy.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 150586,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/grumpy-256.webp",
+          "width": 256,
+          "bytes": 8844
+        },
+        {
+          "path": "thumbs/mascot/loops/grumpy-512.webp",
+          "width": 512,
+          "bytes": 10686
+        }
+      ]
+    },
+    "mascot/loops/happy.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 166642,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/happy-256.webp",
+          "width": 256,
+          "bytes": 9432
+        },
+        {
+          "path": "thumbs/mascot/loops/happy-512.webp",
+          "width": 512,
+          "bytes": 11602
+        }
+      ]
+    },
+    "mascot/loops/jump.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 160198,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/jump-256.webp",
+          "width": 256,
+          "bytes": 9400
+        },
+        {
+          "path": "thumbs/mascot/loops/jump-512.webp",
+          "width": 512,
+          "bytes": 11878
+        }
+      ]
+    },
+    "mascot/loops/lost.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 133030,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/lost-256.webp",
+          "width": 256,
+          "bytes": 8128
+        },
+        {
+          "path": "thumbs/mascot/loops/lost-512.webp",
+          "width": 512,
+          "bytes": 10164
+        }
+      ]
+    },
+    "mascot/loops/napping.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 144592,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/napping-256.webp",
+          "width": 256,
+          "bytes": 8418
+        },
+        {
+          "path": "thumbs/mascot/loops/napping-512.webp",
+          "width": 512,
+          "bytes": 10540
+        }
+      ]
+    },
+    "mascot/loops/sad.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 140302,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/sad-256.webp",
+          "width": 256,
+          "bytes": 7822
+        },
+        {
+          "path": "thumbs/mascot/loops/sad-512.webp",
+          "width": 512,
+          "bytes": 10052
+        }
+      ]
+    },
+    "mascot/loops/shock.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 160978,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/shock-256.webp",
+          "width": 256,
+          "bytes": 8120
+        },
+        {
+          "path": "thumbs/mascot/loops/shock-512.webp",
+          "width": 512,
+          "bytes": 10474
+        }
+      ]
+    },
+    "mascot/loops/side.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 143034,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/side-256.webp",
+          "width": 256,
+          "bytes": 7638
+        },
+        {
+          "path": "thumbs/mascot/loops/side-512.webp",
+          "width": 512,
+          "bytes": 9486
+        }
+      ]
+    },
+    "mascot/loops/sleep.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 158040,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/sleep-256.webp",
+          "width": 256,
+          "bytes": 9150
+        },
+        {
+          "path": "thumbs/mascot/loops/sleep-512.webp",
+          "width": 512,
+          "bytes": 11448
+        }
+      ]
+    },
+    "mascot/loops/sly.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 129300,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/sly-256.webp",
+          "width": 256,
+          "bytes": 7866
+        },
+        {
+          "path": "thumbs/mascot/loops/sly-512.webp",
+          "width": 512,
+          "bytes": 9988
+        }
+      ]
+    },
+    "mascot/loops/thinking.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 112314,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/thinking-256.webp",
+          "width": 256,
+          "bytes": 7602
+        },
+        {
+          "path": "thumbs/mascot/loops/thinking-512.webp",
+          "width": 512,
+          "bytes": 9572
+        }
+      ]
+    },
+    "mascot/loops/wave.webp": {
+      "width": 512,
+      "height": 512,
+      "bytes": 123358,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/loops/wave-256.webp",
+          "width": 256,
+          "bytes": 8418
+        },
+        {
+          "path": "thumbs/mascot/loops/wave-512.webp",
+          "width": 512,
+          "bytes": 10742
+        }
+      ]
+    },
+    "mascot/poses/lost-page.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 99304,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/lost-page-256.webp",
+          "width": 256,
+          "bytes": 9326
+        },
+        {
+          "path": "thumbs/mascot/poses/lost-page-512.webp",
+          "width": 512,
+          "bytes": 20420
+        }
+      ]
+    },
+    "mascot/poses/lost-page.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 34122,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/lost-page-256.webp",
+          "width": 256,
+          "bytes": 5566
+        },
+        {
+          "path": "thumbs/mascot/poses/lost-page-512.webp",
+          "width": 512,
+          "bytes": 11400
+        }
+      ]
+    },
+    "mascot/poses/new-stock.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 99229,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/new-stock-256.webp",
+          "width": 256,
+          "bytes": 8108
+        },
+        {
+          "path": "thumbs/mascot/poses/new-stock-512.webp",
+          "width": 512,
+          "bytes": 18634
+        }
+      ]
+    },
+    "mascot/poses/new-stock.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 34214,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/new-stock-256.webp",
+          "width": 256,
+          "bytes": 5370
+        },
+        {
+          "path": "thumbs/mascot/poses/new-stock-512.webp",
+          "width": 512,
+          "bytes": 11414
+        }
+      ]
+    },
+    "mascot/poses/no-access.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 97339,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/no-access-256.webp",
+          "width": 256,
+          "bytes": 7826
+        },
+        {
+          "path": "thumbs/mascot/poses/no-access-512.webp",
+          "width": 512,
+          "bytes": 17626
+        }
+      ]
+    },
+    "mascot/poses/no-access.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 30494,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/no-access-256.webp",
+          "width": 256,
+          "bytes": 4986
+        },
+        {
+          "path": "thumbs/mascot/poses/no-access-512.webp",
+          "width": 512,
+          "bytes": 10376
+        }
+      ]
+    },
+    "mascot/poses/nothing-here.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 97650,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/nothing-here-256.webp",
+          "width": 256,
+          "bytes": 8246
+        },
+        {
+          "path": "thumbs/mascot/poses/nothing-here-512.webp",
+          "width": 512,
+          "bytes": 18242
+        }
+      ]
+    },
+    "mascot/poses/nothing-here.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31938,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/nothing-here-256.webp",
+          "width": 256,
+          "bytes": 5044
+        },
+        {
+          "path": "thumbs/mascot/poses/nothing-here-512.webp",
+          "width": 512,
+          "bytes": 10938
+        }
+      ]
+    },
+    "mascot/poses/overdue.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 104001,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/overdue-256.webp",
+          "width": 256,
+          "bytes": 9796
+        },
+        {
+          "path": "thumbs/mascot/poses/overdue-512.webp",
+          "width": 512,
+          "bytes": 21982
+        }
+      ]
+    },
+    "mascot/poses/overdue.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 36254,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/overdue-256.webp",
+          "width": 256,
+          "bytes": 6128
+        },
+        {
+          "path": "thumbs/mascot/poses/overdue-512.webp",
+          "width": 512,
+          "bytes": 12214
+        }
+      ]
+    },
+    "mascot/poses/returned.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 103521,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/returned-256.webp",
+          "width": 256,
+          "bytes": 9824
+        },
+        {
+          "path": "thumbs/mascot/poses/returned-512.webp",
+          "width": 512,
+          "bytes": 21984
+        }
+      ]
+    },
+    "mascot/poses/returned.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 38138,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/returned-256.webp",
+          "width": 256,
+          "bytes": 6252
+        },
+        {
+          "path": "thumbs/mascot/poses/returned-512.webp",
+          "width": 512,
+          "bytes": 13098
+        }
+      ]
+    },
+    "mascot/poses/scan.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 95919,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/scan-256.webp",
           "width": 256,
           "bytes": 8258
         },
         {
-          "path": "thumbs/mascot/walk-left/frames/patch-walk-left-08-512.webp",
+          "path": "thumbs/mascot/poses/scan-512.webp",
           "width": 512,
-          "bytes": 17176
+          "bytes": 19034
         }
       ]
     },
-    "mascot/walk-left/patch-walk-left-animated.webp": {
-      "width": 512,
-      "height": 352,
-      "bytes": 198894,
-      "animated": true,
-      "posterFrame": 0,
-      "variants": [
-        {
-          "path": "thumbs/mascot/walk-left/patch-walk-left-animated-256.webp",
-          "width": 256,
-          "bytes": 8710
-        },
-        {
-          "path": "thumbs/mascot/walk-left/patch-walk-left-animated-512.webp",
-          "width": 512,
-          "bytes": 16898
-        }
-      ]
-    },
-    "mascot/walk-left/patch-walk-left.png": {
-      "width": 1920,
-      "height": 1440,
-      "bytes": 734528,
+    "mascot/poses/scan.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 35300,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
-          "path": "thumbs/mascot/walk-left/patch-walk-left-256.webp",
+          "path": "thumbs/mascot/poses/scan-256.webp",
           "width": 256,
-          "bytes": 11336
+          "bytes": 5666
         },
         {
-          "path": "thumbs/mascot/walk-left/patch-walk-left-512.webp",
+          "path": "thumbs/mascot/poses/scan-512.webp",
           "width": 512,
-          "bytes": 22498
+          "bytes": 12310
+        }
+      ]
+    },
+    "mascot/poses/something-broke.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 99682,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/something-broke-256.webp",
+          "width": 256,
+          "bytes": 8428
+        },
+        {
+          "path": "thumbs/mascot/poses/something-broke-512.webp",
+          "width": 512,
+          "bytes": 18490
+        }
+      ]
+    },
+    "mascot/poses/something-broke.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 33382,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/something-broke-256.webp",
+          "width": 256,
+          "bytes": 5340
+        },
+        {
+          "path": "thumbs/mascot/poses/something-broke-512.webp",
+          "width": 512,
+          "bytes": 11104
+        }
+      ]
+    },
+    "mascot/poses/thinking.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 99524,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/thinking-256.webp",
+          "width": 256,
+          "bytes": 8714
+        },
+        {
+          "path": "thumbs/mascot/poses/thinking-512.webp",
+          "width": 512,
+          "bytes": 19002
+        }
+      ]
+    },
+    "mascot/poses/thinking.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 32328,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/thinking-256.webp",
+          "width": 256,
+          "bytes": 5282
+        },
+        {
+          "path": "thumbs/mascot/poses/thinking-512.webp",
+          "width": 512,
+          "bytes": 10944
+        }
+      ]
+    },
+    "mascot/poses/this-way.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 97000,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/this-way-256.webp",
+          "width": 256,
+          "bytes": 8340
+        },
+        {
+          "path": "thumbs/mascot/poses/this-way-512.webp",
+          "width": 512,
+          "bytes": 18780
+        }
+      ]
+    },
+    "mascot/poses/this-way.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 31890,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/this-way-256.webp",
+          "width": 256,
+          "bytes": 5194
+        },
+        {
+          "path": "thumbs/mascot/poses/this-way-512.webp",
+          "width": 512,
+          "bytes": 10778
+        }
+      ]
+    },
+    "mascot/poses/welcome.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 98890,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/welcome-256.webp",
+          "width": 256,
+          "bytes": 8488
+        },
+        {
+          "path": "thumbs/mascot/poses/welcome-512.webp",
+          "width": 512,
+          "bytes": 19054
+        }
+      ]
+    },
+    "mascot/poses/welcome.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 34306,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/welcome-256.webp",
+          "width": 256,
+          "bytes": 5582
+        },
+        {
+          "path": "thumbs/mascot/poses/welcome-512.webp",
+          "width": 512,
+          "bytes": 11462
+        }
+      ]
+    },
+    "mascot/poses/your-tool.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 97102,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/your-tool-256.webp",
+          "width": 256,
+          "bytes": 8290
+        },
+        {
+          "path": "thumbs/mascot/poses/your-tool-512.webp",
+          "width": 512,
+          "bytes": 18458
+        }
+      ]
+    },
+    "mascot/poses/your-tool.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 32100,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/poses/your-tool-256.webp",
+          "width": 256,
+          "bytes": 5226
+        },
+        {
+          "path": "thumbs/mascot/poses/your-tool-512.webp",
+          "width": 512,
+          "bytes": 10906
+        }
+      ]
+    },
+    "mascot/views/back.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 87656,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/back-256.webp",
+          "width": 256,
+          "bytes": 6920
+        },
+        {
+          "path": "thumbs/mascot/views/back-512.webp",
+          "width": 512,
+          "bytes": 14910
+        }
+      ]
+    },
+    "mascot/views/back.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 23600,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/back-256.webp",
+          "width": 256,
+          "bytes": 4004
+        },
+        {
+          "path": "thumbs/mascot/views/back-512.webp",
+          "width": 512,
+          "bytes": 8144
+        }
+      ]
+    },
+    "mascot/views/front.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 93410,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/front-256.webp",
+          "width": 256,
+          "bytes": 7696
+        },
+        {
+          "path": "thumbs/mascot/views/front-512.webp",
+          "width": 512,
+          "bytes": 17210
+        }
+      ]
+    },
+    "mascot/views/front.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 29734,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/front-256.webp",
+          "width": 256,
+          "bytes": 4974
+        },
+        {
+          "path": "thumbs/mascot/views/front-512.webp",
+          "width": 512,
+          "bytes": 10178
+        }
+      ]
+    },
+    "mascot/views/side.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 77221,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/side-256.webp",
+          "width": 256,
+          "bytes": 5950
+        },
+        {
+          "path": "thumbs/mascot/views/side-512.webp",
+          "width": 512,
+          "bytes": 12822
+        }
+      ]
+    },
+    "mascot/views/side.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 21810,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/side-256.webp",
+          "width": 256,
+          "bytes": 3478
+        },
+        {
+          "path": "thumbs/mascot/views/side-512.webp",
+          "width": 512,
+          "bytes": 7300
+        }
+      ]
+    },
+    "mascot/views/three.png": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 87813,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/three-256.webp",
+          "width": 256,
+          "bytes": 6630
+        },
+        {
+          "path": "thumbs/mascot/views/three-512.webp",
+          "width": 512,
+          "bytes": 14918
+        }
+      ]
+    },
+    "mascot/views/three.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 26328,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/views/three-256.webp",
+          "width": 256,
+          "bytes": 4168
+        },
+        {
+          "path": "thumbs/mascot/views/three-512.webp",
+          "width": 512,
+          "bytes": 9122
+        }
+      ]
+    },
+    "mascot/walk/woku-walk-left-animated.webp": {
+      "width": 768,
+      "height": 528,
+      "bytes": 100942,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/walk/woku-walk-left-animated-256.webp",
+          "width": 256,
+          "bytes": 5264
+        },
+        {
+          "path": "thumbs/mascot/walk/woku-walk-left-animated-512.webp",
+          "width": 512,
+          "bytes": 11708
+        }
+      ]
+    },
+    "mascot/walk/woku-walk-left.webp": {
+      "width": 2048,
+      "height": 176,
+      "bytes": 53234,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/walk/woku-walk-left-256.webp",
+          "width": 256,
+          "bytes": 2310
+        },
+        {
+          "path": "thumbs/mascot/walk/woku-walk-left-512.webp",
+          "width": 512,
+          "bytes": 5608
+        }
+      ]
+    },
+    "mascot/walk/woku-walk-right-animated.webp": {
+      "width": 768,
+      "height": 528,
+      "bytes": 94962,
+      "animated": true,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/walk/woku-walk-right-animated-256.webp",
+          "width": 256,
+          "bytes": 5092
+        },
+        {
+          "path": "thumbs/mascot/walk/woku-walk-right-animated-512.webp",
+          "width": 512,
+          "bytes": 11162
+        }
+      ]
+    },
+    "mascot/walk/woku-walk-right.webp": {
+      "width": 2048,
+      "height": 176,
+      "bytes": 50580,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/walk/woku-walk-right-256.webp",
+          "width": 256,
+          "bytes": 2376
+        },
+        {
+          "path": "thumbs/mascot/walk/woku-walk-right-512.webp",
+          "width": 512,
+          "bytes": 5460
+        }
+      ]
+    },
+    "mascot/woku.png": {
+      "width": 2048,
+      "height": 2048,
+      "bytes": 331321,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/woku-256.webp",
+          "width": 256,
+          "bytes": 8006
+        },
+        {
+          "path": "thumbs/mascot/woku-512.webp",
+          "width": 512,
+          "bytes": 17364
+        }
+      ]
+    },
+    "mascot/woku.webp": {
+      "width": 1024,
+      "height": 1024,
+      "bytes": 45894,
+      "animated": false,
+      "posterFrame": 0,
+      "variants": [
+        {
+          "path": "thumbs/mascot/woku-256.webp",
+          "width": 256,
+          "bytes": 5256
+        },
+        {
+          "path": "thumbs/mascot/woku-512.webp",
+          "width": 512,
+          "bytes": 13422
         }
       ]
     },
@@ -1840,38 +3005,38 @@
     "brand/guidelines-v2/02.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 89041,
+      "bytes": 102940,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/02-320.webp",
           "width": 320,
-          "bytes": 5044
+          "bytes": 5188
         },
         {
           "path": "thumbs/brand/guidelines-v2/02-640.webp",
           "width": 640,
-          "bytes": 16310
+          "bytes": 16138
         }
       ]
     },
     "brand/guidelines-v2/03.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 149549,
+      "bytes": 175114,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/03-320.webp",
           "width": 320,
-          "bytes": 7622
+          "bytes": 8130
         },
         {
           "path": "thumbs/brand/guidelines-v2/03-640.webp",
           "width": 640,
-          "bytes": 24978
+          "bytes": 25496
         }
       ]
     },
@@ -2391,19 +3556,19 @@
     "brand/guidelines-v2/31.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 124599,
+      "bytes": 145211,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/31-320.webp",
           "width": 320,
-          "bytes": 6742
+          "bytes": 7128
         },
         {
           "path": "thumbs/brand/guidelines-v2/31-640.webp",
           "width": 640,
-          "bytes": 22400
+          "bytes": 23136
         }
       ]
     },
@@ -2467,19 +3632,19 @@
     "brand/guidelines-v2/35.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 140337,
+      "bytes": 140318,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/35-320.webp",
           "width": 320,
-          "bytes": 6450
+          "bytes": 6430
         },
         {
           "path": "thumbs/brand/guidelines-v2/35-640.webp",
           "width": 640,
-          "bytes": 20032
+          "bytes": 19976
         }
       ]
     },
@@ -2524,57 +3689,57 @@
     "brand/guidelines-v2/38.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 179212,
+      "bytes": 171714,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/38-320.webp",
           "width": 320,
-          "bytes": 6170
+          "bytes": 5808
         },
         {
           "path": "thumbs/brand/guidelines-v2/38-640.webp",
           "width": 640,
-          "bytes": 18698
+          "bytes": 17178
         }
       ]
     },
     "brand/guidelines-v2/39.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 302895,
+      "bytes": 199872,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/39-320.webp",
           "width": 320,
-          "bytes": 7774
+          "bytes": 5104
         },
         {
           "path": "thumbs/brand/guidelines-v2/39-640.webp",
           "width": 640,
-          "bytes": 23374
+          "bytes": 15842
         }
       ]
     },
     "brand/guidelines-v2/40.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 297910,
+      "bytes": 252127,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/40-320.webp",
           "width": 320,
-          "bytes": 9326
+          "bytes": 8088
         },
         {
           "path": "thumbs/brand/guidelines-v2/40-640.webp",
           "width": 640,
-          "bytes": 28424
+          "bytes": 23572
         }
       ]
     },
@@ -2733,19 +3898,19 @@
     "brand/guidelines-v2/49.png": {
       "width": 1440,
       "height": 1000,
-      "bytes": 158414,
+      "bytes": 157717,
       "animated": false,
       "posterFrame": 0,
       "variants": [
         {
           "path": "thumbs/brand/guidelines-v2/49-320.webp",
           "width": 320,
-          "bytes": 8536
+          "bytes": 8454
         },
         {
           "path": "thumbs/brand/guidelines-v2/49-640.webp",
           "width": 640,
-          "bytes": 26430
+          "bytes": 26258
         }
       ]
     },
@@ -3051,112 +4216,112 @@
     "motion/delight/previews/card-tilt-dark.gif": {
       "width": 600,
       "height": 300,
-      "bytes": 17929,
+      "bytes": 38919,
       "animated": true,
-      "posterFrame": 4,
+      "posterFrame": 9,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-dark-gif-600.webp",
           "width": 600,
-          "bytes": 2632
+          "bytes": 2708
         }
       ]
     },
     "motion/delight/previews/card-tilt-dark.webp": {
       "width": 600,
       "height": 300,
-      "bytes": 13528,
+      "bytes": 13830,
       "animated": true,
       "posterFrame": 4,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-dark-600.webp",
           "width": 600,
-          "bytes": 2564
+          "bytes": 2618
         }
       ]
     },
     "motion/delight/previews/card-tilt-light.gif": {
       "width": 600,
       "height": 300,
-      "bytes": 20062,
+      "bytes": 40516,
       "animated": true,
-      "posterFrame": 4,
+      "posterFrame": 7,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-light-gif-600.webp",
           "width": 600,
-          "bytes": 2976
+          "bytes": 3004
         }
       ]
     },
     "motion/delight/previews/card-tilt-light.webp": {
       "width": 600,
       "height": 300,
-      "bytes": 16248,
+      "bytes": 16540,
       "animated": true,
       "posterFrame": 4,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-light-600.webp",
           "width": 600,
-          "bytes": 3004
+          "bytes": 3040
         }
       ]
     },
     "motion/delight/previews/logo-flaps-dark.gif": {
       "width": 400,
       "height": 240,
-      "bytes": 14604,
+      "bytes": 28823,
       "animated": true,
-      "posterFrame": 9,
+      "posterFrame": 10,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-dark-gif-400.webp",
           "width": 400,
-          "bytes": 736
+          "bytes": 658
         }
       ]
     },
     "motion/delight/previews/logo-flaps-dark.webp": {
       "width": 400,
       "height": 240,
-      "bytes": 8828,
+      "bytes": 8612,
       "animated": true,
       "posterFrame": 7,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-dark-400.webp",
           "width": 400,
-          "bytes": 846
+          "bytes": 830
         }
       ]
     },
     "motion/delight/previews/logo-flaps-light.gif": {
       "width": 400,
       "height": 240,
-      "bytes": 14930,
+      "bytes": 30228,
       "animated": true,
-      "posterFrame": 9,
+      "posterFrame": 10,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-light-gif-400.webp",
           "width": 400,
-          "bytes": 962
+          "bytes": 862
         }
       ]
     },
     "motion/delight/previews/logo-flaps-light.webp": {
       "width": 400,
       "height": 240,
-      "bytes": 12704,
+      "bytes": 12564,
       "animated": true,
-      "posterFrame": 9,
+      "posterFrame": 8,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-light-400.webp",
           "width": 400,
-          "bytes": 980
+          "bytes": 956
         }
       ]
     },
@@ -3891,112 +5056,112 @@
     "motion/scroll-reveal/previews/pinned-hero-dark.gif": {
       "width": 800,
       "height": 450,
-      "bytes": 44430,
+      "bytes": 45712,
       "animated": true,
       "posterFrame": 15,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/pinned-hero-dark-gif-800.webp",
           "width": 800,
-          "bytes": 894
+          "bytes": 892
         }
       ]
     },
     "motion/scroll-reveal/previews/pinned-hero-dark.webp": {
       "width": 800,
       "height": 450,
-      "bytes": 26340,
+      "bytes": 26488,
       "animated": true,
       "posterFrame": 15,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/pinned-hero-dark-800.webp",
           "width": 800,
-          "bytes": 1130
+          "bytes": 1146
         }
       ]
     },
     "motion/scroll-reveal/previews/pinned-hero-light.gif": {
       "width": 800,
       "height": 450,
-      "bytes": 45209,
+      "bytes": 45884,
       "animated": true,
       "posterFrame": 15,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/pinned-hero-light-gif-800.webp",
           "width": 800,
-          "bytes": 1038
+          "bytes": 1058
         }
       ]
     },
     "motion/scroll-reveal/previews/pinned-hero-light.webp": {
       "width": 800,
       "height": 450,
-      "bytes": 29004,
+      "bytes": 28626,
       "animated": true,
       "posterFrame": 15,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/pinned-hero-light-800.webp",
           "width": 800,
-          "bytes": 1870
+          "bytes": 1874
         }
       ]
     },
     "motion/scroll-reveal/previews/reveal-dark.gif": {
       "width": 720,
       "height": 300,
-      "bytes": 52523,
+      "bytes": 56246,
       "animated": true,
       "posterFrame": 12,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/reveal-dark-gif-720.webp",
           "width": 720,
-          "bytes": 3512
+          "bytes": 3116
         }
       ]
     },
     "motion/scroll-reveal/previews/reveal-dark.webp": {
       "width": 720,
       "height": 300,
-      "bytes": 33324,
+      "bytes": 34072,
       "animated": true,
       "posterFrame": 11,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/reveal-dark-720.webp",
           "width": 720,
-          "bytes": 3252
+          "bytes": 3092
         }
       ]
     },
     "motion/scroll-reveal/previews/reveal-light.gif": {
       "width": 720,
       "height": 300,
-      "bytes": 52827,
+      "bytes": 57704,
       "animated": true,
       "posterFrame": 12,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/reveal-light-gif-720.webp",
           "width": 720,
-          "bytes": 3918
+          "bytes": 3386
         }
       ]
     },
     "motion/scroll-reveal/previews/reveal-light.webp": {
       "width": 720,
       "height": 300,
-      "bytes": 38354,
+      "bytes": 36128,
       "animated": true,
       "posterFrame": 11,
       "variants": [
         {
           "path": "thumbs/motion/scroll-reveal/previews/reveal-light-720.webp",
           "width": 720,
-          "bytes": 3968
+          "bytes": 3890
         }
       ]
     },
@@ -4272,7 +5437,7 @@
       "title": "What changed since v1.",
       "chapter": "What's new in v2",
       "summary": "Brand guidelines v2 follow the product as it ships in SpaceWorks 0.12.0. Where v1 and v2 differ, v2 wins.",
-      "transcript": "What changed since v1. Brand guidelines v2 follow the product as it ships in SpaceWorks 0.12.0. Where v1 and v2 differ, v2 wins. Area v1 said v2 says Decision Typography Gilroy Regular to Bold for everything; Unbounded for accents. Only the free Gilroy weights ship : ExtraBold 800 for display, Light 300 for light display text. Outfit (OFL) for body, labels and controls. Unbounded stays for one phrase. 299 Dark theme Deep Ink and teal as dark surfaces. One solid black neutral family : page #000000 , layers 11, 20, 28. Teal, Citron and Orange are accents only. 225, 316 Logo Static masters only. Same masters. The mark now folds shut and opens on hover and keyboard focus (600 + 1600 ms). Tenant logos never animate. 362 Loading Not covered. One loader everywhere : the box that opens. Cold-start splash, page loader, inline spinner, mono in buttons. 313, 322 Motion Not covered. Three durations, three curves, distance tokens, a which-animation-where table and a reduced-motion floor. 323 Colour roles Seven colours and four tested pairs. Product tokens for both themes: fills vs inks, line vs outline , status softs, scrim, chart series and loader colours. 316, 363 Charts Not covered. Five bright brand colours as series, the same hex in both themes ; a 1 px edge on fills and a 4 px casing under lines carry the contrast. SW-380 Status Add a word or icon. The word is mandatory . Small marks are solid in both themes; large callouts go soft in dark. D6 New sections 17 pages. Logo in motion, theming, charts, mascot Patch, components, UX patterns, product rules, accessibility, ID cards, signage and social. Unchanged: the purpose and personality, the seven brand colours, the logo masters, clear space (H ÷ 4), minimum sizes and the voice.",
+      "transcript": "What changed since v1. Brand guidelines v2 follow the product as it ships in SpaceWorks 0.12.0. Where v1 and v2 differ, v2 wins. Area v1 said v2 says Decision Typography Gilroy Regular to Bold for everything; Unbounded for accents. Only the free Gilroy weights ship : ExtraBold 800 for display, Light 300 for light display text. Outfit (OFL) for body, labels and controls. Unbounded stays for one phrase. 299 Dark theme Deep Ink and teal as dark surfaces. One solid black neutral family : page #000000 , layers 11, 20, 28. Teal, Citron and Orange are accents only. 225, 316 Logo Static masters only. Same masters. The mark now folds shut and opens on hover and keyboard focus (600 + 1600 ms). Tenant logos never animate. 362 Loading Not covered. One loader everywhere : the box that opens. Cold-start splash, page loader, inline spinner, mono in buttons. 313, 322 Motion Not covered. Three durations, three curves, distance tokens, a which-animation-where table and a reduced-motion floor. 323 Colour roles Seven colours and four tested pairs. Product tokens for both themes: fills vs inks, line vs outline , status softs, scrim, chart series and loader colours. 316, 363 Charts Not covered. Five bright brand colours as series, the same hex in both themes ; a 1 px edge on fills and a 4 px casing under lines carry the contrast. SW-380 Status Add a word or icon. The word is mandatory . Small marks are solid in both themes; large callouts go soft in dark. D6 New sections 17 pages. Logo in motion, theming, charts, mascot Woku, components, UX patterns, product rules, accessibility, ID cards, signage and social. Unchanged: the purpose and personality, the seven brand colours, the logo masters, clear space (H ÷ 4), minimum sizes and the voice.",
       "source": "brand/guidelines-v2/src/pages/00-front.html"
     },
     "brand/guidelines-v2/04.png": {
@@ -4468,7 +5633,7 @@
       "title": "Theming rules.",
       "chapter": "06 / Light and dark",
       "summary": "What changes between themes is values, artwork and edges. Names, layout and motion stay the same.",
-      "transcript": "Theming rules. What changes between themes is values, artwork and edges. Names, layout and motion stay the same. 01 · One class Dark is html.dark . Every colour is a token redefined under :root.dark . Components read tokens, never hex. 02 · No flash A pre-paint script reads the saved choice before first paint. theme-color is light and dark. 03 · Artwork per theme Logo: full colour on light, reversed Cream on dark. Patch: mascot/dark/ . Box: the .dk drawing. Illustrations ship as twins. 04 · Inks, not fills Coloured text and icons use *-ink . Teal as text on black is , never . 05 · Edges on black Cards and the sidebar get a 1 px line . Anything a person must find (inputs, segmented controls) uses outline , at least 3 : 1. 06 · Layers, not glow Raise by one lightness step: 0, 11, 20, 28. Never skip a step to make something pop, and never add a custom “elevated” grey. 07 · Islands rejoin A Deep Ink panel inside a light page ( .sw-island-dark ) becomes the black family when the page goes dark. No green fields on black. 08 · Scrims and shadows Scrim is Deep Ink in light, black in dark. A dark dialog separates by being a raised panel with a line, not by its shadow. Light Email address outline : 1 on panel Dark Email address outline : 1 on panel Don't Email address line : 1, the field disappears Don't Search a full Citron slab glares on black Checklist for every new page: tokens only · open it in light, dark and system with the OS flipped · themed logo and artwork · no flash on reload · charts use --chart-* · new motion checked in both themes and under reduced motion.",
+      "transcript": "Theming rules. What changes between themes is values, artwork and edges. Names, layout and motion stay the same. 01 · One class Dark is html.dark . Every colour is a token redefined under :root.dark . Components read tokens, never hex. 02 · No flash A pre-paint script reads the saved choice before first paint. theme-color is light and dark. 03 · Artwork per theme Logo: full colour on light, reversed Cream on dark. Woku: mascot/dark/ . Box: the .dk drawing. Illustrations ship as twins. 04 · Inks, not fills Coloured text and icons use *-ink . Teal as text on black is , never . 05 · Edges on black Cards and the sidebar get a 1 px line . Anything a person must find (inputs, segmented controls) uses outline , at least 3 : 1. 06 · Layers, not glow Raise by one lightness step: 0, 11, 20, 28. Never skip a step to make something pop, and never add a custom “elevated” grey. 07 · Islands rejoin A Deep Ink panel inside a light page ( .sw-island-dark ) becomes the black family when the page goes dark. No green fields on black. 08 · Scrims and shadows Scrim is Deep Ink in light, black in dark. A dark dialog separates by being a raised panel with a line, not by its shadow. Light Email address outline : 1 on panel Dark Email address outline : 1 on panel Don't Email address line : 1, the field disappears Don't Search a full Citron slab glares on black Checklist for every new page: tokens only · open it in light, dark and system with the OS flipped · themed logo and artwork · no flash on reload · charts use --chart-* · new motion checked in both themes and under reduced motion.",
       "source": "brand/guidelines-v2/src/pages/06-theming.html"
     },
     "brand/guidelines-v2/32.png": {
@@ -4496,7 +5661,7 @@
       "title": "Still is a design too.",
       "chapter": "07 / Motion",
       "summary": "Reduced motion, touch screens and shared displays each get their own, equally finished version.",
-      "transcript": "Still is a design too. Reduced motion, touch screens and shared displays each get their own, equally finished version. Reduced motion Loader, splash and mark show the still, open logo. Durations drop to 0, distances to 0; only fades remain. Scroll is instant; View Transitions are skipped. The scroll story becomes a plain page, top to bottom. Patch shows frame one; the 404 “z” stops. @media (prefers-reduced-motion: reduce) Touch A tap never starts the mark's hover opening. Hover effects stick on touch, so gate them on (hover: hover) . Pointer-enter from pointerType \"touch\" is ignored. Keyboard :focus-visible still plays it. Phone sheets rise from the edge they dock to. Applies to the web app on tablets and to the native apps. Kiosk and TV 400 ms fade Shared screens never slide, scale or loop. .sw-kiosk and .sw-tv zero every distance token. Display slides cross-fade once, so a Raspberry Pi stays idle between slides. No confetti, no delight touches in kiosk flows. No mascot loops on shared screens. Distances: 0 px, scale 1, slide 0 %. Every animation in the product (where, why, tokens, trigger, reduced motion, dark): system.spaceworkslabs.tech/motion/principles/ and docs/motion.md .",
+      "transcript": "Still is a design too. Reduced motion, touch screens and shared displays each get their own, equally finished version. Reduced motion Loader, splash and mark show the still, open logo. Durations drop to 0, distances to 0; only fades remain. Scroll is instant; View Transitions are skipped. The scroll story becomes a plain page, top to bottom. Woku stands still; the 404 “z” stops. @media (prefers-reduced-motion: reduce) Touch A tap never starts the mark's hover opening. Hover effects stick on touch, so gate them on (hover: hover) . Pointer-enter from pointerType \"touch\" is ignored. Keyboard :focus-visible still plays it. Phone sheets rise from the edge they dock to. Applies to the web app on tablets and to the native apps. Kiosk and TV 400 ms fade Shared screens never slide, scale or loop. .sw-kiosk and .sw-tv zero every distance token. Display slides cross-fade once, so a Raspberry Pi stays idle between slides. No confetti, no delight touches in kiosk flows. No mascot loops on shared screens. Distances: 0 px, scale 1, slide 0 %. Every animation in the product (where, why, tokens, trigger, reduced motion, dark): system.spaceworkslabs.tech/motion/principles/ and docs/motion.md .",
       "source": "brand/guidelines-v2/src/pages/07-motion.html"
     },
     "brand/guidelines-v2/36.png": {
@@ -4521,17 +5686,17 @@
       "source": "brand/guidelines-v2/src/pages/08-graphics.html"
     },
     "brand/guidelines-v2/39.png": {
-      "title": "Meet Patch.",
+      "title": "Meet Woku.",
       "chapter": "09 / Mascot",
-      "summary": "A painted wolf with a wrench: the friendly face for empty states and onboarding. The box stays the logo.",
-      "transcript": "Meet Patch. A painted wolf with a wrench: the friendly face for empty states and onboarding. The box stays the logo. What painted wolves do What it says about Space Works No two coats are alike. Very different makers, all one pack. They vote by sneezing. Enough sneezes and the pack moves. The community decides together. Everyone gets a voice. They look after everyone. Pups eat first; food is brought back to the sick and old. A commons: access for everyone, nobody left behind. They succeed as a team. Collaboration over lone genius. They are endangered. A real story and a cause worth telling. Why “Patch”. The patchwork coat, patching things up, a software patch. Easy to say in any language. Honest detail. Sneeze votes are not equal; say “everyone gets a voice”, not “one dog, one vote”. Anatomy. Huge round ears, kind dark eyes, silver wrench, Maker Teal badge with a Warm Yellow orbit. Never fierce, never mirrored.",
+      "summary": "The workshop goblin. He looks grumpy. He helps anyway. The box stays the logo.",
+      "transcript": "Meet Woku. The workshop goblin. He looks grumpy. He helps anyway. The box stays the logo. Woku What it means on a screen Job Says the small human things: welcome, thank you for bringing it back, that page is not here. Wants Every tool back on its hook. Flaw Sighs before he helps. Speaks Short and dry, never mean: “You brought it back. Good.” Never Blames a person, blocks a task, or shows up where someone works fast. The helmet. Lime, ribbed, one size too big. It is how you know him at any size. Only shock lifts it. The face. Half-shut black eyes with a low orange glow, long ears, one small ink mouth. No fangs. The cape. Dark green with the white box printed on it. The print is part of the drawing, not a logo lockup.",
       "source": "brand/guidelines-v2/src/pages/09-mascot.html"
     },
     "brand/guidelines-v2/40.png": {
-      "title": "Patch on light and dark.",
+      "title": "Woku on light and dark.",
       "chapter": "09 / Mascot",
       "summary": "On dark surfaces use mascot/dark/ : the same art with a thin Warm Cream sticker border.",
-      "transcript": "Patch on light and dark. On dark surfaces use mascot/dark/ : the same art with a thin Warm Cream sticker border. Plain files · light surfaces Warm Cream, white and the light brand colours. Patch's dark outline reads at 6 to 14.5 : 1 on cream. The sneeze loop · 7 s · eight frames 0.0 s 2.0 3.5 4.0 5.3 5.6 6.0 6.6 Idle, blink, left ear, right ear, sneeze prep, sneeze (the vote), recover, back to idle. Where Patch goes Empty states, the 404 page, onboarding, a few still moments, merch. Never in staff chrome ; never looping beside work or on shared screens. mascot/dark/ · dark surfaces only The outline alone measures about 1.0 to 2.3 : 1 on Deep Ink and vanishes. The Cream border (4 px per 256 px) is the one approved outline. The same frames, dark set 0.0 s 2.0 3.5 4.0 5.3 5.6 6.0 6.6 Same canvas as the light twin, so a dark file drops in and frames still line up. Rules Pick the file from the page theme, so only one downloads. Reduced motion shows the idle frame only. Coat browns and the silver wrench belong to the art; never use them as UI colours.",
+      "transcript": "Woku on light and dark. On dark surfaces use mascot/dark/ : the same art with a thin Warm Cream sticker border. Eight expressions · each one also moves Grumpy Happy Sly Shock Angry Sad Sleep Side eye Poses, named after the moment Welcome Returned New stock Your tool Scan No access Where Woku goes Empty states, the 404 page, onboarding, a few still moments, merch. One per layout. Never in staff chrome ; never looping beside work or on shared screens. Overdue is for the borrower’s eyes only. The same faces, dark set Grumpy Happy Sly Shock Angry Sad Sleep Side eye More poses, dark set This way 404 Thinking Empty Our error Overdue Rules Pick the file from the page theme, so only one downloads. The canvas is the same. Reduced motion shows the still. Never mirror him: use walk/woku-walk-left . Lime, skin cream and cape green belong to the art; never use them as UI colours.",
       "source": "brand/guidelines-v2/src/pages/09-mascot.html"
     },
     "brand/guidelines-v2/41.png": {
@@ -4594,7 +5759,7 @@
       "title": "Everything, in one place.",
       "chapter": "12 / Resources",
       "summary": "The design system site and repository hold every file in this book, and the live versions of every animation.",
-      "transcript": "Everything, in one place. The design system site and repository hold every file in this book, and the live versions of every animation. Hosted site system.spaceworkslabs.tech Repository github.com/SpaceWorks-Labs/ SpaceWorks-Design-System Path What it holds brand/ This PDF, brand guidelines v1, page renders, logo reference sheets, README banners logo/ Ten masters (SVG and 4× PNG): symbol, stacked, horizontal × full colour, reversed, one colour; app icon tokens/tokens.json · tokens.css Every colour for light and dark, chart, loader, card and motion tokens; @font-face fonts/ Gilroy Light and ExtraBold (free), Outfit and Unbounded (OFL), with licences motion/box-open/ Loader CSS, SVG markup, demo page, React LogoLoader, BoxSpinner, AnimatedLogoMark mascot/ · mascot/dark/ Patch: hero, sneeze loop, walk cycles; full, original and compressed; dark sticker set icons/ favicon.svg, app icons 16 to 512, social card 1200 × 630 docs/ui-brand-spec.md Token derivations, contrast matrices, states, status pills, type scale, logo use docs/theming.md · motion.md How to build the light/dark switch; every animation and the which-where table docs/lessons-learned.md 38 lessons from light and dark, with the pairing table for mobile apps docs/whats-new-v2.0.md What's new in v2.0 and what each app must change docs/product-rules.md · ux-spec.md Product and engineering rules; UX patterns, layouts and screens Add the repository to a project as a git submodule so every surface draws from one source. Tokens are the single source: generate from them, never retype a hex.",
+      "transcript": "Everything, in one place. The design system site and repository hold every file in this book, and the live versions of every animation. Hosted site system.spaceworkslabs.tech Repository github.com/SpaceWorks-Labs/ SpaceWorks-Design-System Path What it holds brand/ This PDF, brand guidelines v1, page renders, logo reference sheets, README banners logo/ Ten masters (SVG and 4× PNG): symbol, stacked, horizontal × full colour, reversed, one colour; app icon tokens/tokens.json · tokens.css Every colour for light and dark, chart, loader, card and motion tokens; @font-face fonts/ Gilroy Light and ExtraBold (free), Outfit and Unbounded (OFL), with licences motion/box-open/ Loader CSS, SVG markup, demo page, React LogoLoader, BoxSpinner, AnimatedLogoMark mascot/ · mascot/dark/ Woku: hero, poses, expressions, loops, walk, 3D files; dark sticker set icons/ favicon.svg, app icons 16 to 512, social card 1200 × 630 docs/ui-brand-spec.md Token derivations, contrast matrices, states, status pills, type scale, logo use docs/theming.md · motion.md How to build the light/dark switch; every animation and the which-where table docs/lessons-learned.md 38 lessons from light and dark, with the pairing table for mobile apps docs/whats-new-v2.0.md What's new in v2.0 and what each app must change docs/product-rules.md · ux-spec.md Product and engineering rules; UX patterns, layouts and screens Add the repository to a project as a git submodule so every surface draws from one source. Tokens are the single source: generate from them, never retype a hex.",
       "source": "brand/guidelines-v2/src/pages/12-resources.html"
     },
     "brand/guidelines-v2/50.png": {

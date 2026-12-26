@@ -282,6 +282,9 @@ Things this table shows at a glance:
 - *Source.* Design repo `tokens.json`, README changelog (scrim added in v2.0); design spec E.
 
 **18. The mascot on dark gets a thin Cream sticker border.**
+
+> **Current rule (v2.8.0, 2026-12-27):** the mascot is now Woku ([DS-17](decisions.md#ds-17--woku-the-workshop-goblin-replaces-patch)), and `site/scripts/export-mascot.mjs` draws his border. The lesson below was learned on Patch and still holds: Woku's dark green cape sinks into Deep Ink the same way.
+
 - *Problem.* Patch's thick dark outline nearly vanishes on dark surfaces: 1.0 to 2.3:1 against Deep Ink, against
   6 to 14.5:1 on Warm Cream. The first fix put Patch on a Cream card in dark mode.
 - *Rule.* Use `mascot/dark/` on dark surfaces only: a 4 px-per-256 px Warm Cream die-cut border, art untouched,

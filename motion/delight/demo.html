@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Delight: logo flaps, Patch, card tilt</title>
+<title>Delight: logo flaps, Woku, card tilt</title>
 <link rel="stylesheet" href="../../tokens/tokens.css">
 <link rel="stylesheet" href="delight.css">
 <style>
@@ -16,7 +16,7 @@
   .card{background:rgb(var(--color-panel));border:1px solid rgb(var(--color-line));border-radius:16px;padding:16px}
   .stage{position:relative;height:300px;border:1px solid rgb(var(--color-line));border-radius:16px;overflow:hidden;background:rgb(var(--color-surface))}
   .btn:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid rgb(var(--color-focus));outline-offset:2px}
-.mk{display:inline-block;width:64px;height:64px;color:rgb(var(--color-accent))}.mk svg{width:100%;height:100%}.holo{width:260px;height:160px;border-radius:14px;display:grid;place-items:center;background:rgb(var(--color-accent));color:rgb(var(--color-on-accent));font-weight:700;cursor:pointer;border:0;font:inherit}.pet{position:relative;height:70px;border:1px dashed rgb(var(--color-line));border-radius:12px}.pet .sw-patch-z{right:auto;left:40px}.walker{display:inline-block;padding:8px 14px;border-radius:10px;background:rgb(var(--color-accent-soft))}</style>
+.mk{display:inline-block;width:64px;height:64px;color:rgb(var(--color-accent))}.mk svg{width:100%;height:100%}.holo{width:260px;height:160px;border-radius:14px;display:grid;place-items:center;background:rgb(var(--color-accent));color:rgb(var(--color-on-accent));font-weight:700;cursor:pointer;border:0;font:inherit}.pet{position:relative;height:70px;border:1px dashed rgb(var(--color-line));border-radius:12px}.pet .sw-woku-z{right:auto;left:40px}.walker{display:inline-block;padding:8px 14px;border-radius:10px;background:rgb(var(--color-accent-soft))}</style>
 <link rel="stylesheet" href="../demo.css">
 
 <style data-ds-target-sizes>
@@ -30,15 +30,15 @@ a[href] { display:inline-flex; align-items:center; }
 </head>
 <body>
 <main>
-  <header class="row"><h1>Delight: logo flaps, Patch, card tilt</h1>
+  <header class="row"><h1>Delight: logo flaps, Woku, card tilt</h1>
     <button type="button" class="btn ghost" onclick="document.documentElement.classList.toggle('dark')">Toggle dark</button></header>
   <p>This page turns delight on (<code>data-sw-delight</code> on html). Hover the mark, click it for the pop, move over the card. Under <code>prefers-reduced-motion: reduce</code> the motion is removed and the end state shows at once.</p>
 <section class="row"><a href="#" data-logo class="mk" id="logo" aria-label="Flap demo"><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><rect class="sw-logo-flap sw-logo-flap-tl" x="6" y="6" width="26" height="26" rx="3"/><rect class="sw-logo-flap sw-logo-flap-tr" x="34" y="6" width="26" height="26" rx="3"/><rect class="sw-logo-flap sw-logo-flap-bl" x="6" y="34" width="26" height="26" rx="3"/><rect class="sw-logo-flap sw-logo-flap-br" x="34" y="34" width="26" height="26" rx="3"/></svg></a><span>Four-square stand-in for the logo flaps: hover or click</span></section>
 <section><button class="holo" id="holo"><span class="sw-holo" id="hc" style="display:grid;place-items:center;width:100%;height:100%">Member card (move, click to flip)</span></button></section>
-<button type="button" class="btn ghost" id="pause-delight" aria-pressed="false">Play decorative motion</button><section class="pet"><span class="sw-patch-z">z</span></section>
+<button type="button" class="btn ghost" id="pause-delight" aria-pressed="false">Play decorative motion</button><section class="pet"><span class="sw-woku-z">z</span></section>
 <section><span class="walker sw-delight-walk">Companion walk</span> <span class="sw-delight-glyph" style="display:inline-block">Glyph</span></section>
 <section class="sw-preview-section"><h2>Image previews</h2><p>Static posters are shown first. Play starts an animated image; Pause restores its poster. Reduced motion keeps posters visible.</p><div class="sw-preview-gallery"><figure data-motion-preview><img src="previews/card-tilt-dark-poster.png" data-poster="previews/card-tilt-dark-poster.png" data-animated="previews/card-tilt-dark.webp" alt="card tilt dark motion end-state preview" loading="lazy"><figcaption>card tilt dark</figcaption><button type="button" class="btn ghost" aria-pressed="false">Play preview</button></figure><figure data-motion-preview><img src="previews/card-tilt-light-poster.png" data-poster="previews/card-tilt-light-poster.png" data-animated="previews/card-tilt-light.webp" alt="card tilt light motion end-state preview" loading="lazy"><figcaption>card tilt light</figcaption><button type="button" class="btn ghost" aria-pressed="false">Play preview</button></figure><figure data-motion-preview><img src="previews/logo-flaps-dark-poster.png" data-poster="previews/logo-flaps-dark-poster.png" data-animated="previews/logo-flaps-dark.webp" alt="logo flaps dark motion end-state preview" loading="lazy"><figcaption>logo flaps dark</figcaption><button type="button" class="btn ghost" aria-pressed="false">Play preview</button></figure><figure data-motion-preview><img src="previews/logo-flaps-light-poster.png" data-poster="previews/logo-flaps-light-poster.png" data-animated="previews/logo-flaps-light.webp" alt="logo flaps light motion end-state preview" loading="lazy"><figcaption>logo flaps light</figcaption><button type="button" class="btn ghost" aria-pressed="false">Play preview</button></figure></div></section></main>
-<style>.sw-patch-z,.sw-delight-walk{animation-play-state:paused}html[data-demo-play] .sw-patch-z,html[data-demo-play] .sw-delight-walk{animation-play-state:running}</style>
+<style>.sw-woku-z,.sw-delight-walk{animation-play-state:paused}html[data-demo-play] .sw-woku-z,html[data-demo-play] .sw-delight-walk{animation-play-state:running}</style>
 <script>
 const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 const pauseDelight=document.getElementById('pause-delight');
