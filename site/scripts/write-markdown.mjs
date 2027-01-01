@@ -2,8 +2,9 @@
 // website, for AI answer engines and agents that read Markdown. Each page links to its copy with
 // <link rel="alternate" type="text/markdown"> (src/routeData.ts, src/components/Landing.astro). Noindex pages
 // (raw demos and the English fallbacks under other languages) get no copy. Run after `astro build`.
+import { fileURLToPath } from 'node:url';
 import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { basename, dirname, join, relative } from 'node:path';
 import { unified } from 'unified';
 import rehypeParse from 'rehype-parse';
 import rehypeRemark from 'rehype-remark';
@@ -12,9 +13,9 @@ import remarkStringify from 'remark-stringify';
 import { select, selectAll } from 'hast-util-select';
 import { remove } from 'unist-util-remove';
 
-const dist = new URL('../dist/', import.meta.url).pathname;
+const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
-const pages = walk(dist).filter((f) => f.endsWith('/index.html') && !/^(kit|examples|pagefind|_astro)\//.test(relative(dist, f)));
+const pages = walk(dist).filter((f) => basename(f) === 'index.html' && !/^(kit|examples|pagefind|_astro)\//.test(relative(dist, f).replaceAll('\\', '/')));
 const toMarkdown = unified().use(rehypeRemark).use(remarkGfm).use(remarkStringify, { bullet: '-', fences: true, rule: '-' });
 const parse = unified().use(rehypeParse);
 const attr = (html, re) => html.match(re)?.[1]?.replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&amp;', '&') || '';

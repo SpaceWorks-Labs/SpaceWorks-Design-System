@@ -2,11 +2,12 @@
 // strings have exactly the shape of English (keys, nesting, list lengths, placeholders), every translated docs page
 // has a real English source, its front matter and the FAQ marker where English has one, and every language has its
 // built landing page. Fails the build on any finding.
+import { fileURLToPath } from 'node:url';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { LOCALES } from './locales.mjs';
 
-const site = new URL('../', import.meta.url).pathname;
+const site = fileURLToPath(new URL('../', import.meta.url));
 const docs = join(site, 'src/content/docs');
 const failures = [];
 const read = (p) => readFileSync(p, 'utf8');

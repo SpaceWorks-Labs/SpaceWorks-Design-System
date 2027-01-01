@@ -13,7 +13,7 @@ How to read it:
 - "The owner" is the project owner. Quotes are the owner's own words from the ledger.
 - Where the ledger or the commit history gives no reason, the entry says **Reason not recorded** rather than
   guessing.
-- Dates are 2026. App paths (for example `frontend/src/index.css`) point into the main SpaceWorks repository;
+- Dates without a year are 2026; from 1 January 2027 a date carries its year. App paths (for example `frontend/src/index.css`) point into the main SpaceWorks repository;
   every other path is in this repository.
 - Written 13 November 2026, covering decisions up to SW-385.
 
@@ -93,13 +93,60 @@ How to read it:
 | DS-12 | Cloudflare Web Analytics on the public sites, Clarity on the website | current |
 | DS-13 | Site performance: off-screen loops pause, loader CSS per page, landing splash | current |
 | DS-17 | Woku, the workshop goblin, replaces Patch | current |
+| DS-18 | Every product's /docs follows one product documentation standard | current |
+| DS-19 | Design System 3.0.0: a major release, because every mascot/patch* path is gone | current |
+| DS-20 | Woku never blames, his words are beside him, and long motion can stop | current |
 
-Count: 70 entries, 58 from the ledger (SW-) and 12 design-only (DS-). Ledger decisions 219, 220, 222 and the
+Count: 73 entries, 58 from the ledger (SW-) and 15 design-only (DS-). Ledger decisions 219, 220, 222 and the
 other fonts and dark-mode steps are listed separately because each one changed the rules at a different date.
 
 ---
 
 ## Decisions, newest first
+
+### DS-20 — Woku never blames, his words are beside him, and long motion can stop
+- **Date:** 1 January 2027
+- **Decision:** (ledger decision 2449) Where the mascot pages disagreed, the rule that Woku never blames a person wins.
+  The `overdue` pose (bared teeth, steam, a pointing finger) and the `angry` expression and loop are not for product
+  screens. A pose that carries a message stands only beside words that say the same. An animation longer than five
+  seconds can be paused, or stops by itself. The files stay where they are.
+- **Why:** The pose table allowed the overdue pose for the person who owed the tool, against the rule beside it; a
+  picture alone does not carry a message to everyone; and motion that never ends needs a way to stop it (WCAG 2.2.2).
+- **Status:** current. Rule text: [mascot rules](../mascot/README.md#using-woku).
+
+### DS-19 — Design System 3.0.0: a major release, because every mascot/patch* path is gone
+- **Date:** 1 January 2027
+- **Decision:** (1) The next published release is **v3.0.0**. It carries everything since v2.7.2, including the
+  work recorded as 2.7.3, 2.7.4 and 2.8.0, which were never tagged or released. (2) It is a major release: every
+  `mascot/patch*` path and the `NotFoundPatch`, `PatchMoment` and `patch.css` references are gone, so a product that
+  uses them has to change its paths. Tokens, components and motion timing do not change. (3) The removal did not go
+  through the [notice and 180-day window](releases/deprecation.md): the owner asked for Patch to be replaced
+  completely (DS-17). The old files stay in the v2.7.2 tag, and a product can stay pinned there while it moves.
+- **Why:** The owner asked: "version 3". Removing supported asset paths is a breaking change under
+  [versioning and support](releases/versioning.md), whatever the size of the rest of the release.
+- **Status:** current.
+- **Implemented in:** `VERSION`, `site/package.json`, `docs/whats-new-v3.0.md`, `docs/releases/migration.md`,
+  `README.md`.
+
+### DS-18 — Every product's /docs follows one product documentation standard
+- **Date:** 1 January 2027 (drafted on 19 November 2026)
+- **Decision:** Every product except the native apps serves a complete manual at `<domain>/docs`, modelled on the
+  SpaceWorks hub docs: a docs home; getting-started pages for the owner or admin, the member and the platform
+  operator; one feature page per area in the features catalogue; a manual for every role; a running-it section
+  (hosting, configuration, backups and restore, updates and rollback, security, monitoring, troubleshooting); a
+  reference section with the audit actions and environment variables generated from code, limits, webhooks and
+  internal endpoints, the API guide, the changelog, decisions and feature interconnections; and a privacy and data
+  page. The viewer has search, a table of contents, breadcrumbs, previous and next links, edit links, copy buttons,
+  light and dark screenshots and works for reading without JavaScript. Tests fail the build on a broken link, a
+  missing feature page or role manual, or a stale generated reference. See
+  [product rules §12.7](product-rules.md#127-product-documentation-what-every-products-docs-contains-every-product-except-the-native-apps)
+  and [Product documentation standard](docs-standard.md).
+- **Why:** The owner asked: "make sure all the docs are proper like SpaceWorks and add what all to include in docs
+  in the design system". §12.1 said a product has a docs viewer with a page per area, but not what else belongs in
+  it, so the docs of the products differed in depth and the hand-written reference pages drifted from the code.
+- **Status:** current.
+- **Implemented in:** `docs/product-rules.md` §12.7, §12.1, §12.5 and checklist item 16; `docs/docs-standard.md`;
+  `docs/current-rules.md` (CR-DOCS-01). Each product adopts it in its own repository.
 
 ### DS-17 — Woku, the workshop goblin, replaces Patch
 - **Date:** 26 December
@@ -1040,7 +1087,7 @@ people still remember it.
 - A decision that is also in the SpaceWorks decisions ledger keeps **its ledger number** with the prefix
   `SW-`, so the two files can be cross-referenced.
 - A decision that belongs only to this design repo and has no ledger number is numbered **DS-1, DS-2, ...**,
-  continuing from the highest DS number in this file (the next is **DS-11**). DS numbers are never reused.
+  continuing from the highest DS number in this file (the next is **DS-21**). DS numbers are never reused.
 - Also add a row to the [Index](#index) and update the count.
 
 **Rules.**

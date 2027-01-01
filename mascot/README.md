@@ -28,7 +28,7 @@ transparent background, and every picture has a twin in `dark/` with a thin crea
 | `woku`, `icon` | The hero (2048 px) and the head-and-shoulders crop for avatars and small sizes |
 | `views/` | Front, three-quarter, side and back |
 | `expressions/` | Eight faces: grumpy (his normal one), happy, sly, shock, angry, sad, sleep, side |
-| `poses/` | Twelve poses, each named after the moment it is for |
+| `poses/` | Twelve poses, each named after the moment it is for. Each also has a 512 px `<name>-512.webp` still for product UI |
 | `loops/` | Fourteen animations as animated WebP (512 px) and GIF (256 px): all eight expressions, plus wave, jump, lost, thinking, napping and delivery |
 | `walk/` | Walking right and left: the eight-frame sprite sheet (256 × 176 a frame) and an animated WebP and GIF |
 | `dark/` | All of the above for dark surfaces, under the same names |
@@ -51,7 +51,7 @@ transparent background, and every picture has a twin in `dark/` with a thin crea
 | `thinking` | A long wait with nothing to show yet | `thinking` |
 | `nothing-here` | Empty states | `napping` |
 | `something-broke` | An error that is our fault | |
-| `overdue` | Overdue loans, to the person who can fix it. Never in public | |
+| `overdue` | **Not for product screens** (DS-20, 1 January 2027): bared teeth, steam and a pointing finger read as blame. Never about something a person did or owes | |
 
 ### Which file
 
@@ -90,9 +90,16 @@ These colours belong to the artwork. Don't use the lime, cream or green as UI co
   It never replaces the logo, and Woku never stands inside or beside the box symbol as a combined mark.
 - He is the **one bold moment** of a layout: one Woku per screen.
 - **Never in staff chrome**, kiosk, scanner, checkout or payment screens, and no loops beside work or on shared screens.
-- With reduced motion on, show the still from `poses/` or `expressions/`, not the loop.
+- With reduced motion on, show the still from `poses/` or `expressions/`, not the loop or a walk frame. The 404 pet shows `poses/lost-page-512.webp`.
 - Give him a quarter of his height as clear space on every side.
 - He is decoration beside real words. The words must make sense without him.
+
+> **Current rule (v3.0.0, 2027-01-01, [DS-20](../docs/decisions.md#ds-20--woku-never-blames-his-words-are-beside-him-and-long-motion-can-stop)):**
+> - The `overdue` pose and the `angry` expression and loop are **not for product screens**. No picture of Woku is used
+>   about something a person did or owes.
+> - A pose that carries a message (`your-tool`, `no-access`, `lost-page` and the like) stands only beside words that say
+>   the same.
+> - An animation that runs longer than five seconds can be paused by the person, or stops by itself.
 
 **Keep him intact:** don't recolour, stretch, crop through the face, add shadows, glows or outlines, or redraw him.
 **Don't mirror him:** the print would read backwards; use `walk/woku-walk-left`. The cream border in `dark/` is the

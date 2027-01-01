@@ -1,11 +1,12 @@
 // SEO, GEO and AEO guard for the built site (run by `npm run build` through check:integration). It fails the build on
 // regressions that cost indexing or AI citations, including title and description lengths, and warns on heading counts.
+import { fileURLToPath } from 'node:url';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { base, origin } from './site-base.mjs';
 import { LOCALES } from './locales.mjs';
 
-const dist = new URL('../dist/', import.meta.url).pathname;
+const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
 const read = (p) => readFileSync(join(dist, p), 'utf8');
 const failures = [];

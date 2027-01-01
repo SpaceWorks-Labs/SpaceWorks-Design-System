@@ -39,7 +39,7 @@ const version = readFileSync(join(process.cwd(), '..', 'VERSION'), 'utf8').trim(
 const [major, minor] = version.split('.');
 const short = `${major}.${minor}`;
 const fill = (s: string, vars: Record<string, string> = {}) => s.replace(/\{(\w+)\}/g, (m, k) => ({ short, version, ...vars })[k] ?? m);
-const notes = u(`/whats-new-v${major}-${minor}/`);
+const notes = u(minor === '0' ? `/whats-new-v${major}/` : `/whats-new-v${major}-${minor}/`);
 const repo = 'https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System';
 const home = new URL(u('/'), Astro.site).href;
 const url = new URL(u(code ? `/${code}/` : '/'), Astro.site).href;

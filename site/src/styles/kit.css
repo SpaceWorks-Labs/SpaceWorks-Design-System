@@ -340,7 +340,7 @@
 .sw-release-install { min-inline-size: 0; max-inline-size: 100%; }
 .sw-release-install pre { overflow-x: auto; max-inline-size: 100%; }
 
-/* 404: Patch and the ways back. Only the Patch that matches the theme shows. */
+/* 404: Woku and the ways back. Only the Woku that matches the theme shows. */
 .sw-404 {
   display: grid;
   justify-items: center;

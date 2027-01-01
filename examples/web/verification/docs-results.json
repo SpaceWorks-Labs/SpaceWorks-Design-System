@@ -7,8 +7,8 @@
   "patterns": 30,
   "layouts": 10,
   "pages": 35,
-  "localLinks": 999,
-  "fragmentLinks": 346,
+  "localLinks": 1000,
+  "fragmentLinks": 347,
   "preservation": [
     {
       "source": "docs/ux-spec.md",

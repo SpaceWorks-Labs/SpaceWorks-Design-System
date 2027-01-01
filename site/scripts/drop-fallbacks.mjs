@@ -2,12 +2,13 @@
 // with an English canonical (DS-14), but Google still crawled about 1,500 of them through the language picker and
 // reported each one as "Excluded by 'noindex' tag". Their addresses now redirect to the English page (worker.js), and
 // src/routeData.ts links them at their English address. Run after write-sitemap.mjs and write-markdown.mjs.
+import { fileURLToPath } from 'node:url';
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync, statSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import * as pagefind from 'pagefind';
 import { LOCALES } from './locales.mjs';
 
-const dist = new URL('../dist/', import.meta.url).pathname;
+const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const worker = readFileSync(new URL('../worker.js', import.meta.url), 'utf8');
 const codes = LOCALES.map((l) => l.code).join('|');
 if (!worker.includes(`/^\\/(${codes})(\\/(?!(?:${codes})\\/).+)$/`)) {
@@ -16,7 +17,7 @@ if (!worker.includes(`/^\\/(${codes})(\\/(?!(?:${codes})\\/).+)$/`)) {
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
 // Each fallback moves to <aside>/<code>/<English path>, so the search index below files it under its English address.
 // The aside sits next to dist, on the same filesystem, so the move is a rename.
-const aside = mkdtempSync(new URL('../.fallbacks-', import.meta.url).pathname);
+const aside = mkdtempSync(fileURLToPath(new URL('../.fallbacks-', import.meta.url)));
 let dropped = 0;
 for (const { code } of LOCALES) {
   for (const file of walk(join(dist, code)).filter((f) => f.endsWith('.html'))) {

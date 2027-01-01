@@ -177,6 +177,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             ...splitItems('rules'),
+            ...publicationItems('Product engineering rules'),
             { label: 'Pipelines and releases', items: splitItems('delivery') },
           ],
         },

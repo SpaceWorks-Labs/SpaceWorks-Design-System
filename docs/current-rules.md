@@ -98,6 +98,8 @@ Authority is the SpaceWorks ledger `handover/research/decisions-2026-10-18.md` (
 
 **Observed at 2026-11-13, batch 1A baseline:** the root `VERSION` actually reads **2.0.0**, and `git tag --list` includes **v2.0.0**. The requested 2.0.1 checkpoint value is therefore pending the owning release lane; this batch cannot edit `VERSION`. No live GitHub release query was made. Release status above is attributed to the owner/lane record, not a new remote observation. Refresh this observation additively after integration.
 
+**Amended 2027-01-01 (DS-19):** the current design-system series is **v3**. v2.7.3, v2.7.4 and v2.8.0 were recorded in `VERSION` but never tagged or released; their changes ship in **v3.0.0**.
+
 **Deciding authority:** SW-382/386/389/390, **2026-11-13**, ledger 397 and the batch brief. Do not relabel app release numbers, asset paths or dated decision titles.
 
 **Occurrences:** [README version](../README.md), [README token-sync heading](../README.md#v20-token-sync-ships-alongside-spaceworks-0120), [delivery static-site status](delivery.md#6-stack-5-static-sites-website-docs-design-system), [SW-382](decisions.md#sw-382--this-release-is-space-works-design-system-v20), [SW-389](decisions.md#sw-389--four-visible-flaps-keep-their-own-colours-when-shut), [SW-405](decisions.md#sw-405--every-project-has-its-own-landing-page-and-feature-docs-built-from-this-system).
@@ -154,6 +156,12 @@ are, `mascot/dark/` on dark surfaces, one Woku per layout, a still under reduced
 kiosk, scanner, checkout or payment screens. The box symbol stays the logo. Retained passages that say Patch describe
 the earlier artwork; their placement and motion rules apply to Woku.
 
+**Amended 2027-01-01 (DS-19):** the first published release without the `mascot/patch*` paths is **v3.0.0**; see [What's new in v3.0](whats-new-v3.0.md) for what a product must change.
+
+**Amended 2027-01-01 (DS-20):** Woku never blames a person, so the `overdue` pose and the `angry` expression and loop
+are not for product screens; a pose that carries a message stands only beside words that say the same; an animation
+longer than five seconds can be paused or stops by itself.
+
 **Deciding authority:** DS-17, **2026-12-26** (owner decision), later than DS-6, SW-54, SW-56, SW-57, SW-168 and SW-306.
 
 **Occurrences:** [DS-17](decisions.md#ds-17--woku-the-workshop-goblin-replaces-patch), [motion guide](motion.md), [lesson 18](lessons-learned.md), [delight](../motion/delight/README.md), [What's new in v2.8](whats-new-v2.8.md).
@@ -179,5 +187,13 @@ per term. The retired makerspace management and TinkerSpace pages, in every lang
 on the design system, and chose the core set).
 
 **Occurrences:** [DS-14](decisions.md#ds-14--the-design-system-site-in-eleven-languages-with-the-websites-search-and-answer-engine-work), [What's new in v2.7](whats-new-v2.7.md), [DS-16](decisions.md#ds-16--the-softwares-search-terms-belong-to-the-website-the-makerspace-and-tinkerspace-pages-redirect-there), [What's new in v2.7.4](whats-new-v2.7.4.md).
+
+## CR-DOCS-01
+
+**Every product's `/docs` follows the product documentation standard.** What it contains (docs home, getting started per audience, one feature page per catalogue area, a manual per role, running it yourself, generated references for audit actions and environment variables, privacy and data), what the viewer does, and which tests fail the build are in [product rules §12.7](product-rules.md#127-product-documentation-what-every-products-docs-contains-every-product-except-the-native-apps); the templates and checklist are in [Product documentation standard](docs-standard.md). §12.1 stays the headline rule: docs are served by the product at `<domain>/docs`.
+
+**Deciding authority:** DS-18, **2027-01-01** (drafted 2026-11-19), after SW-405, **2026-11-13**, and decision 552, **2026-11-14**.
+
+**Occurrences:** [product rules §12.1](product-rules.md#121-landing-page-and-feature-docs-every-project-except-the-native-apps), [§12.5](product-rules.md#125-mobile-apps-have-no-landing-page-every-native-app), [new-feature checklist item 16](product-rules.md#new-feature-checklist), [DS-18](decisions.md#ds-18--every-products-docs-follows-one-product-documentation-standard).
 
 **UX rules (added 2026-11-19, decision 937):** [SpaceWorks UX rules](ux-rules.md) set behaviour (access, input, feedback, navigation, motion behaviour, layout, data) and the pre-delivery UX checklist; they never override the visual rules in this register.
