@@ -6,9 +6,10 @@ import "./woku.css";
 
 // Woku, the mascot, appears only here. Walk sheets: eight 256x176 frames side by side, built from
 // SpaceWorks-Design-System mascot/walk/ (light) and mascot/dark/walk/ (the dark theme's sticker border, saved here as -dark).
+// The still is mascot/poses/lost-page-512.webp (and mascot/dark/poses/), saved as woku-lost-page[-dark].webp.
 // Frame 6 (index 5) has the eyes closed, so it doubles as the nap. Never recolour or flip them.
 const sheet = (name: string) => ({ light: `/brand/woku/${name}.webp`, dark: `/brand/woku/${name}-dark.webp` });
-export const WOKU = { walkRight: sheet("woku-walk-right"), walkLeft: sheet("woku-walk-left") } as const;
+export const WOKU = { walkRight: sheet("woku-walk-right"), walkLeft: sheet("woku-walk-left"), lostPage: sheet("woku-lost-page") } as const;
 const WOKU_WALK = { frames: 8, frameMs: 120, napFrame: 5 } as const;
 
 type Facing = "left" | "right";
@@ -23,8 +24,8 @@ const MAX_PRINTS = 6;
 /**
  * The 404 page's pet. Woku walks along the bottom of the screen towards the pointer or a tap,
  * using the approved left-facing sheet when heading left (never a CSS flip), wanders when left
- * alone and then naps. Decorative only: hidden from assistive tech, no pointer events, and still
- * under reduced motion. The behaviour is adapted from AGPL-3.0 code; the attribution is in NOTICE.
+ * alone and then naps. Decorative only: hidden from assistive tech, no pointer events. Under reduced
+ * motion it is the still lost-page pose, not a walk frame. The behaviour is adapted from AGPL-3.0 code; the attribution is in NOTICE.
  */
 export function NotFoundWoku({ paused = false }: { paused?: boolean } = {}) {
   const reduced = useReducedMotion();
@@ -90,11 +91,15 @@ export function NotFoundWoku({ paused = false }: { paused?: boolean } = {}) {
   }, [reduced, paused]);
 
   const walkSheet = (facing === "left" ? WOKU.walkLeft : WOKU.walkRight)[theme];
+  if (reduced) {
+    return <div aria-hidden="true" className="sw-woku-pet" data-woku-pet="">
+      <img className="sw-woku-pet-still" src={WOKU.lostPage[theme]} alt="" width={112} height={112} />
+    </div>;
+  }
   return <div aria-hidden="true" className="sw-woku-pet" data-woku-pet="">
     {prints.map(print => <Footprints key={print.id} size={14} className="sw-woku-print"
       style={{ left: print.x - 7, rotate: print.facing === "left" ? "-90deg" : "90deg" }} />)}
-    <div ref={body} className="sw-woku-pet-body" data-facing={facing} data-napping={napping ? "" : undefined}
-      style={reduced ? { left: "50%", transform: "translateX(-50%)" } : undefined}>
+    <div ref={body} className="sw-woku-pet-body" data-facing={facing} data-napping={napping ? "" : undefined}>
       <span className="sw-woku-pet-sprite" style={{ backgroundImage: `url(${walkSheet})` }} />
       {napping ? <span className="sw-woku-z">z</span> : null}
     </div>

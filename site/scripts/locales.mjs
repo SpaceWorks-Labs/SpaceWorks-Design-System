@@ -1,6 +1,7 @@
 // The languages of the design system site (decision DS-14). English is the root locale; every other language has a
 // translated landing page at /<code>/ and translated core pages under src/content/docs/<code>/. Pages without a
 // translation are not published under the language: they redirect to English (DS-15, scripts/drop-fallbacks.mjs). The list matches the Space Works website.
+import { fileURLToPath } from 'node:url';
 import { existsSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
@@ -26,7 +27,7 @@ export { productSite, productUrl } from './product-site.mjs';
 // is translated in every language.
 // Inside the Astro build this module is bundled elsewhere, so the folder is found from the working directory too
 // (site/ for npm scripts, the repository root for scripts/check-site-qa.mjs).
-const docsDir = [new URL('../src/content/docs/', import.meta.url).pathname, join(process.cwd(), 'src/content/docs'), join(process.cwd(), 'site/src/content/docs')]
+const docsDir = [fileURLToPath(new URL('../src/content/docs/', import.meta.url)), join(process.cwd(), 'src/content/docs'), join(process.cwd(), 'site/src/content/docs')]
   .find((d) => existsSync(join(d, 'overview.mdx')));
 if (!docsDir) throw new Error('locales.mjs: src/content/docs not found');
 const walk = (d) => readdirSync(d).flatMap((f) => (statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));

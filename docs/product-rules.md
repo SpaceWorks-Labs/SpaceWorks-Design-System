@@ -636,6 +636,7 @@ no `docs.<domain>` and no separate docs repository (decision 552, 14 November 20
   product itself: no separate docs site, no `docs.<domain>`, no separate docs repository.
 - **Native apps** (Android, iOS) have no landing page or docs of their own: they link to the SpaceWorks hub's
   landing page and docs.
+- **What the docs contain** (added 1 January 2027, DS-18: sections, viewer, generated references, tests) is [§12.7](#127-product-documentation-what-every-products-docs-contains-every-product-except-the-native-apps).
 - **Before shipping** a landing page or docs change: check it against the
   [new-feature checklist](#new-feature-checklist), in light and dark, at phone and desktop widths.
 
@@ -735,6 +736,8 @@ pages belong to the web (§12.1), and the stores carry the app's description.
 Links to the product's landing page and docs live in settings or the about screen, never as a first screen. Native
 apps still follow every other rule here, including consent for analytics (§8).
 
+> **Current rule (v3.0.0, 2027-01-01, DS-18):** native apps have no landing page or docs of their own (§12.1), so the links in settings or the about screen go to the SpaceWorks hub landing page and docs (§12.7).
+
 ### 12.6 README gallery: features, dashboards, modules and connections (every repository)
 
 *Added 14 November 2026 (SW-497); renumbered 12.4 to 12.6 on 17 November 2026 because 12.4 and 12.5 are now the release and mobile rules. Additive to 12.3: nothing above is changed.*
@@ -769,6 +772,75 @@ that is not implemented.
 
 **How to apply.** Capture on seeded data at 1280 by 800 (1920 by 1080 for a TV screen), look at every image before
 choosing it, refresh the set every release, and check the README's image links resolve.
+
+### 12.7 Product documentation: what every product's /docs contains (every product except the native apps)
+
+*Added 1 January 2027 (DS-18, released in v3.0.0; drafted on 19 November 2026). Additive to §12.1: that rule still says a product serves its own docs at `<domain>/docs`; this one says what is in them.*
+
+**Rule.** Every product's `/docs` is a complete manual, modelled on the SpaceWorks hub docs: it has the sections
+below, a viewer that meets the requirements below, sources and generated references kept in the repository, and
+tests that fail the build when a page is missing or stale. The practical how-to, with a page tree and the page
+templates, is [Product documentation standard](docs-standard.md).
+
+**Why.** A visitor, an owner, a member and an operator each arrive with a different question, and a product whose
+docs only describe features answers one of them. Reference pages written by hand drift from the code (audit
+actions, environment variables, limits), so they are generated. One standard means a person who has used the docs
+of one Space Works product can find install, roles, the audit list and the changelog in any other.
+
+**How to apply.**
+- **Sections and pages.** Group the sidebar by these sections, in this order. A section the product does not need
+  is kept with the words "Not applicable to this product" and the reason, never dropped.
+  1. **Docs home.** A search box and one card per section, with the current version and the changelog link.
+  2. **Getting started, one page per audience.** Owner or admin (first sign-in, set-up steps, first member or
+     first item), member or end user (sign in, the account, the first task), platform operator (install, first
+     super-admin, first organisation).
+  3. **Feature guides.** One page per feature area, matching the product's features catalogue one to one. Each
+     page uses the fixed template: what it does; who can use it, by role and capability; how to turn it on or off
+     and what happens when it is off; screenshots in light **and** dark; related pages; the API reference link, or
+     the words "no public API".
+  4. **User manuals by role.** One manual for every role the product defines (starter roles and, where roles are
+     custom, a note on reading the permission list). Manuals are generated from, or checked against, the
+     permission list, so a capability with no manual line fails the check.
+  5. **Running it yourself.** Choose your hosting (the one-line install, a VPS, cloud, split hosting and the free
+     Cloudflare-fronted route, §2); configuration; backups and restore (§2.4); updates and rollback; a security
+     overview; monitoring and health; troubleshooting by symptom.
+  6. **Reference.** The **audit action reference, generated from code**; the **environment variables, generated
+     from the environment schema**; limits; webhooks and internal endpoints, each with how it is verified (signature,
+     shared secret, network); the API guide with the OpenAPI, Swagger UI and ReDoc links (§9); the changelog,
+     rendered from `CHANGELOG.md`; decisions; and **feature interconnections**, which says what each event
+     updates in other areas and what happens when one side is off.
+  7. **Privacy and data.** What is stored and why, retention, export, and erasure (§10), in plain words.
+- **Viewer.** Served by the product at `<domain>/docs` (§12.1) and built only from this system's tokens, in both
+  themes. It has:
+  - a docs home, and a sidebar whose groups mirror the sections above, with `aria-current` on the open page;
+  - an on-page table of contents and heading anchors;
+  - a search palette (Ctrl or Cmd plus K) over an index built at build time, with no file read at run time;
+  - breadcrumbs, previous and next links, and an "Edit this page" link to the file in the repository;
+  - code blocks with a copy button and a language label, and callouts for note, warning and tip;
+  - tables that scroll sideways on phones instead of breaking the page;
+  - a light and dark screenshot swap, so each image shows in the theme the reader is in;
+  - targets of 44 px, reduced motion honoured, and every page readable without JavaScript (search, copy and
+    theme swap may need it; reading may not).
+- **Sources and generation.**
+  - Pages are Markdown in the product repository's `docs/` folder and change in the same pull request as the code
+    (§12). Where a page needs hand-written text beside generated tables, the generated part sits between markers
+    and is never edited by hand.
+  - The audit action reference, environment variable table, limits table and role manuals' capability lists are
+    produced at build time from the code (the action registry, the environment schema, the permission list). The
+    changelog page is rendered from `CHANGELOG.md`.
+  - Screenshots are captured by one script from seeded demo data, in light and dark, at the sizes in §12.6. Sample
+    names follow [voice and content](voice-and-content.md): fictional, or the team's own with their consent, never
+    customers.
+- **Tests (§12).**
+  - A link checker: no broken internal link or anchor, and no link to an image that does not exist.
+  - Every area in the features catalogue has a feature page; every role has a manual.
+  - Every generated reference equals what the code now produces; a stale one fails the build.
+  - The search index excludes plans, internal notes and handover files.
+  - Building twice gives the same output (determinism).
+  - Each screenshot has a light and a dark file and descriptive alt text.
+- **Native apps** have no docs of their own: they link to the SpaceWorks hub docs from settings or the about
+  screen (§12.5), never as a first screen.
+- **Before shipping** a feature, answer item 16 of the [new-feature checklist](#new-feature-checklist).
 
 ---
 
@@ -987,3 +1059,5 @@ in every product, and a fix in one product can be copied to the others.
     them on), keep the §4 authenticator for staff, and work the same on web and native?
 15. If it uses an **outside service**, does it support every §16 provider for that kind, with secrets write-only,
     a test action, the outbox and an honest "unavailable" state?
+16. Does it update the product docs per §12.7 (feature page, role manuals, generated references, screenshots in both
+    themes)?

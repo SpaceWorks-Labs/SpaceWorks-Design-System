@@ -4,13 +4,14 @@
 // The date is the page's own dateModified (its source's last git commit, from src/routeData.ts); pages without one
 // (the landing page) use the last commit of their src/pages file, or its modified time before it is committed.
 // Run after `astro build`.
+import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { base, origin } from './site-base.mjs';
 import { LOCALES, versionsOf } from './locales.mjs';
 
-const dist = new URL('../dist/', import.meta.url).pathname;
+const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const astroSitemap = join(dist, 'sitemap-0.xml');
 if (!existsSync(astroSitemap)) throw new Error('write-sitemap: dist/sitemap-0.xml is missing; run astro build first');
 const urls = [...readFileSync(astroSitemap, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);

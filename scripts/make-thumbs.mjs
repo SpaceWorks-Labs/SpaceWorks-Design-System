@@ -1,6 +1,6 @@
 // Additive media derivatives; originals are read only. Run from any directory: node scripts/make-thumbs.mjs
 import { createRequire } from 'node:module';
-import { readdirSync, readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync, mkdirSync, statSync, copyFileSync, existsSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -25,7 +25,10 @@ async function thumb(file, key, widths) {
     const name = `${stem}-${width}.webp`;
     const target = join(output, name);
     mkdirSync(dirname(target), { recursive: true });
-    await sharp(file, { page: posterFrame, pages: 1 }).resize({ width, withoutEnlargement: true }).webp({ quality: 78, effort: 5 }).toFile(target);
+    // A pose's 512 px still is kept in mascot/ and served as it is.
+    const still = width === 512 && /^mascot\/(dark\/)?poses\//.test(key) ? join(root, `${stem}-512.webp`) : null;
+    if (still && existsSync(still)) copyFileSync(still, target);
+    else await sharp(file, { page: posterFrame, pages: 1 }).resize({ width, withoutEnlargement: true }).webp({ quality: 78, effort: 5 }).toFile(target);
     variants.push({ path: `thumbs/${name}`, width, bytes: statSync(target).size });
   }
   if (!variants.length) {
@@ -37,7 +40,7 @@ async function thumb(file, key, widths) {
   assets[key] = { width: m.width, height, bytes: statSync(file).size, animated: (m.pages || 1) > 1, posterFrame, variants };
 }
 // All gallery raster originals, including the still frame strips. No SVG download is rasterised or replaced.
-for (const file of walk(join(root, 'mascot')).filter(f => /\.(png|webp)$/.test(f) && !/[\\/]3d[\\/]/.test(f))) {
+for (const file of walk(join(root, 'mascot')).filter(f => /\.(png|webp)$/.test(f) && !/[\\/]3d[\\/]|-512\.webp$/.test(f))) {
   await thumb(file, relative(root, file).replaceAll('\\', '/'), [256, 512]);
 }
 for (const edition of ['guidelines', 'guidelines-v2']) {

@@ -2,6 +2,7 @@
 //
 //   woku, icon, views/, poses/, expressions/   a PNG and a WebP each
 //   loops/<name>.webp and .gif                 the animations, timed by mascot/3d/pace.json
+//   poses/<name>-512.webp            the 512 px still of each pose
 //   walk/woku-walk-<left|right>.webp           eight 256x176 frames side by side (the sprite sheet apps use)
 //   walk/woku-walk-<left|right>-animated.*     the same walk as one animated picture
 //   dark/...                                   every file again with the Warm Cream sticker border, for dark surfaces
@@ -79,6 +80,8 @@ for (const dark of [false, true]) {
     const png = await art(readFileSync(join(renders, `${name}.png`)));
     save(`${to}${name}.png`, await sharp(png).png({ compressionLevel: 9, effort: 10 }).toBuffer());
     save(`${to}${name}.webp`, await sharp(png).resize({ width: 1024, withoutEnlargement: true }).webp(WEBP).toBuffer());
+    // the 512 px pose still that product UI and the site use
+    if (name.startsWith('poses/')) save(`${to}${name}-512.webp`, await sharp(png).resize({ width: 512 }).webp({ quality: 78, effort: 5 }).toBuffer());
   }
   for (const name of (existsSync(join(renders, 'loops')) ? readdirSync(join(renders, 'loops')) : []).filter((n) => !n.startsWith('.') && wanted(`loops/${n}`)))
     await animated(`${to}loops/${name}`, await Promise.all(frames(`loops/${name}`).map(art)), pace[name], 512, 256);

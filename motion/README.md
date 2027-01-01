@@ -1,6 +1,6 @@
 # Space Works motion kit
 
-> **Current rule (v2.8.0, 2026-12-27):** the mascot is now Woku, the workshop goblin ([DS-17](../docs/decisions.md#ds-17--woku-the-workshop-goblin-replaces-patch)). Read Woku for Patch below: `NotFoundPatch` is `NotFoundWoku`, `PatchMoment` is `WokuMoment`, `patch.css` is `woku.css`, `sw-patch-*` classes are `sw-woku-*`, `/brand/patch/patch-walk-*` is `/brand/woku/woku-walk-*`, and paw prints are boot prints. Sizes, timing and behaviour are unchanged.
+> **Current rule (v3.0.0, 2027-01-01):** the mascot is Woku, the workshop goblin ([DS-17](../docs/decisions.md#ds-17--woku-the-workshop-goblin-replaces-patch)). The names below are his; what v2.7.2 called them is in [What's new in v3.0](../docs/whats-new-v3.0.md).
 
 Part of Design System v2.0. Values are copied from the app as shipped in SpaceWorks 0.12.0.
 
@@ -31,7 +31,7 @@ over 240 ms, hover is colour only, reduced motion is a floor, never loop outside
 | [`skeleton/`](skeleton/README.md) | Still loading placeholders and the progress width |
 | [`hover-press/`](hover-press/README.md) | Colour-only hover, press sink, card, row and link hover |
 | [`feedback/`](feedback/README.md) | Verify stamp, result arrive, pass tear, logbook, return confetti |
-| [`delight/`](delight/README.md) | Logo flap spring and pop, Patch, companion walk, glyph tilt, card tilt and flip |
+| [`delight/`](delight/README.md) | Logo flap spring and pop, Woku, companion walk, glyph tilt, card tilt and flip |
 | [`kiosk-display/`](kiosk-display/README.md) | Display slide fade and the kiosk and TV token override |
 
 ## Every animation, where it lives
@@ -79,9 +79,9 @@ over 240 ms, hover is colour only, reduced motion is a floor, never loop outside
 | Return confetti | `feedback/` | `ReturnConfetti` | Celebrates a completed return (delight on only) |
 | Result arrive, pass tear, logbook open | `feedback/` | `delight.css` | Small human moments (delight on only) |
 | Logo flap spring and pop | `delight/` | `logoUnfold.css` | Playful flaps (delight on only) |
-| Patch: pet walk, naps, paw prints | `delight/` | `NotFoundPatch` | The 404 pet |
-| Patch moment trot | `delight/` | `PatchMoment` | Still moment that trots once |
-| Patch "z" | `delight/` | `patch.css` | Sleeping decoration (loops, decorative) |
+| Woku: pet walk, naps, boot prints | `delight/` | `NotFoundWoku` | The 404 pet |
+| Woku moment trot | `delight/` | `WokuMoment` | Still moment that trots once |
+| Woku "z" | `delight/` | `woku.css` | Sleeping decoration (loops, decorative) |
 | Companion walk | `delight/` | `Companion` | Decorative walk (loops, decorative) |
 | Glyph tilt | `delight/` | `delight.css` | -3 deg under the pointer |
 | Card tilt and flip | `delight/` | `HolographicCard` | The printed card follows the pointer |

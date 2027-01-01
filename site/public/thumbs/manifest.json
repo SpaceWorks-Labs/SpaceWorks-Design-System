@@ -623,7 +623,7 @@
         {
           "path": "thumbs/mascot/dark/poses/lost-page-512.webp",
           "width": 512,
-          "bytes": 17456
+          "bytes": 11450
         }
       ]
     },
@@ -661,7 +661,7 @@
         {
           "path": "thumbs/mascot/dark/poses/new-stock-512.webp",
           "width": 512,
-          "bytes": 17054
+          "bytes": 11944
         }
       ]
     },
@@ -699,7 +699,7 @@
         {
           "path": "thumbs/mascot/dark/poses/no-access-512.webp",
           "width": 512,
-          "bytes": 15568
+          "bytes": 10462
         }
       ]
     },
@@ -737,7 +737,7 @@
         {
           "path": "thumbs/mascot/dark/poses/nothing-here-512.webp",
           "width": 512,
-          "bytes": 14868
+          "bytes": 10958
         }
       ]
     },
@@ -775,7 +775,7 @@
         {
           "path": "thumbs/mascot/dark/poses/overdue-512.webp",
           "width": 512,
-          "bytes": 18404
+          "bytes": 12250
         }
       ]
     },
@@ -813,7 +813,7 @@
         {
           "path": "thumbs/mascot/dark/poses/returned-512.webp",
           "width": 512,
-          "bytes": 19316
+          "bytes": 13116
         }
       ]
     },
@@ -851,7 +851,7 @@
         {
           "path": "thumbs/mascot/dark/poses/scan-512.webp",
           "width": 512,
-          "bytes": 17208
+          "bytes": 12866
         }
       ]
     },
@@ -889,7 +889,7 @@
         {
           "path": "thumbs/mascot/dark/poses/something-broke-512.webp",
           "width": 512,
-          "bytes": 15752
+          "bytes": 10998
         }
       ]
     },
@@ -927,7 +927,7 @@
         {
           "path": "thumbs/mascot/dark/poses/thinking-512.webp",
           "width": 512,
-          "bytes": 16334
+          "bytes": 11356
         }
       ]
     },
@@ -965,7 +965,7 @@
         {
           "path": "thumbs/mascot/dark/poses/this-way-512.webp",
           "width": 512,
-          "bytes": 15798
+          "bytes": 11074
         }
       ]
     },
@@ -1003,7 +1003,7 @@
         {
           "path": "thumbs/mascot/dark/poses/welcome-512.webp",
           "width": 512,
-          "bytes": 16958
+          "bytes": 11488
         }
       ]
     },
@@ -1041,7 +1041,7 @@
         {
           "path": "thumbs/mascot/dark/poses/your-tool-512.webp",
           "width": 512,
-          "bytes": 15818
+          "bytes": 10976
         }
       ]
     },
@@ -1953,7 +1953,7 @@
         {
           "path": "thumbs/mascot/poses/lost-page-512.webp",
           "width": 512,
-          "bytes": 20420
+          "bytes": 11400
         }
       ]
     },
@@ -1991,7 +1991,7 @@
         {
           "path": "thumbs/mascot/poses/new-stock-512.webp",
           "width": 512,
-          "bytes": 18634
+          "bytes": 11414
         }
       ]
     },
@@ -2029,7 +2029,7 @@
         {
           "path": "thumbs/mascot/poses/no-access-512.webp",
           "width": 512,
-          "bytes": 17626
+          "bytes": 10376
         }
       ]
     },
@@ -2067,7 +2067,7 @@
         {
           "path": "thumbs/mascot/poses/nothing-here-512.webp",
           "width": 512,
-          "bytes": 18242
+          "bytes": 10938
         }
       ]
     },
@@ -2105,7 +2105,7 @@
         {
           "path": "thumbs/mascot/poses/overdue-512.webp",
           "width": 512,
-          "bytes": 21982
+          "bytes": 12214
         }
       ]
     },
@@ -2143,7 +2143,7 @@
         {
           "path": "thumbs/mascot/poses/returned-512.webp",
           "width": 512,
-          "bytes": 21984
+          "bytes": 13098
         }
       ]
     },
@@ -2181,7 +2181,7 @@
         {
           "path": "thumbs/mascot/poses/scan-512.webp",
           "width": 512,
-          "bytes": 19034
+          "bytes": 12310
         }
       ]
     },
@@ -2219,7 +2219,7 @@
         {
           "path": "thumbs/mascot/poses/something-broke-512.webp",
           "width": 512,
-          "bytes": 18490
+          "bytes": 11104
         }
       ]
     },
@@ -2257,7 +2257,7 @@
         {
           "path": "thumbs/mascot/poses/thinking-512.webp",
           "width": 512,
-          "bytes": 19002
+          "bytes": 10944
         }
       ]
     },
@@ -2295,7 +2295,7 @@
         {
           "path": "thumbs/mascot/poses/this-way-512.webp",
           "width": 512,
-          "bytes": 18780
+          "bytes": 10778
         }
       ]
     },
@@ -2333,7 +2333,7 @@
         {
           "path": "thumbs/mascot/poses/welcome-512.webp",
           "width": 512,
-          "bytes": 19054
+          "bytes": 11462
         }
       ]
     },
@@ -2371,7 +2371,7 @@
         {
           "path": "thumbs/mascot/poses/your-tool-512.webp",
           "width": 512,
-          "bytes": 18458
+          "bytes": 10906
         }
       ]
     },
@@ -4216,37 +4216,37 @@
     "motion/delight/previews/card-tilt-dark.gif": {
       "width": 600,
       "height": 300,
-      "bytes": 38919,
+      "bytes": 30549,
       "animated": true,
-      "posterFrame": 9,
+      "posterFrame": 4,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-dark-gif-600.webp",
           "width": 600,
-          "bytes": 2708
+          "bytes": 2682
         }
       ]
     },
     "motion/delight/previews/card-tilt-dark.webp": {
       "width": 600,
       "height": 300,
-      "bytes": 13830,
+      "bytes": 14080,
       "animated": true,
       "posterFrame": 4,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-dark-600.webp",
           "width": 600,
-          "bytes": 2618
+          "bytes": 2638
         }
       ]
     },
     "motion/delight/previews/card-tilt-light.gif": {
       "width": 600,
       "height": 300,
-      "bytes": 40516,
+      "bytes": 29023,
       "animated": true,
-      "posterFrame": 7,
+      "posterFrame": 4,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-light-gif-600.webp",
@@ -4258,70 +4258,70 @@
     "motion/delight/previews/card-tilt-light.webp": {
       "width": 600,
       "height": 300,
-      "bytes": 16540,
+      "bytes": 16510,
       "animated": true,
       "posterFrame": 4,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/card-tilt-light-600.webp",
           "width": 600,
-          "bytes": 3040
+          "bytes": 3072
         }
       ]
     },
     "motion/delight/previews/logo-flaps-dark.gif": {
       "width": 400,
       "height": 240,
-      "bytes": 28823,
+      "bytes": 29926,
       "animated": true,
       "posterFrame": 10,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-dark-gif-400.webp",
           "width": 400,
-          "bytes": 658
+          "bytes": 654
         }
       ]
     },
     "motion/delight/previews/logo-flaps-dark.webp": {
       "width": 400,
       "height": 240,
-      "bytes": 8612,
+      "bytes": 9016,
       "animated": true,
-      "posterFrame": 7,
+      "posterFrame": 8,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-dark-400.webp",
           "width": 400,
-          "bytes": 830
+          "bytes": 816
         }
       ]
     },
     "motion/delight/previews/logo-flaps-light.gif": {
       "width": 400,
       "height": 240,
-      "bytes": 30228,
+      "bytes": 30264,
       "animated": true,
       "posterFrame": 10,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-light-gif-400.webp",
           "width": 400,
-          "bytes": 862
+          "bytes": 852
         }
       ]
     },
     "motion/delight/previews/logo-flaps-light.webp": {
       "width": 400,
       "height": 240,
-      "bytes": 12564,
+      "bytes": 15158,
       "animated": true,
-      "posterFrame": 8,
+      "posterFrame": 10,
       "variants": [
         {
           "path": "thumbs/motion/delight/previews/logo-flaps-light-400.webp",
           "width": 400,
-          "bytes": 956
+          "bytes": 926
         }
       ]
     },

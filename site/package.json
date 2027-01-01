@@ -1,7 +1,7 @@
 {
   "name": "spaceworks-design-site",
   "type": "module",
-  "version": "2.8.0",
+  "version": "3.0.0",
   "private": true,
   "description": "The Space Works design system site: brand, logo, colour, type, tokens and UI specs.",
   "license": "AGPL-3.0-or-later",
