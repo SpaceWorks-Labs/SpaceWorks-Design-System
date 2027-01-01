@@ -9,7 +9,7 @@ import "./woku.css";
 // The still is mascot/poses/lost-page-512.webp (and mascot/dark/poses/), saved as woku-lost-page[-dark].webp.
 // Frame 6 (index 5) has the eyes closed, so it doubles as the nap. Never recolour or flip them.
 const sheet = (name: string) => ({ light: `/brand/woku/${name}.webp`, dark: `/brand/woku/${name}-dark.webp` });
-export const WOKU = { walkRight: sheet("woku-walk-right"), walkLeft: sheet("woku-walk-left"), lostPage: sheet("woku-lost-page") } as const;
+export const WOKU = { walkRight: sheet("woku-walk-right"), walkLeft: sheet("woku-walk-left"), lostPage: sheet("woku-lost-page"), welcome: sheet("woku-welcome") } as const;
 const WOKU_WALK = { frames: 8, frameMs: 120, napFrame: 5 } as const;
 
 type Facing = "left" | "right";

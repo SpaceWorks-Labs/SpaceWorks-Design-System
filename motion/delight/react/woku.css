@@ -22,6 +22,7 @@
    eight walk frames twice on the spot, once, and comes back to rest on frame 0. */
 .sw-woku-moment { display: block; width: 160px; height: 110px; flex-shrink: 0; pointer-events: none; background-repeat: no-repeat;
   background-size: 1280px 110px; background-position: 0 0; }
+.sw-woku-moment[data-still] { background-size: 110px 110px; background-position: center; }
 @keyframes sw-woku-trot { from { transform: translateY(0); } to { transform: translateY(-2px); } }
 @media (prefers-reduced-motion: no-preference) {
   .sw-woku-moment[data-trot] { animation: sw-woku-trot var(--sw-local-duration-960) var(--sw-ease-standard) 2; }

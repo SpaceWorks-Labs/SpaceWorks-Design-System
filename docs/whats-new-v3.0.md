@@ -27,7 +27,10 @@ moving from v2.7.2 gets all of them here.
 - **`woku.css` no longer stops the rest of your app.** Its reduced-motion block was written for every element on the
   page (`*`); it now reaches Woku only.
 - **The 404 pet stands in a still pose under reduced motion.** `NotFoundWoku` showed walk frame 0; it now shows the
-  lost-page pose, as the mascot rules say.
+  lost-page pose, as the mascot rules say. `WokuMoment` does the same: a still pose (welcome, or lost-page), never a
+  walk frame.
+- **Known limit, to be fixed in 3.0.1.** `delight.css` and the other motion families still write their reduced-motion
+  block for every element (`*`), so copying one stops the other animations of a page for people who ask for less motion.
 - **The 512 px pose stills have a source.** They are `mascot/poses/<name>-512.webp` and
   `mascot/dark/poses/<name>-512.webp`; before, they existed only among the site's thumbnails.
 
@@ -72,6 +75,7 @@ moving from v2.7.2 gets all of them here.
 | A copy of `NotFoundWoku` | walk frame 0 under reduced motion | the still pose: copy `mascot/poses/lost-page-512.webp` to `/brand/woku/woku-lost-page.webp` and the `dark/` one to `woku-lost-page-dark.webp` |
 | `poses/overdue`, `expressions/angry` or `loops/angry` on a screen | allowed, overdue to the borrower | remove it; say it in words |
 | A pose with no words beside it, or a loop that never stops | not stated | add words that say the same; stop the loop within five seconds or add a pause control |
+| A copy of `WokuMoment` | walk frame 0 under reduced motion | a still pose: copy `mascot/poses/welcome-512.webp` to `/brand/woku/woku-welcome.webp` and the `dark/` one to `woku-welcome-dark.webp` |
 | A link to a retired design-system page | `/makerspace-management/`, `/tinkerspace/` | nothing breaks: they redirect to the Space Works website |
 
 The walk sheets keep the same shape (eight 256 × 176 frames, eyes shut on frame 6), so the sizes and timing of a

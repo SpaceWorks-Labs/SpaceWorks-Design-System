@@ -43,7 +43,8 @@ Follow the table in [What's new in v3.0](../whats-new-v3.0.md#what-a-product-mus
 Three Woku fixes need action if you copied the reference files: `woku.css` now limits its reduced-motion block to
 Woku (keep your own global rule if you relied on it); `NotFoundWoku` shows the still lost-page pose under reduced
 motion and needs `/brand/woku/woku-lost-page.webp` and `-dark.webp`, copied from `mascot/poses/lost-page-512.webp` and
-`mascot/dark/poses/lost-page-512.webp`; the 512 px pose stills are now in `mascot/`.
+`mascot/dark/poses/lost-page-512.webp`; `WokuMoment` also shows a still pose and needs `/brand/woku/woku-welcome.webp` and `-dark.webp`
+from `mascot/poses/welcome-512.webp` and its `dark/` twin; the 512 px pose stills are now in `mascot/`.
 Three mascot rules are new (DS-20): take `overdue` and `angry` off product screens; put the same words beside a pose
 that carries a message; let a person pause an animation longer than five seconds, or stop it.
 Tokens, fonts, logo, icons and motion timing need no change. To go back, pin `v2.7.2` again.
